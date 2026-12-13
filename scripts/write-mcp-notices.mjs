@@ -10,6 +10,8 @@ const { metafile } = await build({
   bundle: true,
   platform: 'node',
   format: 'esm',
+  // Package dependencies are installed next to the bin, so the bundle does not carry them.
+  external: ['js-yaml', 'xml-js'],
   metafile: true,
   write: false,
   logLevel: 'silent',

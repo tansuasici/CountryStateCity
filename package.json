@@ -198,7 +198,7 @@
     "prepare": "husky",
     "build:dev": "SET NODE_ENV=dev npm run build --dev --",
     "build:local": "npm run data:web && env-cmd -f .env.local next build",
-    "build:mcp": "esbuild countrystatecity-mcp/src/index.ts --bundle --platform=node --format=esm --outfile=countrystatecity-mcp/dist/index.js --minify --banner:js=\"#!/usr/bin/env node\nimport{createRequire as __mcp_createRequire}from'module';const require=__mcp_createRequire(import.meta.url);\nimport{fileURLToPath as __mcp_fileURLToPath}from'url';import{dirname as __mcp_dirname}from'path';const __filename=__mcp_fileURLToPath(import.meta.url);const __dirname=__mcp_dirname(__filename);\" && node scripts/write-mcp-notices.mjs",
+    "build:mcp": "esbuild countrystatecity-mcp/src/index.ts --bundle --platform=node --format=esm --outfile=countrystatecity-mcp/dist/index.js --external:js-yaml --external:xml-js --minify --banner:js=\"#!/usr/bin/env node\nimport{createRequire as __mcp_createRequire}from'module';const require=__mcp_createRequire(import.meta.url);\nimport{fileURLToPath as __mcp_fileURLToPath}from'url';import{dirname as __mcp_dirname}from'path';const __filename=__mcp_fileURLToPath(import.meta.url);const __dirname=__mcp_dirname(__filename);\" && node scripts/write-mcp-notices.mjs",
     "build:api": "node scripts/build-hosted-api.mjs",
     "start:api": "node server/dist/server.mjs",
     "test:api": "vitest run countrystatecity-api/src/__tests__",

@@ -5,8 +5,8 @@
   "measuredAt": "2026-08-08T00:00:00.000Z",
   "passed": true,
   "measurement": {
-    "packedBytes": 3976362,
-    "unpackedBytes": 23956514,
+    "packedBytes": 3935818,
+    "unpackedBytes": 23825453,
     "files": 63,
     "browserEntrypointBytes": 35902
   },
@@ -18,9 +18,9 @@
   },
   "reductionBaseline": {
     "previousUnpackedBytes": 165785789,
-    "currentUnpackedBytes": 23956514,
-    "bytesRemoved": 141829275,
-    "reductionPercent": 85.55
+    "currentUnpackedBytes": 23825453,
+    "bytesRemoved": 141960336,
+    "reductionPercent": 85.63
   },
   "largestFiles": [
     {
@@ -40,12 +40,12 @@
       "bytes": 1001878
     },
     {
-      "file": "countrystatecity-mcp/dist/index.js",
-      "bytes": 863044
-    },
-    {
       "file": "data/admin/districts/tr.json",
       "bytes": 753596
+    },
+    {
+      "file": "countrystatecity-mcp/dist/index.js",
+      "bytes": 735750
     },
     {
       "file": "data/coverage-report.json",

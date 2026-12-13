@@ -1,11 +1,17 @@
-import pkg from '../../package.json';
-import productionManifest from '../../data/production-manifest.json';
+// Named imports let the bundler keep only these fields instead of both whole files.
+import { version } from '../../package.json';
+import {
+  dataVersion,
+  digest,
+  digestAlgorithm,
+  generatedAt,
+} from '../../data/production-manifest.json';
 
 export const snapshotMetadata = Object.freeze({
-  packageVersion: pkg.version,
-  dataVersion: productionManifest.dataVersion,
-  generatedAt: productionManifest.generatedAt,
-  digestAlgorithm: productionManifest.digestAlgorithm,
-  digest: productionManifest.digest,
+  packageVersion: version,
+  dataVersion,
+  generatedAt,
+  digestAlgorithm,
+  digest,
   coverageUrl: 'https://countrystatecity.tansuasici.com/docs/data-coverage',
 });
