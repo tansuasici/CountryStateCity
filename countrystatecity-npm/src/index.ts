@@ -17,22 +17,31 @@ import {
   CoordinatePoint,
   NearestCenterOptions,
   NearestCenterResult,
-} from './types';
-import { DataFormatter } from './formatters';
-import { deriveCityEntityClassification } from './entity-levels';
+} from './types.js';
+import { DataFormatter } from './formatters.js';
+import {
+  buildCities,
+  buildCountries,
+  buildDistricts,
+  buildStates,
+  needsCities,
+  NEAREST_DEFAULT_TYPES,
+  SEARCH_DEFAULT_TYPES,
+  type DatasetCounts,
+} from './records.js';
 import {
   getCountryTranslation as resolveCountryTranslation,
   getCountryTranslations as resolveCountryTranslations,
-} from './translations';
-import { getTimezoneOffset as observeTimezoneOffset } from './timezones';
-import { CenterReverseGeocoder } from './reverse-geocoding';
+} from './translations.js';
+import { getTimezoneOffset as observeTimezoneOffset } from './timezones.js';
+import { CenterReverseGeocoder } from './reverse-geocoding.js';
 import {
   createLocationSearchEntities,
   LocationSearchIndex,
   type LocationAliasPolicy,
   type LocationSearchMatch,
   type LocationSearchOptions,
-} from './search';
+} from './search.js';
 import searchAliasPolicyData from '../../data/search/alias-policy.json' with { type: 'json' };
 
 const moduleDirectory =
@@ -65,14 +74,21 @@ function readData<T>(...segments: string[]): T {
   return JSON.parse(readFileSync(join(dataDirectory, ...segments), 'utf-8')) as T;
 }
 
-export * from './types';
-export * from './location-names';
-export * from './public-id';
-export * from './translations';
-export * from './timezones';
-export * from './reverse-geocoding';
-export * from './search';
-export { DataFormatter } from './formatters';
+export * from './types.js';
+export * from './location-names.js';
+export * from './public-id.js';
+export * from './translations.js';
+export * from './timezones.js';
+export * from './reverse-geocoding.js';
+export * from './search.js';
+export { DataFormatter } from './formatters.js';
+export {
+  decodeCities,
+  CITY_COLUMNS_FORMAT,
+  CITY_COLUMNS_FORMAT_VERSION,
+  type CityColumns,
+  type CityRow,
+} from './city-columns.js';
 
 /** Case folding that also lets `istanbul` match `İstanbul`. */
 const foldCase = (value: string) => value.replace(/İ/g, 'i').toLowerCase();
@@ -81,6 +97,8 @@ export class CountryStateCity {
   private static countries: Country[] | null = null;
   private static states: State[] | null = null;
   private static cities: City[] | null = null;
+  private static citiesPromise: Promise<City[]> | null = null;
+  private static counts: DatasetCounts | null = null;
   private static districts: District[] | null = null;
   private static coverageReport: CoverageReport | null = null;
   private static dataVersion: string | null = null;
@@ -99,7 +117,7 @@ export class CountryStateCity {
         {
           country: () => this.loadCountries(),
           state: () => this.loadStates(),
-          city: () => this.loadCities(),
+          city: () => this.loadedCities(),
           district: () => this.loadDistricts(),
         },
         this.loadDataVersion()
@@ -134,7 +152,7 @@ export class CountryStateCity {
               )
             : [],
           states: types.has('state') ? this.loadStates().filter(stateFilter) : [],
-          cities: types.has('city') ? this.loadCities().filter(cityFilter) : [],
+          cities: types.has('city') ? this.loadedCities().filter(cityFilter) : [],
           districts: types.has('district') ? this.loadDistricts().filter(cityFilter) : [],
         }),
         searchAliasPolicyData as LocationAliasPolicy
@@ -146,65 +164,48 @@ export class CountryStateCity {
 
   // Lazy loading to prevent memory issues during build
   private static loadCountries(): Country[] {
-    this.countries ||= readData<Country[]>('country.json');
+    this.countries ||= buildCountries(readData<unknown[]>('country.json'));
     return this.countries;
   }
 
   private static loadStates(): State[] {
-    this.states ||= readData<State[]>('state.json');
+    this.states ||= buildStates(readData<unknown[]>('state.json'));
     return this.states;
   }
 
-  private static loadCities(): City[] {
-    if (this.cities) return this.cities;
+  /** Reads and decodes the city file on first use. A failed load is retried on the next call. */
+  private static loadCities(): Promise<City[]> {
+    this.citiesPromise ||= Promise.resolve()
+      .then(
+        () =>
+          (this.cities = buildCities(
+            readData<unknown>('cities.columnar.json'),
+            this.loadStates(),
+            this.loadCountries()
+          ))
+      )
+      .catch((error: unknown) => {
+        this.citiesPromise = null;
+        throw error;
+      });
+    return this.citiesPromise;
+  }
 
-    const cities: City[] = readData<any[]>('city-optimized.json').map((city) => ({
-      id: city.i,
-      name: city.n,
-      stateId: city.s,
-      stateCode: '',
-      stateName: '',
-      countryId: city.c,
-      countryCode: '',
-      countryName: '',
-      latitude: String(city.la),
-      longitude: String(city.lo),
-      wikiDataId: city.w || '',
-    })) as City[];
-
-    // Fill in missing data from states and countries
-    const statesById = new Map(this.loadStates().map((state) => [state.id, state]));
-    const countriesById = new Map(this.loadCountries().map((country) => [country.id, country]));
-
-    cities.forEach((city) => {
-      const state = statesById.get(city.stateId);
-      const country = countriesById.get(city.countryId);
-
-      if (state) {
-        city.stateCode = state.stateCode || city.stateCode || '';
-        city.stateName = state.name || city.stateName || '';
-      }
-
-      if (!city.entityType) {
-        Object.assign(city, deriveCityEntityClassification(city, state));
-      }
-
-      if (country) {
-        city.countryCode = country.iso2 || city.countryCode || '';
-        city.countryName = country.name || city.countryName || '';
-      }
-    });
-
-    this.cities = cities;
+  /** City records for synchronous indexes; callers await loadCities() first. */
+  private static loadedCities(): City[] {
+    if (!this.cities) throw new Error('City data has not been loaded');
     return this.cities;
   }
 
+  private static manifestCounts(): DatasetCounts {
+    this.counts ||= readData<{ counts: DatasetCounts }>('production-manifest.json').counts;
+    return this.counts;
+  }
+
   private static loadDistricts(): District[] {
-    this.districts ||= readData<{ districts: District[] }>(
-      'admin',
-      'districts',
-      'tr.json'
-    ).districts;
+    this.districts ||= buildDistricts(
+      readData<{ districts: unknown[] }>('admin', 'districts', 'tr.json').districts
+    );
     return this.districts;
   }
 
@@ -365,8 +366,11 @@ export class CountryStateCity {
 
   // ============ CITY METHODS ============
 
-  static getAllCities(format?: DataFormat, options?: FormatOptions): City[] | string {
-    const cities = this.loadCities();
+  static async getAllCities(
+    format?: DataFormat,
+    options?: FormatOptions
+  ): Promise<City[] | string> {
+    const cities = await this.loadCities();
     if (format) {
       return DataFormatter.format(
         cities,
@@ -381,16 +385,16 @@ export class CountryStateCity {
     return cities;
   }
 
-  static getCityById(id: number): City | undefined {
-    return this.loadCities().find((city) => city.id === id);
+  static async getCityById(id: number): Promise<City | undefined> {
+    return (await this.loadCities()).find((city) => city.id === id);
   }
 
-  static getCitiesByStateId(
+  static async getCitiesByStateId(
     stateId: number,
     format?: DataFormat,
     options?: FormatOptions
-  ): City[] | string {
-    const cities = this.loadCities().filter((city) => city.stateId === stateId);
+  ): Promise<City[] | string> {
+    const cities = (await this.loadCities()).filter((city) => city.stateId === stateId);
     if (format) {
       return DataFormatter.format(
         cities,
@@ -405,12 +409,12 @@ export class CountryStateCity {
     return cities;
   }
 
-  static getCitiesByCountryId(
+  static async getCitiesByCountryId(
     countryId: number,
     format?: DataFormat,
     options?: FormatOptions
-  ): City[] | string {
-    const cities = this.loadCities().filter((city) => city.countryId === countryId);
+  ): Promise<City[] | string> {
+    const cities = (await this.loadCities()).filter((city) => city.countryId === countryId);
     if (format) {
       return DataFormatter.format(
         cities,
@@ -425,10 +429,12 @@ export class CountryStateCity {
     return cities;
   }
 
-  static searchCities(query: string, stateId?: number, countryId?: number): City[] {
+  static async searchCities(query: string, stateId?: number, countryId?: number): Promise<City[]> {
     const searchTerm = foldCase(query.trim());
     if (!searchTerm) return [];
-    let results = this.loadCities().filter((city) => foldCase(city.name).includes(searchTerm));
+    let results = (await this.loadCities()).filter((city) =>
+      foldCase(city.name).includes(searchTerm)
+    );
 
     if (stateId) {
       results = results.filter((city) => city.stateId === stateId);
@@ -447,7 +453,9 @@ export class CountryStateCity {
    * Returns comparable administrative areas. Defaults to current level-1 rows.
    * Legacy state methods intentionally retain the source collection unchanged.
    */
-  static getAdministrativeAreas(query: AdministrativeAreaQuery = {}): Array<State | City> {
+  static async getAdministrativeAreas(
+    query: AdministrativeAreaQuery = {}
+  ): Promise<Array<State | City>> {
     const level = query.level ?? 1;
     const lifecycleStatus = query.lifecycleStatus ?? 'current';
     const sourceLayer = query.sourceLayer ?? 'state';
@@ -456,8 +464,8 @@ export class CountryStateCity {
       sourceLayer === 'state'
         ? this.loadStates()
         : sourceLayer === 'city'
-          ? this.loadCities()
-          : [...this.loadStates(), ...this.loadCities()];
+          ? await this.loadCities()
+          : [...this.loadStates(), ...(await this.loadCities())];
     return rows.filter(
       (row) =>
         row.entityType === 'administrative-area' &&
@@ -468,10 +476,10 @@ export class CountryStateCity {
   }
 
   /** Returns canonical settlement rows; administrative-area-like source cities are excluded. */
-  static getSettlements(query: SettlementQuery = {}): City[] {
+  static async getSettlements(query: SettlementQuery = {}): Promise<City[]> {
     const lifecycleStatus = query.lifecycleStatus ?? 'current';
     const countryCode = query.countryCode?.trim().toUpperCase();
-    return this.loadCities().filter(
+    return (await this.loadCities()).filter(
       (city) =>
         city.entityType === 'settlement' &&
         (!countryCode || city.countryCode === countryCode) &&
@@ -544,7 +552,7 @@ export class CountryStateCity {
     return {
       countries: this.loadCountries().length,
       states: this.loadStates().length,
-      cities: this.loadCities().length,
+      cities: this.manifestCounts().cities,
       districts: this.loadDistricts().length,
     };
   }
@@ -585,24 +593,27 @@ export class CountryStateCity {
     return observeTimezoneOffset(zoneName, at);
   }
 
-  static nearestCenters(
+  static async nearestCenters(
     point: CoordinatePoint,
     options: NearestCenterOptions = {}
-  ): NearestCenterResult {
+  ): Promise<NearestCenterResult> {
+    if (needsCities(options.entityTypes, NEAREST_DEFAULT_TYPES)) await this.loadCities();
     return this.getReverseGeocoder().nearest(point, options);
   }
 
-  static nearestCentersBatch(
+  static async nearestCentersBatch(
     points: readonly CoordinatePoint[],
     options: NearestCenterOptions = {}
-  ): NearestCenterResult[] {
+  ): Promise<NearestCenterResult[]> {
+    if (needsCities(options.entityTypes, NEAREST_DEFAULT_TYPES)) await this.loadCities();
     return this.getReverseGeocoder().nearestBatch(points, options);
   }
 
-  static searchLocations(
+  static async searchLocations(
     query: string,
     options: LocationSearchOptions = {}
-  ): LocationSearchMatch[] {
+  ): Promise<LocationSearchMatch[]> {
+    if (needsCities(options.entityTypes, SEARCH_DEFAULT_TYPES)) await this.loadCities();
     return this.getLocationSearchIndex(options).search(query, options);
   }
 
@@ -627,11 +638,11 @@ export class CountryStateCity {
       .sort((a, b) => a.code.localeCompare(b.code));
   }
 
-  static exportData(
+  static async exportData(
     dataType: 'countries' | 'states' | 'cities' | 'districts',
     format: DataFormat,
     options: FormatOptions = {}
-  ): string {
+  ): Promise<string> {
     switch (dataType) {
       case 'countries':
         return DataFormatter.format(
@@ -655,7 +666,7 @@ export class CountryStateCity {
         );
       case 'cities':
         return DataFormatter.format(
-          this.loadCities(),
+          await this.loadCities(),
           format,
           {
             rootName: 'cities',

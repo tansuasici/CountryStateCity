@@ -17,7 +17,7 @@ export async function buildProductionManifest(root, packageVersion, options = {}
     'data/entity-level-report.json',
     'data/state.json',
     'data/city.json',
-    'data/city-optimized.json',
+    'data/cities.columnar.json',
     'data/identity-policy.json',
     'data/identity/wikidata-qid-policy.json',
     'data/identity/wikidata-qid-verification.json',

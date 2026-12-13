@@ -4,6 +4,7 @@
     "---Getting started---",
     "index",
     "installation",
+    "migration-v3-v4",
     "migration-v2-v3",
     "---Guides---",
     "guide-cascading-select",

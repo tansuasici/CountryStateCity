@@ -4,7 +4,12 @@ import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 
+import { REMOVED_PACKAGE_EXPORTS } from './lib/reference-data.mjs';
+
 const root = path.resolve(import.meta.dirname, '..');
+const removedSpecifiers = JSON.stringify(
+  REMOVED_PACKAGE_EXPORTS.map((entry) => `@tansuasici/country-state-city/${entry.slice(2)}`)
+);
 const temporaryRoot = await mkdtemp(path.join(tmpdir(), 'csc-packed-entrypoints-'));
 // The package must find its data no matter which directory the process was started from.
 const unrelatedDirectory = await mkdtemp(path.join(tmpdir(), 'csc-unrelated-cwd-'));
@@ -16,13 +21,34 @@ try {
     root
   );
   const tarball = path.join(temporaryRoot, JSON.parse(packResult.stdout)[0].filename);
+  // The MCP server is its own package since 4.0; install it next to the core tarball it depends on.
+  const mcpPackResult = run(
+    'npm',
+    ['pack', '--json', '--ignore-scripts', '--pack-destination', temporaryRoot],
+    path.join(root, 'countrystatecity-mcp')
+  );
+  const mcpTarball = path.join(temporaryRoot, JSON.parse(mcpPackResult.stdout)[0].filename);
+  assert.deepEqual(
+    JSON.parse(mcpPackResult.stdout)[0]
+      .files.map((file) => file.path)
+      .sort(),
+    ['LICENSE', 'README.md', 'dist/index.js', 'package.json']
+  );
   await writeFile(
     path.join(temporaryRoot, 'package.json'),
     `${JSON.stringify({ private: true, type: 'module' }, null, 2)}\n`
   );
   run(
     'npm',
-    ['install', '--ignore-scripts', '--no-audit', '--no-fund', '--no-package-lock', tarball],
+    [
+      'install',
+      '--ignore-scripts',
+      '--no-audit',
+      '--no-fund',
+      '--no-package-lock',
+      tarball,
+      mcpTarball,
+    ],
     temporaryRoot
   );
   await writeFile(
@@ -30,39 +56,100 @@ try {
     `
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
-import { fileURLToPath } from 'node:url';
-import { CountryStateCity as rootApi } from '@tansuasici/country-state-city';
+import { CountryStateCity as rootApi, decodeCities } from '@tansuasici/country-state-city';
 import { CountryStateCity as nodeApi } from '@tansuasici/country-state-city/node';
 import { CountryStateCity as browserApi } from '@tansuasici/country-state-city/browser';
-import compactCities from '@tansuasici/country-state-city/data/cities.optimized.json' with { type: 'json' };
+import cityColumns from '@tansuasici/country-state-city/data/cities.columnar.json' with { type: 'json' };
 
 for (const api of [rootApi, nodeApi, browserApi]) {
   assert.deepEqual(api.getStats(), { countries: 250, states: 4963, cities: 147737, districts: 973 });
-  assert.equal(api.getCityById(107863)?.name, 'Kadıköy');
+  assert.equal((await api.getCityById(107863))?.name, 'Kadıköy');
 }
-assert.equal(compactCities.length, 147737);
-assert.deepEqual(Object.keys(compactCities[0]).slice(0, 4), ['i', 'n', 's', 'c']);
-const boundaryManifest = (await import(
-  '@tansuasici/country-state-city/data/boundaries/manifest.json',
-  { with: { type: 'json' } }
-)).default;
-const turkeyOverview = (await import(
-  '@tansuasici/country-state-city/data/boundaries/tr/overview.json',
-  { with: { type: 'json' } }
-)).default;
-assert.deepEqual(boundaryManifest.countries.TR.administrativeLevels, [1, 2]);
-assert.equal(turkeyOverview.objects.provinces.geometries.length, 81);
-assert.equal(turkeyOverview.objects.districts.geometries.length, 973);
+for (const api of [rootApi, browserApi]) {
+  const kadikoy = await api.getCityById(107863);
+  assert.equal(typeof kadikoy.latitude, 'number');
+  assert.equal(typeof kadikoy.longitude, 'number');
+}
+const decodedCities = decodeCities(cityColumns);
+assert.equal(decodedCities.length, 147737);
+assert.deepEqual(Object.keys(decodedCities[0]), [
+  'id',
+  'name',
+  'stateId',
+  'countryId',
+  'latitude',
+  'longitude',
+  'wikiDataId',
+]);
+await assert.rejects(
+  import('@tansuasici/country-state-city/data/cities.optimized.json', { with: { type: 'json' } }),
+  { code: 'ERR_PACKAGE_PATH_NOT_EXPORTED' }
+);
+// Reference files moved to the website in 4.0; their old exports must fail loudly.
+for (const specifier of ${removedSpecifiers}) {
+  await assert.rejects(import(specifier, { with: { type: 'json' } }), {
+    code: 'ERR_PACKAGE_PATH_NOT_EXPORTED',
+  });
+}
+for (const kept of ['districts/tr.json', 'coverage-report.json', 'production-manifest.json']) {
+  await import('@tansuasici/country-state-city/data/' + kept, { with: { type: 'json' } });
+}
 const require = createRequire(import.meta.url);
 assert.equal(require('@tansuasici/country-state-city').CountryStateCity.getAllCountries().length, 250);
-const mcpPath = fileURLToPath(import.meta.resolve('@tansuasici/country-state-city/mcp'));
-console.log(JSON.stringify({ mcpPath }));
+await assert.rejects(import('@tansuasici/country-state-city/mcp'), {
+  code: 'ERR_PACKAGE_PATH_NOT_EXPORTED',
+});
+console.log('core entrypoints ok');
 `
   );
-  const entrypoints = run('node', [path.join(temporaryRoot, 'entrypoints.mjs')], unrelatedDirectory);
-  const { mcpPath } = JSON.parse(entrypoints.stdout.trim().split('\n').at(-1));
+  const entrypoints = run(
+    'node',
+    [path.join(temporaryRoot, 'entrypoints.mjs')],
+    unrelatedDirectory
+  );
+  assert.equal(entrypoints.stdout.trim().split('\n').at(-1), 'core entrypoints ok');
+  const mcpPath = path.join(temporaryRoot, 'node_modules/.bin/country-state-city-mcp');
+  // Published declarations must resolve every re-export and describe the async city API, under
+  // both bundler and Node (nodenext) resolution; nodenext needs explicit .js extensions.
+  await writeFile(
+    path.join(temporaryRoot, 'consumer.ts'),
+    `
+import { CountryStateCity, decodeCities, type City, type CityColumns } from '@tansuasici/country-state-city';
+const decode: (file: CityColumns) => ReturnType<typeof decodeCities> = decodeCities;
+const cities: City[] | string = await CountryStateCity.getCitiesByStateId(2170);
+const latitude: number | null = CountryStateCity.getCountryByIso2('TR')?.latitude ?? null;
+// @ts-expect-error city methods return a Promise that must be awaited
+CountryStateCity.getCitiesByStateId(2170).length;
+export { decode, cities, latitude };
+`
+  );
+  for (const [module, moduleResolution] of [
+    ['esnext', 'bundler'],
+    ['nodenext', 'nodenext'],
+  ]) {
+    run(
+      'node',
+      [
+        path.join(root, 'node_modules/typescript/bin/tsc'),
+        '--noEmit',
+        '--strict',
+        '--target',
+        'es2022',
+        '--module',
+        module,
+        '--moduleResolution',
+        moduleResolution,
+        'consumer.ts',
+      ],
+      temporaryRoot
+    );
+  }
   assert((await readFile(mcpPath, 'utf8')).startsWith('#!/usr/bin/env node'));
   run('node', ['--check', mcpPath], temporaryRoot);
+  // The bin must read the snapshot from the installed core package, not carry its own copy.
+  const mcpSource = await readFile(mcpPath, 'utf8');
+  assert(mcpSource.includes('@tansuasici/country-state-city/data/production-manifest.json'));
+  assert(Buffer.byteLength(mcpSource) < 50_000, 'MCP bin bundles data or dependencies');
   const initialize = {
     jsonrpc: '2.0',
     id: 1,
@@ -73,10 +160,14 @@ console.log(JSON.stringify({ mcpPath }));
       clientInfo: { name: 'packed-test', version: '1.0.0' },
     },
   };
-  const mcp = run('node', [mcpPath], unrelatedDirectory, `${JSON.stringify(initialize)}\n`);
-  assert(JSON.parse(mcp.stdout.trim().split('\n')[0]).result.serverInfo, 'MCP did not initialize');
+  const mcp = run(mcpPath, [], unrelatedDirectory, `${JSON.stringify(initialize)}\n`);
+  const { serverInfo } = JSON.parse(mcp.stdout.trim().split('\n')[0]).result;
+  assert.equal(
+    serverInfo.version,
+    JSON.parse(await readFile(path.join(root, 'package.json'))).version
+  );
   console.log(
-    'Packed entrypoints passed: root ESM, Node ESM/CJS, browser ESM, compact JSON, lazy boundary assets, and MCP.'
+    'Packed entrypoints passed: root ESM, Node ESM/CJS, browser ESM, city columns, published types, removed reference exports, and the separate MCP package.'
   );
 } finally {
   await rm(temporaryRoot, { recursive: true, force: true });

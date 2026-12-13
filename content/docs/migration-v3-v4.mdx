@@ -1,0 +1,183 @@
+---
+title: Upgrading to v4
+description: What changed between v3 and v4 — async city methods, numeric coordinates, a smaller package, and a separate MCP package — and how to migrate.
+---
+
+import { Callout } from 'fumadocs-ui/components/callout';
+import { Steps, Step } from 'fumadocs-ui/components/steps';
+
+```bash
+npm install @tansuasici/country-state-city@4
+```
+
+**The data is the same.** v4.0.0 contains exactly the countries, states, cities, and districts of
+v3.2.0; the [version diff](/docs/version-diffs) between them reports no data changes. The major
+version is about how the package delivers that data: it is about 40% smaller, and the browser
+build no longer downloads the city file until you ask for cities.
+
+| | v3.2.0 | v4.0.0 |
+| --- | --- | --- |
+| Packed size | 3.94 MB | 2.29 MB |
+| Unpacked size | 23.8 MB | 11.35 MB |
+| City file loaded | With the package | On the first city call |
+
+<Callout type="warn" title="3.x receives no further fixes">
+  Once 4.0 is released, the 3.x line gets no data corrections or bug fixes. New data releases are
+  published only as 4.x.
+</Callout>
+
+## Migration checklist
+
+<Steps>
+
+<Step>
+
+### Await the city methods
+
+Every method that reads cities now returns a `Promise`, in both the Node and the browser entry:
+
+`getAllCities`, `getCityById`, `getCitiesByStateId`, `getCitiesByCountryId`, `searchCities`,
+`getAdministrativeAreas`, `getSettlements`, `searchLocations`, `nearestCenters`,
+`nearestCentersBatch`, and `exportData`.
+
+```typescript
+// v3
+const cities = CountryStateCity.getCitiesByStateId(2170);
+
+// v4
+const cities = await CountryStateCity.getCitiesByStateId(2170);
+```
+
+`exportData` and `getAdministrativeAreas` are async even when they return only countries, states,
+or districts, so each method has one signature. Country and state methods, `getStats()`, and the
+district methods stay synchronous.
+
+TypeScript reports a missed `await` wherever the result is used as an array. Plain JavaScript does
+not: search for these method names and add `await` (or `.then`) at each call.
+
+</Step>
+
+<Step>
+
+### Treat coordinates as numbers
+
+`latitude` and `longitude` are numbers now instead of strings.
+
+| Type | v3 | v4 |
+| --- | --- | --- |
+| `Country`, `State` | `string \| null` | `number \| null` (`null` when the source has none) |
+| `City`, `District` | `string` | `number` |
+
+Remove `parseFloat` / `Number()` calls. A missing coordinate is always `null`, never `0` or an
+empty string:
+
+```typescript
+// v3
+if (state.latitude) map.flyTo([parseFloat(state.longitude!), parseFloat(state.latitude)]);
+
+// v4
+if (state.latitude != null) map.flyTo([state.longitude!, state.latitude]);
+```
+
+Text output changes with it: CSV, XML, and YAML exports write `39` instead of `39.00000000`. City
+coordinates keep the four-decimal precision the v3 package had. The raw `countries.json` and
+`states.json` exports and the hosted API keep their v3 text form.
+
+</Step>
+
+<Step>
+
+### Read the city file through `decodeCities`
+
+`data/cities.optimized.json` is replaced by `data/cities.columnar.json`, which stores each field as
+one column. If you imported the raw file, decode it:
+
+```typescript
+import { decodeCities } from '@tansuasici/country-state-city';
+import cityColumns from '@tansuasici/country-state-city/data/cities.columnar.json' with { type: 'json' };
+
+const rows = decodeCities(cityColumns);
+// { id, name, stateId, countryId, latitude, longitude, wikiDataId }
+```
+
+The old keys map as `i` → `id`, `n` → `name`, `s` → `stateId`, `c` → `countryId`, `la` →
+`latitude`, `lo` → `longitude`. Use the class API when you want full `City` objects with state and
+country names.
+
+</Step>
+
+<Step>
+
+### Fetch policies, reports, and migrations from the website
+
+The package now ships only the data it reads at run time:
+
+- `data/countries.json`, `data/states.json`, `data/cities.columnar.json`, `data/districts/tr.json`
+- `data/coverage-report.json`, `data/production-manifest.json`, `data/search/alias-policy.json`
+
+The other 30 data exports — policies, quality reports, provenance, the version index, the search
+golden queries, contribution files, and ID migrations — were removed. Importing one fails with
+`ERR_PACKAGE_PATH_NOT_EXPORTED`. The website publishes each release's copy under the same path:
+
+```typescript
+// v3
+import migrations from '@tansuasici/country-state-city/data/migrations/city-id-migrations.json' with { type: 'json' };
+
+// v4
+const reference = 'https://countrystatecity.tansuasici.com/data/reference/4.0.0';
+const migrations = await (await fetch(`${reference}/migrations/city-id-migrations.json`)).json();
+```
+
+`/data/reference/4.0.0/index.json` lists every file with its size and SHA-256. The site serves the
+copy of the release it was built from; earlier copies stay available in the repository's git tags.
+
+</Step>
+
+<Step>
+
+### Load boundaries from the website
+
+The `data/boundaries/manifest.json` and `data/boundaries/tr/overview.json` exports were removed.
+The website already serves the manifest and every Türkiye profile:
+
+```typescript
+const site = 'https://countrystatecity.tansuasici.com';
+const manifest = await (await fetch(`${site}/data/boundaries/manifest.json`)).json();
+const turkeyOverview = await (
+  await fetch(new URL(manifest.countries.TR.profiles.overview.url, site))
+).json();
+```
+
+</Step>
+
+<Step>
+
+### Point MCP clients at the new package
+
+The MCP server is now its own package, `@tansuasici/country-state-city-mcp`. The core package no
+longer has a bin or the `./mcp` export, so a configuration that runs
+`npx -y @tansuasici/country-state-city` stops working. Change the package name:
+
+```json title="claude_desktop_config.json"
+{
+  "mcpServers": {
+    "country-state-city": {
+      "command": "npx",
+      "args": ["-y", "@tansuasici/country-state-city-mcp"]
+    }
+  }
+}
+```
+
+The command installed globally is still `country-state-city-mcp`. See [MCP server](/docs/mcp).
+
+</Step>
+
+</Steps>
+
+## Also new in v4
+
+- **Smaller browser bundles.** Bundlers put the city file in a separate chunk that loads on the
+  first city call. Pages that only show countries and states never download it.
+- **`moduleResolution: "nodenext"` works.** The published type declarations use explicit `.js`
+  imports, so projects with Node's ESM resolution type-check without errors.

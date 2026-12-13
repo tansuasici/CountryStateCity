@@ -130,12 +130,35 @@ def duplicate_groups(rows: list[dict], field: str) -> dict[str, list[dict]]:
     return {key: value for key, value in grouped.items() if len(value) > 1}
 
 
+def load_city_columns(path: Path) -> list[dict]:
+    """Decodes data/cities.columnar.json into the i/n/s/c rows this audit compares."""
+    columns = load_json(path)["columns"]
+
+    def running(values: list[int]) -> list[int]:
+        total, result = 0, []
+        for value in values:
+            total += value
+            result.append(total)
+        return result
+
+    def runs(pairs: list[int]) -> list[int]:
+        return [value for value, count in zip(pairs[::2], pairs[1::2]) for _ in range(count)]
+
+    names = columns["name"].split("\n")
+    return [
+        {"i": city_id, "n": name, "s": state_id, "c": country_id}
+        for city_id, name, state_id, country_id in zip(
+            running(columns["id"]), names, runs(columns["stateId"]), runs(columns["countryId"])
+        )
+    ]
+
+
 def audit(repo_root: Path) -> dict:
     data_dir = repo_root / "data"
     countries = load_json(data_dir / "country.json")
     states = load_json(data_dir / "state.json")
     cities = load_json(data_dir / "city.json")
-    optimized = load_json(data_dir / "city-optimized.json")
+    optimized = load_city_columns(data_dir / "cities.columnar.json")
     display_metadata = load_json(data_dir / "location-display.json")
     country_display_metadata = display_metadata.get("countries", {})
     subdivision_metadata = display_metadata.get("subdivisions", {})

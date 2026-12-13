@@ -15,7 +15,7 @@ CountryStateCity supports two different spatial answers:
 ```typescript
 import { CountryStateCity } from '@tansuasici/country-state-city';
 
-const result = CountryStateCity.nearestCenters(
+const result = await CountryStateCity.nearestCenters(
   { latitude: 40.9811, longitude: 29.0651 },
   {
     countryCode: 'TR',

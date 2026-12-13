@@ -8,7 +8,7 @@ import type {
   NearestEntityType,
   PolygonLookupResult,
   SpatialConfidence,
-} from './types';
+} from './types.js';
 
 type CoordinateRecord = {
   latitude: string | number | null;

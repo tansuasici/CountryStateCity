@@ -1,47 +1,35 @@
 {
   "schemaVersion": 1,
-  "policyVersion": "core-package:v1",
-  "packageVersion": "3.2.0",
+  "policyVersion": "core-package:v2",
+  "packageVersion": "4.0.0",
   "measuredAt": "2026-08-08T00:00:00.000Z",
   "passed": true,
   "measurement": {
-    "packedBytes": 3976362,
-    "unpackedBytes": 23956514,
-    "files": 63,
-    "browserEntrypointBytes": 35902
+    "packedBytes": 2287390,
+    "unpackedBytes": 11354035,
+    "files": 26,
+    "browserEntrypointBytes": 40272
   },
   "budgets": {
-    "maximumPackedBytes": 4000000,
-    "maximumUnpackedBytes": 24000000,
-    "maximumBrowserEntrypointBytes": 50000,
-    "maximumFiles": 70
+    "maximumPackedBytes": 2500000,
+    "maximumUnpackedBytes": 12500000,
+    "maximumBrowserEntrypointBytes": 45000,
+    "maximumFiles": 32
   },
   "reductionBaseline": {
     "previousUnpackedBytes": 165785789,
-    "currentUnpackedBytes": 23956514,
-    "bytesRemoved": 141829275,
-    "reductionPercent": 85.55
+    "currentUnpackedBytes": 11354035,
+    "bytesRemoved": 154431754,
+    "reductionPercent": 93.15
   },
   "largestFiles": [
     {
-      "file": "data/city-optimized.json",
-      "bytes": 12002372
+      "file": "data/cities.columnar.json",
+      "bytes": 4751709
     },
     {
       "file": "data/state.json",
       "bytes": 4472960
-    },
-    {
-      "file": "data/geography/state-coordinate-policy.json",
-      "bytes": 2481661
-    },
-    {
-      "file": "data/boundaries/tr/turkey-admin-z0-4.json",
-      "bytes": 1001878
-    },
-    {
-      "file": "countrystatecity-mcp/dist/index.js",
-      "bytes": 863044
     },
     {
       "file": "data/admin/districts/tr.json",
@@ -56,40 +44,52 @@
       "bytes": 484232
     },
     {
-      "file": "data/location-display.json",
-      "bytes": 416828
-    },
-    {
-      "file": "data/migrations/tr-city-to-district.json",
-      "bytes": 350779
-    },
-    {
       "file": "data/production-manifest.json",
       "bytes": 74225
     },
     {
-      "file": "data/quality-report.json",
-      "bytes": 63558
-    },
-    {
       "file": "countrystatecity-npm/dist/index.node.cjs",
-      "bytes": 59591
+      "bytes": 67628
     },
     {
       "file": "countrystatecity-npm/dist/index.node.mjs",
-      "bytes": 57929
+      "bytes": 65875
     },
     {
-      "file": "data/entity-level-report.json",
-      "bytes": 48609
+      "file": "countrystatecity-npm/dist/index.browser.js",
+      "bytes": 40272
+    },
+    {
+      "file": "data/README.md",
+      "bytes": 19529
+    },
+    {
+      "file": "README.md",
+      "bytes": 15933
+    },
+    {
+      "file": "countrystatecity-npm/README.md",
+      "bytes": 12575
+    },
+    {
+      "file": "package.json",
+      "bytes": 11452
+    },
+    {
+      "file": "countrystatecity-npm/dist/types.d.ts",
+      "bytes": 8611
+    },
+    {
+      "file": "countrystatecity-npm/dist/index.d.ts",
+      "bytes": 5554
     }
   ],
   "violations": [],
   "decisions": {
-    "node": "The Node entrypoint reconstructs full City objects lazily from the single compact city asset instead of publishing the 89 MB canonical city source.",
+    "node": "The Node entrypoint reconstructs full City objects lazily from the single column-oriented city asset instead of publishing the 89 MB canonical city source.",
     "browser": "The browser entrypoint references package JSON assets with import attributes; it no longer embeds a second copy of country, state, city, district, or coverage data.",
-    "mcp": "The MCP bundle reuses the Node runtime and the same compact city asset.",
-    "countryShards": "Per-country shards remain deterministic repository/CDN artifacts but are excluded from the core npm package because shipping them beside the all-city compact asset would duplicate the dataset. A future optional shards package can publish them without changing the core API.",
+    "mcp": "Since 4.0 the MCP server is the separate @tansuasici/country-state-city-mcp package, which depends on this package and reads its data files.",
+    "countryShards": "Per-country shards remain deterministic repository/CDN artifacts but are excluded from the core npm package because shipping them beside the all-city asset would duplicate the dataset. A future optional shards package can publish them without changing the core API.",
     "auditEvidence": "Large verification evidence such as the 39 MB per-city Wikidata QID report remains available in the source repository and release artifacts, not in the runtime package."
   }
 }

@@ -138,8 +138,8 @@ the default page size is 25 and the maximum is 100. See [Limits & policy](/docs/
 
 <Tab value="Lazy-loaded package">
 
-Keeps the data offline but out of the initial bundle. The import resolves once and is cached by the
-module system afterwards.
+Keeps the data offline but out of the initial bundle. Since 4.0 the package itself downloads the city
+file only on the first city call, and every later call reuses it.
 
 ```tsx
 import { useEffect, useState } from 'react';
@@ -155,9 +155,11 @@ function useCities(stateId: number | null) {
 
     let active = true;
 
-    import('@tansuasici/country-state-city').then(({ CountryStateCity }) => {
-      if (active) setCities(CountryStateCity.getCitiesByStateId(stateId));
-    });
+    import('@tansuasici/country-state-city')
+      .then(({ CountryStateCity }) => CountryStateCity.getCitiesByStateId(stateId))
+      .then((rows) => {
+        if (active) setCities(rows as Array<{ id: number; name: string }>);
+      });
 
     return () => {
       active = false;

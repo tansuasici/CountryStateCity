@@ -1,11 +1,14 @@
-import pkg from '../../package.json';
-import productionManifest from '../../data/production-manifest.json';
+// The version is inlined at build time; the data snapshot comes from the installed core package.
+import { version } from '../../package.json';
+import productionManifest from '../../data/production-manifest.json' with { type: 'json' };
+
+const { dataVersion, digest, digestAlgorithm, generatedAt } = productionManifest;
 
 export const snapshotMetadata = Object.freeze({
-  packageVersion: pkg.version,
-  dataVersion: productionManifest.dataVersion,
-  generatedAt: productionManifest.generatedAt,
-  digestAlgorithm: productionManifest.digestAlgorithm,
-  digest: productionManifest.digest,
+  packageVersion: version,
+  dataVersion,
+  generatedAt,
+  digestAlgorithm,
+  digest,
   coverageUrl: 'https://countrystatecity.tansuasici.com/docs/data-coverage',
 });

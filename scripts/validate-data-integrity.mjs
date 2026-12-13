@@ -9,6 +9,8 @@ import { validateEntityLevelPolicy } from './lib/entity-levels.mjs';
 import { validateStateCoordinatePolicy } from './lib/state-coordinates.mjs';
 import { validateSchemaNormalization } from './lib/schema-normalization.mjs';
 import { validateTimezonePolicy } from './lib/timezones.mjs';
+import { buildCompactCities } from './lib/data-artifacts.mjs';
+import { decodeCities } from '../countrystatecity-npm/src/city-columns.ts';
 
 // Central districts of Artvin, Amasya, Çorum, Muş and Ardahan never had a legacy city record.
 const DISTRICTS_WITHOUT_LEGACY_CITY = new Set(
@@ -25,7 +27,7 @@ const [
   countries,
   states,
   cities,
-  optimized,
+  cityColumns,
   npmCities,
   shardIndex,
   provenance,
@@ -47,7 +49,7 @@ const [
   readJson(path.join(dataDir, 'country.json')),
   readJson(path.join(dataDir, 'state.json')),
   readJson(path.join(dataDir, 'city.json')),
-  readJson(path.join(dataDir, 'city-optimized.json')),
+  readJson(path.join(dataDir, 'cities.columnar.json')),
   readJson(path.join(npmDataDir, 'city.json')),
   readJson(path.join(shardDir, 'index.json')),
   readJson(path.join(dataDir, 'provenance.json')),
@@ -135,6 +137,20 @@ for (const city of cities) {
   exactCityKeys.add(key);
 }
 
+// The packaged city file must decode to exactly the rows derived from the canonical source.
+const optimized = decodeCities(cityColumns).map((city) => ({
+  i: city.id,
+  n: city.name,
+  s: city.stateId,
+  c: city.countryId,
+  la: city.latitude,
+  lo: city.longitude,
+  ...(city.wikiDataId ? { w: city.wikiDataId } : {}),
+}));
+assert(
+  JSON.stringify(optimized) === JSON.stringify(buildCompactCities(cities)),
+  'cities.columnar.json does not decode to the canonical city rows; run npm run data:artifacts'
+);
 assert(optimized.length === cities.length, 'Optimized city count differs from canonical data');
 assert(
   JSON.stringify(optimized) === JSON.stringify(npmCities),

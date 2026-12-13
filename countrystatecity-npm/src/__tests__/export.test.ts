@@ -53,7 +53,7 @@ describe.skip('Export and Filtered Export', () => {
   // exportFiltered - countries
   // ----------------------------------------------------------------
   describe('exportFiltered - countries', () => {
-    it('should filter countries by region', () => {
+    it('should filter countries by region', async () => {
       const result = CountryStateCity.exportFiltered('countries', 'json', {
         region: 'Europe',
       });
@@ -64,7 +64,7 @@ describe.skip('Export and Filtered Export', () => {
       }
     });
 
-    it('should filter countries by countryCode', () => {
+    it('should filter countries by countryCode', async () => {
       const result = CountryStateCity.exportFiltered('countries', 'json', {
         countryCode: 'TR',
       });
@@ -74,7 +74,7 @@ describe.skip('Export and Filtered Export', () => {
       expect(parsed[0].name).toBe('Türkiye');
     });
 
-    it('should filter countries by countryId', () => {
+    it('should filter countries by countryId', async () => {
       const result = CountryStateCity.exportFiltered('countries', 'json', {
         countryId: 1,
       });
@@ -83,7 +83,7 @@ describe.skip('Export and Filtered Export', () => {
       expect(parsed[0].name).toBe('Afghanistan');
     });
 
-    it('should filter countries by countryIds', () => {
+    it('should filter countries by countryIds', async () => {
       const result = CountryStateCity.exportFiltered('countries', 'json', {
         countryIds: [1, 233],
       });
@@ -94,7 +94,7 @@ describe.skip('Export and Filtered Export', () => {
       expect(names).toContain('United States');
     });
 
-    it('should filter countries by subregion', () => {
+    it('should filter countries by subregion', async () => {
       const result = CountryStateCity.exportFiltered('countries', 'json', {
         subregion: 'Northern America',
       });
@@ -110,7 +110,7 @@ describe.skip('Export and Filtered Export', () => {
   // exportFiltered - states
   // ----------------------------------------------------------------
   describe('exportFiltered - states', () => {
-    it('should filter states by countryId', () => {
+    it('should filter states by countryId', async () => {
       const result = CountryStateCity.exportFiltered('states', 'json', {
         countryId: 233,
       });
@@ -121,7 +121,7 @@ describe.skip('Export and Filtered Export', () => {
       }
     });
 
-    it('should filter states by countryCode', () => {
+    it('should filter states by countryCode', async () => {
       const result = CountryStateCity.exportFiltered('states', 'json', {
         countryCode: 'TR',
       });
@@ -132,7 +132,7 @@ describe.skip('Export and Filtered Export', () => {
       }
     });
 
-    it('should filter states by stateId', () => {
+    it('should filter states by stateId', async () => {
       // Get a known state first
       const allStates = CountryStateCity.getAllStates() as any[];
       const targetState = allStates[0];
@@ -144,7 +144,7 @@ describe.skip('Export and Filtered Export', () => {
       expect(parsed[0].id).toBe(targetState.id);
     });
 
-    it('should filter states by region', () => {
+    it('should filter states by region', async () => {
       const result = CountryStateCity.exportFiltered('states', 'json', {
         region: 'Europe',
       });
@@ -158,7 +158,7 @@ describe.skip('Export and Filtered Export', () => {
       }
     });
 
-    it('should return states in CSV format', () => {
+    it('should return states in CSV format', async () => {
       const result = CountryStateCity.exportFiltered('states', 'csv', {
         countryCode: 'US',
       });
@@ -173,7 +173,7 @@ describe.skip('Export and Filtered Export', () => {
   // exportFiltered - cities
   // ----------------------------------------------------------------
   describe('exportFiltered - cities', () => {
-    it('should filter cities by countryId', () => {
+    it('should filter cities by countryId', async () => {
       const result = CountryStateCity.exportFiltered('cities', 'json', {
         countryId: 225,
       });
@@ -184,7 +184,7 @@ describe.skip('Export and Filtered Export', () => {
       }
     });
 
-    it('should filter cities by countryCode', () => {
+    it('should filter cities by countryCode', async () => {
       const result = CountryStateCity.exportFiltered('cities', 'json', {
         countryCode: 'DE',
       });
@@ -195,9 +195,9 @@ describe.skip('Export and Filtered Export', () => {
       }
     });
 
-    it('should filter cities by stateId', () => {
+    it('should filter cities by stateId', async () => {
       // Get a state with cities
-      const usCities = CountryStateCity.getCitiesByCountryId(233) as any[];
+      const usCities = (await CountryStateCity.getCitiesByCountryId(233)) as any[];
       const stateId = usCities[0].stateId;
       const result = CountryStateCity.exportFiltered('cities', 'json', {
         stateId,
@@ -209,7 +209,7 @@ describe.skip('Export and Filtered Export', () => {
       }
     });
 
-    it('should filter cities by region', () => {
+    it('should filter cities by region', async () => {
       const result = CountryStateCity.exportFiltered('cities', 'json', {
         region: 'Oceania',
       });
@@ -230,7 +230,7 @@ describe.skip('DataExporter Streaming', () => {
   // streamJsonLines
   // ----------------------------------------------------------------
   describe('streamJsonLines', () => {
-    it('should return a readable stream', () => {
+    it('should return a readable stream', async () => {
       const stream = DataExporter.streamJsonLines('countries');
       expect(stream).toBeInstanceOf(Readable);
       stream.destroy();
@@ -281,7 +281,7 @@ describe.skip('DataExporter Streaming', () => {
   // streamCSV
   // ----------------------------------------------------------------
   describe('streamCSV', () => {
-    it('should return a readable stream', () => {
+    it('should return a readable stream', async () => {
       const stream = DataExporter.streamCSV('countries');
       expect(stream).toBeInstanceOf(Readable);
       stream.destroy();
@@ -340,7 +340,7 @@ describe.skip('DataExporter Streaming', () => {
   // compress
   // ----------------------------------------------------------------
   describe('compress', () => {
-    it('should return a Transform stream (gzip)', () => {
+    it('should return a Transform stream (gzip)', async () => {
       const source = DataExporter.streamJsonLines('countries', {
         countryCode: 'US',
       });

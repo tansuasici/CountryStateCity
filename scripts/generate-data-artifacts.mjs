@@ -22,6 +22,7 @@ const [
   pkg,
   nestedPkg,
   nestedLock,
+  mcpPkg,
   provenance,
   countryPolicy,
   entityPolicy,
@@ -36,6 +37,7 @@ const [
   readJson('package.json'),
   readJson('countrystatecity-npm/package.json'),
   readJson('countrystatecity-npm/package-lock.json'),
+  readJson('countrystatecity-mcp/package.json'),
   readJson('data/provenance.json'),
   readJson('data/country-metadata-policy.json'),
   readJson('data/entity-level-policy.json'),
@@ -47,6 +49,11 @@ const [
 
 assert(nestedPkg.version === pkg.version, 'Nested package version differs from root package');
 assert(nestedLock.version === pkg.version, 'Nested package-lock version differs from root package');
+assert(mcpPkg.version === pkg.version, 'MCP package version differs from root package');
+assert(
+  mcpPkg.dependencies['@tansuasici/country-state-city'] === `^${pkg.version}`,
+  'MCP package must depend on the core package release it was built with'
+);
 assert(
   nestedLock.packages?.['']?.version === pkg.version,
   'Nested package-lock root entry differs from root package'

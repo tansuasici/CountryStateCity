@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 
+import { decodeCities, type CityColumns } from '../../countrystatecity-npm/src/city-columns';
 import { CenterReverseGeocoder } from '../../countrystatecity-npm/src/reverse-geocoding';
 import {
   createLocationSearchEntities,
@@ -86,7 +87,17 @@ function loadJson<T>(filename: string): T {
 
 const countries = loadJson<CountryRecord[]>('country.json');
 const subdivisions = loadJson<SubdivisionRecord[]>('state.json');
-const compactPlaces = loadJson<CompactPlace[]>('city-optimized.json');
+const compactPlaces: CompactPlace[] = decodeCities(
+  loadJson<CityColumns>('cities.columnar.json')
+).map((city) => ({
+  i: city.id,
+  n: city.name,
+  s: city.stateId,
+  c: city.countryId,
+  la: city.latitude,
+  lo: city.longitude,
+  ...(city.wikiDataId ? { w: city.wikiDataId } : {}),
+}));
 const manifest = loadJson<ProductionManifest>('production-manifest.json');
 const provenance = loadJson<Provenance>('provenance.json');
 const aliasPolicy = loadJson<LocationAliasPolicy>('search/alias-policy.json');

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "policyVersion": "quality-gate:v1",
   "generatedAt": "2026-08-08T00:00:00.000Z",
-  "dataVersion": "sha256:01eabc57f5aaf36ef56d60115d7930f71584169928f67afcdfb4b8c01236ce8b",
+  "dataVersion": "sha256:3bf36e62d2a2b3150c672395d19c77bcf2c7d185913be8e06af208f79104bdd4",
   "gate": {
     "passed": true,
     "blockingSeverities": [

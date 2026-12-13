@@ -1,0 +1,41 @@
+{
+  "name": "@tansuasici/country-state-city-mcp",
+  "version": "4.0.0",
+  "description": "MCP server for the Country State City world location database (250 countries, 4,963 states, 147,737 cities).",
+  "type": "module",
+  "bin": {
+    "country-state-city-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist/index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "@tansuasici/country-state-city": "^4.0.0",
+    "zod": "^4.4.3"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "countries",
+    "states",
+    "cities",
+    "geography"
+  ],
+  "author": {
+    "name": "Tansu Asici",
+    "url": "https://tansuasici.com"
+  },
+  "license": "MIT",
+  "homepage": "https://countrystatecity.tansuasici.com/docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tansuasici/CountryStateCity.git",
+    "directory": "countrystatecity-mcp"
+  }
+}

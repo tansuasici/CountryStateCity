@@ -49,7 +49,7 @@
         "data/country.json",
         "data/state.json",
         "data/city.json",
-        "data/city-optimized.json",
+        "data/cities.columnar.json",
         "data/location-display.json",
         "data/coverage-policy.json",
         "data/coverage-report.json",
@@ -91,7 +91,7 @@
         "data/admin/districts/tr.json",
         "data/migrations/tr-city-to-district.json",
         "data/city.json",
-        "data/city-optimized.json",
+        "data/cities.columnar.json",
         "data/geography/city-coordinate-policy.json",
         "countrystatecity-npm/data/city.json",
         "countrystatecity-npm/data/cities/in.json"
@@ -142,7 +142,7 @@
       },
       "productionFiles": [
         "data/city.json",
-        "data/city-optimized.json",
+        "data/cities.columnar.json",
         "data/geography/city-coordinate-policy.json",
         "countrystatecity-npm/data/city.json",
         "countrystatecity-npm/data/cities/cl.json",
@@ -171,7 +171,7 @@
         "data/city.json",
         "data/identity/wikidata-qid-policy.json",
         "data/identity/wikidata-qid-verification.json",
-        "data/city-optimized.json",
+        "data/cities.columnar.json",
         "countrystatecity-npm/data/city.json",
         "countrystatecity-npm/data/cities/*.json"
       ],

@@ -13,6 +13,8 @@ export default [
       file: 'countrystatecity-npm/dist/index.browser.js',
       format: 'esm',
       sourcemap: true,
+      // Rollup otherwise writes the removed `assert` form for the lazy city import.
+      importAttributesKey: 'with',
     },
     plugins: [
       resolve({

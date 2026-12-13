@@ -9,7 +9,7 @@ A cascading select assumes people know the hierarchy. Often they only know the p
 they misspell it. `searchLocations()` ranks across every entity type at once and tolerates typos.
 
 ```typescript
-const matches = CountryStateCity.searchLocations('İstanbull', {
+const matches = await CountryStateCity.searchLocations('İstanbull', {
   countryCode: 'TR',
   entityTypes: ['state', 'city', 'district'],
   typoTolerance: true,
@@ -58,15 +58,12 @@ export function LocationSearch({ onSelect }: { onSelect: (m: LocationSearchMatch
     // Debounce: the index is in memory, but re-ranking on every keystroke is wasted work.
     const timer = setTimeout(async () => {
       const { CountryStateCity } = await import('@tansuasici/country-state-city');
-      if (active) {
-        setMatches(
-          CountryStateCity.searchLocations(query, {
-            entityTypes: ['country', 'state', 'city', 'district'],
-            typoTolerance: true,
-            limit: 8,
-          })
-        );
-      }
+      const results = await CountryStateCity.searchLocations(query, {
+        entityTypes: ['country', 'state', 'city', 'district'],
+        typoTolerance: true,
+        limit: 8,
+      });
+      if (active) setMatches(results);
     }, 150);
 
     return () => {
@@ -112,10 +109,10 @@ Pass what the form has already established. It shortens the list and improves ra
 
 ```typescript
 // User already picked Türkiye
-CountryStateCity.searchLocations(query, { countryCode: 'TR' });
+await CountryStateCity.searchLocations(query, { countryCode: 'TR' });
 
 // User already picked Istanbul
-CountryStateCity.searchLocations(query, { stateId: 2170, entityTypes: ['district'] });
+await CountryStateCity.searchLocations(query, { stateId: 2170, entityTypes: ['district'] });
 ```
 
 ## Diacritics

@@ -44,7 +44,6 @@
             4
           ],
           "toleranceMeters": 5000,
-          "npmExport": "@tansuasici/country-state-city/data/boundaries/tr/overview.json",
           "bytes": 1001878,
           "sha256": "3e6060b8cde528c9a75e21f5d5a126c838b7de3ae5e51eeeb57056966def9168",
           "url": "/data/boundaries/2026-08-06.2/tr/turkey-admin-z0-4.topojson"

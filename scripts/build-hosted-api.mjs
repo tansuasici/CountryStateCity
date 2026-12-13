@@ -25,7 +25,7 @@ await build({
 for (const filename of [
   'country.json',
   'state.json',
-  'city-optimized.json',
+  'cities.columnar.json',
   'production-manifest.json',
   'provenance.json',
 ]) {

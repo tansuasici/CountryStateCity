@@ -2,6 +2,8 @@ import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { buildCityColumns, buildCompactCities } from './lib/data-artifacts.mjs';
+
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const policy = await readJson('data/geography/city-coordinate-policy.json');
 const corrections = new Map(policy.corrections.map((entry) => [entry.cityId, entry]));
@@ -30,7 +32,12 @@ await writeFile(
   `${JSON.stringify(districtLayer, null, 2)}\n`
 );
 
-for (const relativePath of ['data/city-optimized.json', 'countrystatecity-npm/data/city.json']) {
+await writeFile(
+  path.join(root, 'data/cities.columnar.json'),
+  JSON.stringify(buildCityColumns(buildCompactCities(cities)))
+);
+
+for (const relativePath of ['countrystatecity-npm/data/city.json']) {
   const rows = await readJson(relativePath);
   applyCompactCorrections(rows);
   await writeFile(path.join(root, relativePath), JSON.stringify(rows));

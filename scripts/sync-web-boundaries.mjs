@@ -6,7 +6,6 @@ const root = path.resolve(import.meta.dirname, '..');
 const sourceDir = path.join(root, 'data/boundaries/tr');
 const publicRoot = path.join(root, 'public/data/boundaries');
 const canonicalManifestPath = path.join(root, 'data/boundaries/manifest.json');
-const packageOverviewPath = path.join(root, 'data/boundaries/tr/turkey-admin-z0-4.json');
 const sourceManifest = await readJson('data/sources/osm-tr-admin-boundaries-2026-08-06.json');
 const report = await readJson('analysis/turkey_osm_boundary_etl_report.json');
 const checkOnly = process.argv.includes('--check');
@@ -22,7 +21,6 @@ const definitions = {
     zoom: [0, 4],
     toleranceMeters: 5000,
     maxBytes: 1_100_000,
-    npmExport: '@tansuasici/country-state-city/data/boundaries/tr/overview.json',
   },
   regional: {
     filename: 'turkey-admin-z5-7.topojson',
@@ -102,11 +100,6 @@ if (checkOnly) {
       manifestContent,
     'Public boundary manifest is missing or stale'
   );
-  assert(
-    (await readFile(packageOverviewPath, 'utf8').catch(() => null)) ===
-      (await readFile(path.join(sourceDir, definitions.overview.filename), 'utf8')),
-    'NPM overview boundary asset is missing or stale'
-  );
   const expectedNames = [...Object.values(definitions), ...Object.values(downloadDefinitions)].map(
     (entry) => entry.filename
   );
@@ -126,10 +119,6 @@ if (checkOnly) {
 } else {
   await mkdir(path.join(publicRoot, datasetVersion, 'tr'), { recursive: true });
   await writeAtomic(canonicalManifestPath, manifestContent);
-  await writeAtomic(
-    packageOverviewPath,
-    await readFile(path.join(sourceDir, definitions.overview.filename), 'utf8')
-  );
   await writeAtomic(path.join(publicRoot, 'manifest.json'), manifestContent);
   for (const entry of [...Object.values(definitions), ...Object.values(downloadDefinitions)]) {
     await writeAtomic(

@@ -1,5 +1,7 @@
 import { createHash } from 'node:crypto';
 
+import { encodeCities } from '../../countrystatecity-npm/src/city-columns.ts';
+
 export const COORDINATE_DECIMAL_PLACES = 4;
 
 export function buildDistributionArtifacts(canonical, options = {}) {
@@ -21,7 +23,7 @@ export function buildDistributionArtifacts(canonical, options = {}) {
     artifacts.set('data/city.json', cityJson);
   }
 
-  artifacts.set('data/city-optimized.json', compactJson);
+  artifacts.set('data/cities.columnar.json', JSON.stringify(buildCityColumns(compact)));
   artifacts.set('countrystatecity-npm/data/country.json', countryJson);
   artifacts.set('countrystatecity-npm/data/state.json', stateJson);
   artifacts.set('countrystatecity-npm/data/city.json', compactJson);
@@ -65,6 +67,20 @@ export function buildCompactCities(cities) {
     lo: roundCoordinate(city.longitude),
     ...(city.wikiDataId ? { w: city.wikiDataId } : {}),
   }));
+}
+
+export function buildCityColumns(compact) {
+  return encodeCities(
+    compact.map((city) => ({
+      id: city.i,
+      name: city.n,
+      stateId: city.s,
+      countryId: city.c,
+      latitude: city.la,
+      longitude: city.lo,
+      wikiDataId: city.w ?? null,
+    }))
+  );
 }
 
 export function buildArtifactManifest(artifacts, options = {}) {

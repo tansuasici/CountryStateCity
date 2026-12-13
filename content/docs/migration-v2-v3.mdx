@@ -73,8 +73,9 @@ function migrateCityId(stored: { id: number; name: string; stateId: number; coun
 
 ### Verify against the shipped manifest
 
-The same rules are published with the package, so you can drive the migration from data instead of
-hard-coding it:
+The same rules were published with the v3 package, so you can drive the migration from data instead
+of hard-coding it. Since 4.0 the file is served by the website at
+`https://countrystatecity.tansuasici.com/data/reference/4.0.0/migrations/city-id-migrations.json`.
 
 ```typescript
 import migrations from '@tansuasici/country-state-city/data/migrations/city-id-migrations.json' with { type: 'json' };

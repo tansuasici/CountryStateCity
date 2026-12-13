@@ -1,4 +1,4 @@
-import type { City, GeographicEntityClassification, State } from './types';
+import type { City, GeographicEntityClassification, State } from './types.js';
 
 const ADMINISTRATIVE_PLACE_TYPES: Array<[string, string]> = [
   ['shahrestān', 'shahrestan'],
@@ -17,7 +17,7 @@ const ADMINISTRATIVE_PLACE_TYPES: Array<[string, string]> = [
 
 export function deriveCityEntityClassification(
   city: Pick<City, 'name' | 'stateId'>,
-  state: State | undefined
+  state: Pick<State, 'administrativeLevel' | 'lifecycleStatus' | 'validTo'> | undefined
 ): GeographicEntityClassification {
   const inferredType = inferSuffixType(city.name);
   const isAdministrativeArea = inferredType !== null;

@@ -70,6 +70,7 @@ dist/
 /public/data/boundaries/
 /public/vendor/maplibre/
 /public/vendor/flags/
+/public/data/reference/
 
 # NPM package specific
 countrystatecity-npm/dist/

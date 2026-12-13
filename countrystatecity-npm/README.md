@@ -43,7 +43,7 @@ import { CountryStateCity, toPublicId } from '@tansuasici/country-state-city';
 
 const turkey = CountryStateCity.getCountryByIso2('TR');
 const provinces = CountryStateCity.getStatesByCountryId(225);
-const istanbulPlaces = CountryStateCity.getCitiesByStateId(2170);
+const istanbulPlaces = await CountryStateCity.getCitiesByStateId(2170);
 const districts = CountryStateCity.getDistrictsByStateId(2170);
 
 const stableCountryId = turkey ? toPublicId('country', turkey.id) : null;
@@ -99,23 +99,25 @@ CountryStateCity.getStatesByCountryId(countryId, format?, options?);
 CountryStateCity.getStatesByCountryCode(countryCode, format?, options?);
 CountryStateCity.searchStates(query, countryId?);
 
-CountryStateCity.getAllCities(format?, options?);
-CountryStateCity.getCityById(id);
-CountryStateCity.getCitiesByStateId(stateId, format?, options?);
-CountryStateCity.getCitiesByCountryId(countryId, format?, options?);
-CountryStateCity.searchCities(query, stateId?, countryId?);
+await CountryStateCity.getAllCities(format?, options?);
+await CountryStateCity.getCityById(id);
+await CountryStateCity.getCitiesByStateId(stateId, format?, options?);
+await CountryStateCity.getCitiesByCountryId(countryId, format?, options?);
+await CountryStateCity.searchCities(query, stateId?, countryId?);
 ```
+
+City methods (`getAllCities`, `getCityById`, `getCitiesBy*`, `searchCities`, `getAdministrativeAreas`, `getSettlements`, `searchLocations`, `nearestCenters*`, `exportData`) are async since 4.0. The city file loads once, on the first such call, so country- and state-only code never downloads it.
 
 The legacy state/city collections retain imported rows for compatibility. Use the canonical methods when comparable administrative and settlement layers are required:
 
 ```typescript
-const admin1 = CountryStateCity.getAdministrativeAreas({
+const admin1 = await CountryStateCity.getAdministrativeAreas({
   countryCode: 'TR',
   level: 1,
   lifecycleStatus: 'current',
 });
 
-const settlements = CountryStateCity.getSettlements({
+const settlements = await CountryStateCity.getSettlements({
   countryCode: 'TR',
   lifecycleStatus: 'current',
 });
@@ -143,7 +145,7 @@ CountryStateCity does not invent official codes that its validation source does 
 `searchLocations()` searches countries, states, cities, and districts together. Results include a stable canonical ID, score, match reason, and matched alias metadata.
 
 ```typescript
-const matches = CountryStateCity.searchLocations('İstanbull', {
+const matches = await CountryStateCity.searchLocations('İstanbull', {
   countryCode: 'TR',
   entityTypes: ['state', 'city', 'district'],
   typoTolerance: true,
@@ -156,7 +158,7 @@ const matches = CountryStateCity.searchLocations('İstanbull', {
 Nearest-centre lookup uses lazy 3D spatial indexes, handles the antimeridian, and returns distance, confidence, and the immutable data version:
 
 ```typescript
-const nearest = CountryStateCity.nearestCenters(
+const nearest = await CountryStateCity.nearestCenters(
   { latitude: 40.9811, longitude: 29.0651 },
   {
     countryCode: 'TR',
@@ -166,7 +168,7 @@ const nearest = CountryStateCity.nearestCenters(
   }
 );
 
-const batch = CountryStateCity.nearestCentersBatch([
+const batch = await CountryStateCity.nearestCentersBatch([
   { latitude: 40.9811, longitude: 29.0651 },
   { latitude: 39.9334, longitude: 32.8597 },
 ]);
@@ -197,25 +199,24 @@ Use public package exports instead of repository-relative paths:
 ```typescript
 import countries from '@tansuasici/country-state-city/data/countries.json' with { type: 'json' };
 import states from '@tansuasici/country-state-city/data/states.json' with { type: 'json' };
-import compactCities from '@tansuasici/country-state-city/data/cities.optimized.json' with { type: 'json' };
+import { decodeCities } from '@tansuasici/country-state-city';
+import cityColumns from '@tansuasici/country-state-city/data/cities.columnar.json' with { type: 'json' };
 import turkeyDistricts from '@tansuasici/country-state-city/data/districts/tr.json' with { type: 'json' };
-import qualityReport from '@tansuasici/country-state-city/data/quality-report.json' with { type: 'json' };
 ```
 
-Compact city keys are `i` (ID), `n` (name), `s` (state ID), `c` (country ID), `la`/`lo` (coordinates), and optional `w` (Wikidata QID). Use the class API for complete `City` objects.
+The city file stores each field as one column. Decode it with `decodeCities(cityColumns)`, which returns rows of `id`, `name`, `stateId`, `countryId`, `latitude`, `longitude` (numbers) and `wikiDataId` (`null` when missing). Use the class API when full `City` objects are preferred.
 
-Boundary geometry is opt-in. The package contains a boundary manifest and a lightweight Türkiye overview topology; larger regional and detailed profiles remain separate downloads.
+Policies, quality reports, provenance, and ID migrations are not in the package since 4.0. The website publishes each release's copy under `https://countrystatecity.tansuasici.com/data/reference/<version>/`, using the same paths the old package exports had (for example `quality-report.json` or `migrations/city-id-migrations.json`).
+
+Boundary geometry is opt-in and served by the website: a versioned manifest lists the Türkiye overview, regional, and detailed profiles plus admin-1/admin-2 GeoJSON downloads.
 
 ```typescript
-const { default: manifest } = await import(
-  '@tansuasici/country-state-city/data/boundaries/manifest.json',
-  { with: { type: 'json' } }
-);
-
-const { default: turkeyOverview } = await import(
-  '@tansuasici/country-state-city/data/boundaries/tr/overview.json',
-  { with: { type: 'json' } }
-);
+// Optional Türkiye boundary overview — served by the website, not shipped in the package
+const site = 'https://countrystatecity.tansuasici.com';
+const manifest = await (await fetch(`${site}/data/boundaries/manifest.json`)).json();
+const turkeyOverview = await (
+  await fetch(new URL(manifest.countries.TR.profiles.overview.url, site))
+).json();
 ```
 
 ## Stable IDs and migrations
@@ -229,26 +230,38 @@ const publicId = toPublicId('city', 107863); // csc:city:107863
 const parsed = parsePublicId(publicId);
 ```
 
-Version-pair redirects and successors are published under `data/migrations/`.
+Version-pair redirects and successors are published by the website under `https://countrystatecity.tansuasici.com/data/reference/<version>/migrations/`.
 
 ## MCP server
 
-The package includes a stdio MCP server for compatible AI clients:
+Since 4.0 the stdio MCP server is its own package, [`@tansuasici/country-state-city-mcp`](https://www.npmjs.com/package/@tansuasici/country-state-city-mcp). It installs this package and reads the same data:
 
 ```json
 {
   "mcpServers": {
     "country-state-city": {
       "command": "npx",
-      "args": ["-y", "@tansuasici/country-state-city"]
+      "args": ["-y", "@tansuasici/country-state-city-mcp"]
     }
   }
 }
 ```
 
+## Migrating to v4
+
+The data is the same as 3.2.0; the package changed how it delivers it. 3.x gets no further fixes.
+
+- Methods that read cities return a `Promise` in both entries: add `await`.
+- `latitude` and `longitude` are numbers (`null` for a missing country or state coordinate).
+- `data/cities.optimized.json` is replaced by `data/cities.columnar.json`; read it with `decodeCities`.
+- Policy, report, migration, and boundary exports were removed; fetch them from `https://countrystatecity.tansuasici.com/data/reference/<version>/` and `/data/boundaries/`.
+- The MCP server is the separate `@tansuasici/country-state-city-mcp` package.
+
+Full guide: https://countrystatecity.tansuasici.com/docs/migration-v3-v4
+
 ## Migrating to v3
 
-- `data/cities.json` was removed. Use the class API or `data/cities.optimized.json`.
+- `data/cities.json` was removed. Use the class API or `data/cities.columnar.json` (v4; v3 shipped `data/cities.optimized.json`).
 - Country and state coordinates can be `null` when a trustworthy value is unavailable.
 - Country translations use typed locale keys and can contain `null` values.
 - State and city records include explicit entity, administrative level, parent, lifecycle, validity, confidence, and source fields.
