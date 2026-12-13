@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "policyVersion": "core-package:v1",
-  "packageVersion": "3.0.3",
+  "packageVersion": "3.1.0",
   "measuredAt": "2026-08-08T00:00:00.000Z",
   "passed": true,
   "measurement": {
-    "packedBytes": 3807831,
-    "unpackedBytes": 23291587,
-    "files": 62,
-    "browserEntrypointBytes": 35472
+    "packedBytes": 3967866,
+    "unpackedBytes": 23870218,
+    "files": 63,
+    "browserEntrypointBytes": 35902
   },
   "budgets": {
     "maximumPackedBytes": 4000000,
@@ -18,9 +18,9 @@
   },
   "reductionBaseline": {
     "previousUnpackedBytes": 165785789,
-    "currentUnpackedBytes": 23291587,
-    "bytesRemoved": 142494202,
-    "reductionPercent": 85.95
+    "currentUnpackedBytes": 23870218,
+    "bytesRemoved": 141915571,
+    "reductionPercent": 85.6
   },
   "largestFiles": [
     {
@@ -29,27 +29,31 @@
     },
     {
       "file": "data/state.json",
-      "bytes": 4472959
+      "bytes": 4472960
     },
     {
       "file": "data/geography/state-coordinate-policy.json",
-      "bytes": 2481660
+      "bytes": 2481661
     },
     {
       "file": "data/boundaries/tr/turkey-admin-z0-4.json",
       "bytes": 962634
     },
     {
+      "file": "countrystatecity-mcp/dist/index.js",
+      "bytes": 863044
+    },
+    {
       "file": "data/admin/districts/tr.json",
-      "bytes": 711842
+      "bytes": 711881
     },
     {
       "file": "data/coverage-report.json",
-      "bytes": 552468
+      "bytes": 552471
     },
     {
       "file": "data/country.json",
-      "bytes": 484281
+      "bytes": 484232
     },
     {
       "file": "data/location-display.json",
@@ -60,24 +64,20 @@
       "bytes": 347206
     },
     {
-      "file": "countrystatecity-mcp/dist/index.js",
-      "bytes": 290256
-    },
-    {
       "file": "data/production-manifest.json",
-      "bytes": 74224
-    },
-    {
-      "file": "countrystatecity-npm/dist/index.node.cjs",
-      "bytes": 64918
+      "bytes": 74225
     },
     {
       "file": "data/quality-report.json",
-      "bytes": 63557
+      "bytes": 63558
+    },
+    {
+      "file": "countrystatecity-npm/dist/index.node.cjs",
+      "bytes": 59591
     },
     {
       "file": "countrystatecity-npm/dist/index.node.mjs",
-      "bytes": 63459
+      "bytes": 57929
     },
     {
       "file": "data/entity-level-report.json",

@@ -24,3 +24,16 @@ export function canonicalCountryTranslationLocale(
     ? DEPRECATED_ALIASES[locale as CountryTranslationAlias]
     : (locale as CountryTranslationLocale);
 }
+
+export function getCountryTranslations(
+  countries: Country[],
+  locale: CountryTranslationLocale | CountryTranslationAlias
+): Record<string, string> {
+  const canonicalLocale = canonicalCountryTranslationLocale(locale);
+  const translations: Record<string, string> = {};
+  for (const country of countries) {
+    const name = country.translations[canonicalLocale];
+    if (name) translations[country.iso2] = name;
+  }
+  return translations;
+}

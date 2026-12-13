@@ -221,7 +221,7 @@ describe('State Methods', () => {
       const results = CountryStateCity.searchStates('ist');
       expect(results.length).toBeGreaterThanOrEqual(1);
       for (const state of results) {
-        expect(state.name.toLowerCase()).toContain('ist');
+        expect(state.name.replace(/İ/g, 'i').toLowerCase()).toContain('ist');
       }
     });
   });

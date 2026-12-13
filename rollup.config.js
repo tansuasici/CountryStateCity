@@ -64,7 +64,7 @@ export default [
         outputToFilesystem: true,
       }),
     ],
-    external: ['fs', 'path', 'js-yaml', 'xml-js'],
+    external: ['fs', 'path', 'url', 'js-yaml', 'xml-js'],
   },
 
   // Node build (ESM)
@@ -89,6 +89,6 @@ export default [
         outputToFilesystem: true,
       }),
     ],
-    external: ['fs', 'path', 'js-yaml', 'xml-js'],
+    external: ['fs', 'path', 'url', 'js-yaml', 'xml-js'],
   },
 ];

@@ -1,6 +1,6 @@
 {
   "name": "@tansuasici/country-state-city",
-  "version": "3.0.3",
+  "version": "3.1.0",
   "type": "module",
   "description": "Versioned country, administrative-area, city, and district data with search, spatial, timezone, export, and MCP APIs.",
   "main": "countrystatecity-npm/dist/index.node.cjs",
@@ -198,7 +198,7 @@
     "prepare": "husky",
     "build:dev": "SET NODE_ENV=dev npm run build --dev --",
     "build:local": "npm run data:web && env-cmd -f .env.local next build",
-    "build:mcp": "esbuild countrystatecity-mcp/src/index.ts --bundle --platform=node --format=esm --outfile=countrystatecity-mcp/dist/index.js --external:@modelcontextprotocol/sdk --external:zod --banner:js=\"#!/usr/bin/env node\nimport{fileURLToPath as __mcp_fileURLToPath}from'url';import{dirname as __mcp_dirname}from'path';const __filename=__mcp_fileURLToPath(import.meta.url);const __dirname=__mcp_dirname(__filename);\"",
+    "build:mcp": "esbuild countrystatecity-mcp/src/index.ts --bundle --platform=node --format=esm --outfile=countrystatecity-mcp/dist/index.js --minify --banner:js=\"#!/usr/bin/env node\nimport{createRequire as __mcp_createRequire}from'module';const require=__mcp_createRequire(import.meta.url);\nimport{fileURLToPath as __mcp_fileURLToPath}from'url';import{dirname as __mcp_dirname}from'path';const __filename=__mcp_fileURLToPath(import.meta.url);const __dirname=__mcp_dirname(__filename);\" && node scripts/write-mcp-notices.mjs",
     "build:api": "node scripts/build-hosted-api.mjs",
     "start:api": "node server/dist/server.mjs",
     "test:api": "vitest run countrystatecity-api/src/__tests__",
@@ -245,15 +245,13 @@
   },
   "homepage": "https://countrystatecity.tansuasici.com",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.30.0",
     "js-yaml": "^5.2.3",
-    "motion": "^13.0.0",
-    "xml-js": "^1.6.11",
-    "zod": "^4.4.3"
+    "xml-js": "^1.6.11"
   },
   "devDependencies": {
     "@base-ui/react": "^1.7.0",
     "@eslint/eslintrc": "^3.3.6",
+    "@modelcontextprotocol/sdk": "^1.30.0",
     "@next/third-parties": "^16.3.0",
     "@rollup/plugin-commonjs": "^29.0.3",
     "@rollup/plugin-json": "^6.1.0",
@@ -282,6 +280,7 @@
     "lint-staged": "^17.3.0",
     "lucide-react": "^1.28.0",
     "maplibre-gl": "^6.1.0",
+    "motion": "^13.0.0",
     "next": "^16.3.0",
     "postcss": "^8.5.25",
     "prettier": "^3.9.6",
@@ -295,11 +294,8 @@
     "tsx": "^4.23.8",
     "tw-animate-css": "^1.4.0",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.10"
-  },
-  "peerDependencies": {
-    "react": ">=17.0.0",
-    "react-dom": ">=17.0.0"
+    "vitest": "^4.1.10",
+    "zod": "^4.4.3"
   },
   "overrides": {
     "uuid": "^11.1.1"

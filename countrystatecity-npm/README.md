@@ -87,6 +87,7 @@ CountryStateCity.searchCountries(query);
 CountryStateCity.getCountriesByRegion(region);
 CountryStateCity.getCountriesBySubregion(subregion);
 CountryStateCity.getCountryTranslation(countryCode, locale);
+CountryStateCity.getCountryTranslations(locale);
 ```
 
 ### States and cities

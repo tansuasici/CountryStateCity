@@ -53,7 +53,7 @@
     {
       "countryId": 2,
       "countryCode": "AX",
-      "countryName": "Aland Islands",
+      "countryName": "Åland Islands",
       "states": {
         "count": 0,
         "status": "missing",
@@ -4435,7 +4435,7 @@
     {
       "countryId": 2,
       "countryCode": "AX",
-      "countryName": "Aland Islands",
+      "countryName": "Åland Islands",
       "scope": "states",
       "status": "missing",
       "reasonCode": "no-state-records-in-source"
@@ -4443,7 +4443,7 @@
     {
       "countryId": 2,
       "countryCode": "AX",
-      "countryName": "Aland Islands",
+      "countryName": "Åland Islands",
       "scope": "cities",
       "status": "missing",
       "reasonCode": "no-city-records-in-source"

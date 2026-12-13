@@ -27,16 +27,23 @@ CountryStateCity.searchCountries(query);
 CountryStateCity.getCountriesByRegion(region);
 CountryStateCity.getCountriesBySubregion(subregion);
 CountryStateCity.getCountryTranslation(countryCode, locale);
+CountryStateCity.getCountryTranslations(locale);
 ```
 
 `getCountryById`, `getCountryByIso2`, and `getCountryByIso3` return `Country | undefined`.
 `getCountryTranslation` accepts the canonical locale keys plus the migration aliases `br`, `cn`,
 and `kr`, and returns `string | null | undefined`.
+`getCountryTranslations` returns every country name in one locale as a
+`Record<string, string>` keyed by ISO 3166-1 alpha-2 code.
+
+If you only need country names and do not want the rest of the library in your bundle, import
+`@tansuasici/country-state-city/data/countries.json` directly; each record carries `translations`.
 
 ```typescript
 const turkey = CountryStateCity.getCountryByIso2('TR');
 const european = CountryStateCity.getCountriesByRegion('Europe');
 const germanName = CountryStateCity.getCountryTranslation('DE', 'tr');
+const turkishNames = CountryStateCity.getCountryTranslations('tr'); // { DE: 'Almanya', ... }
 ```
 
 ## States and cities

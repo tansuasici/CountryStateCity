@@ -61,3 +61,24 @@ describe('schema normalization', () => {
     ).toBe(true);
   });
 });
+
+describe('bulk country translations', () => {
+  it('returns every country name in one locale keyed by ISO2', () => {
+    const turkish = CountryStateCity.getCountryTranslations('tr');
+    expect(Object.keys(turkish)).toHaveLength(CountryStateCity.getStats().countries);
+    expect(turkish.EH).toBe('Batı Sahra');
+    expect(turkish.AX).toBe('Åland Adaları');
+    expect(CountryStateCity.getCountryTranslations('br')).toEqual(
+      CountryStateCity.getCountryTranslations('pt-BR')
+    );
+  });
+});
+
+describe('dotted capital I', () => {
+  it('uses the Turkish spelling and still matches plain-ASCII searches', () => {
+    for (const query of ['istanbul', 'Istanbul', 'İstanbul']) {
+      expect(CountryStateCity.searchStates(query).map((state) => state.name)).toContain('İstanbul');
+    }
+    expect(CountryStateCity.searchStates('izmir').map((state) => state.name)).toContain('İzmir');
+  });
+});

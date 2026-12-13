@@ -1,0 +1,1 @@
+{"releaseId":"3.0.3...3.1.0","entityType":"country","changes":[{"publicId":"csc:country:2","entityType":"country","id":2,"name":"Åland Islands","countryCode":"AX","stateCode":null,"changeTypes":["renamed"],"changedFields":[{"field":"name","before":"Aland Islands","after":"Åland Islands"}],"breakingIdentity":false,"migration":null}]}

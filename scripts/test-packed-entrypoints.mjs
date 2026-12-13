@@ -6,6 +6,8 @@ import path from 'node:path';
 
 const root = path.resolve(import.meta.dirname, '..');
 const temporaryRoot = await mkdtemp(path.join(tmpdir(), 'csc-packed-entrypoints-'));
+// The package must find its data no matter which directory the process was started from.
+const unrelatedDirectory = await mkdtemp(path.join(tmpdir(), 'csc-unrelated-cwd-'));
 
 try {
   const packResult = run(
@@ -57,20 +59,34 @@ const mcpPath = fileURLToPath(import.meta.resolve('@tansuasici/country-state-cit
 console.log(JSON.stringify({ mcpPath }));
 `
   );
-  const entrypoints = run('node', ['entrypoints.mjs'], temporaryRoot);
+  const entrypoints = run('node', [path.join(temporaryRoot, 'entrypoints.mjs')], unrelatedDirectory);
   const { mcpPath } = JSON.parse(entrypoints.stdout.trim().split('\n').at(-1));
   assert((await readFile(mcpPath, 'utf8')).startsWith('#!/usr/bin/env node'));
   run('node', ['--check', mcpPath], temporaryRoot);
+  const initialize = {
+    jsonrpc: '2.0',
+    id: 1,
+    method: 'initialize',
+    params: {
+      protocolVersion: '2025-03-26',
+      capabilities: {},
+      clientInfo: { name: 'packed-test', version: '1.0.0' },
+    },
+  };
+  const mcp = run('node', [mcpPath], unrelatedDirectory, `${JSON.stringify(initialize)}\n`);
+  assert(JSON.parse(mcp.stdout.trim().split('\n')[0]).result.serverInfo, 'MCP did not initialize');
   console.log(
     'Packed entrypoints passed: root ESM, Node ESM/CJS, browser ESM, compact JSON, lazy boundary assets, and MCP.'
   );
 } finally {
   await rm(temporaryRoot, { recursive: true, force: true });
+  await rm(unrelatedDirectory, { recursive: true, force: true });
 }
 
-function run(command, args, cwd) {
+function run(command, args, cwd, input) {
   const result = spawnSync(command, args, {
     cwd,
+    input,
     encoding: 'utf8',
     env: { ...process.env, npm_config_loglevel: 'silent' },
   });
