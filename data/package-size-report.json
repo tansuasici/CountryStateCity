@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "policyVersion": "core-package:v1",
+  "policyVersion": "core-package:v2",
   "packageVersion": "4.0.0",
   "measuredAt": "2026-08-08T00:00:00.000Z",
   "passed": true,
   "measurement": {
-    "packedBytes": 2286635,
-    "unpackedBytes": 11352197,
+    "packedBytes": 2287390,
+    "unpackedBytes": 11354035,
     "files": 26,
     "browserEntrypointBytes": 40272
   },
   "budgets": {
-    "maximumPackedBytes": 4000000,
-    "maximumUnpackedBytes": 24000000,
-    "maximumBrowserEntrypointBytes": 50000,
-    "maximumFiles": 70
+    "maximumPackedBytes": 2500000,
+    "maximumUnpackedBytes": 12500000,
+    "maximumBrowserEntrypointBytes": 45000,
+    "maximumFiles": 32
   },
   "reductionBaseline": {
     "previousUnpackedBytes": 165785789,
-    "currentUnpackedBytes": 11352197,
-    "bytesRemoved": 154433592,
+    "currentUnpackedBytes": 11354035,
+    "bytesRemoved": 154431754,
     "reductionPercent": 93.15
   },
   "largestFiles": [
@@ -61,15 +61,15 @@
     },
     {
       "file": "data/README.md",
-      "bytes": 19435
+      "bytes": 19529
     },
     {
       "file": "README.md",
-      "bytes": 15127
+      "bytes": 15933
     },
     {
       "file": "countrystatecity-npm/README.md",
-      "bytes": 11637
+      "bytes": 12575
     },
     {
       "file": "package.json",

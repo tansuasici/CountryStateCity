@@ -267,6 +267,18 @@ import type {
 } from '@tansuasici/country-state-city';
 ```
 
+## Migrating to v4
+
+The data is the same as 3.2.0; the package changed how it delivers it. 3.x gets no further fixes.
+
+- Methods that read cities return a `Promise` in both entries: add `await`.
+- `latitude` and `longitude` are numbers (`null` for a missing country or state coordinate).
+- `data/cities.optimized.json` is replaced by `data/cities.columnar.json`; read it with `decodeCities`.
+- Policy, report, migration, and boundary exports were removed; fetch them from `https://countrystatecity.tansuasici.com/data/reference/<version>/` and `/data/boundaries/`.
+- The MCP server is the separate `@tansuasici/country-state-city-mcp` package.
+
+Full guide: https://countrystatecity.tansuasici.com/docs/migration-v3-v4
+
 ## Migrating to v3
 
 Version 3 keeps the familiar country/state/city methods while tightening the data contract and adding canonical administrative, search, district, timezone, and spatial APIs.

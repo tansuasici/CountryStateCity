@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "policyVersion": "core-package:v1",
+  "policyVersion": "core-package:v2",
   "reviewedAt": "2026-08-08",
   "budgets": {
-    "maximumPackedBytes": 4000000,
-    "maximumUnpackedBytes": 24000000,
-    "maximumBrowserEntrypointBytes": 50000,
-    "maximumFiles": 70
+    "maximumPackedBytes": 2500000,
+    "maximumUnpackedBytes": 12500000,
+    "maximumBrowserEntrypointBytes": 45000,
+    "maximumFiles": 32
   },
   "requiredFiles": [
     "countrystatecity-npm/dist/index.browser.js",
