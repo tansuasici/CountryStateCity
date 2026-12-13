@@ -73,6 +73,8 @@ jobs:
       - run: npm run test:packed-entrypoints
       - name: Upload data quality reports
         if: always() && matrix.node-version == 22
+        # A convenience copy of committed files; a full artifact quota must not fail the tests.
+        continue-on-error: true
         uses: actions/upload-artifact@v7
         with:
           name: data-quality-report
