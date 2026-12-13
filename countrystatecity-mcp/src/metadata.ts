@@ -1,11 +1,8 @@
-// Named imports let the bundler keep only these fields instead of both whole files.
+// The version is inlined at build time; the data snapshot comes from the installed core package.
 import { version } from '../../package.json';
-import {
-  dataVersion,
-  digest,
-  digestAlgorithm,
-  generatedAt,
-} from '../../data/production-manifest.json';
+import productionManifest from '../../data/production-manifest.json' with { type: 'json' };
+
+const { dataVersion, digest, digestAlgorithm, generatedAt } = productionManifest;
 
 export const snapshotMetadata = Object.freeze({
   packageVersion: version,

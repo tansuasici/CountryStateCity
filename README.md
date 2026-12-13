@@ -118,7 +118,7 @@ For polygon containment, import a compatible GeoJSON boundary and use `PolygonLo
 
 ## MCP Integration
 
-Use location data directly in Claude Desktop and other MCP-compatible AI assistants.
+Use location data directly in Claude Desktop and other MCP-compatible AI assistants. Since 4.0 the server is the separate `@tansuasici/country-state-city-mcp` package.
 
 Add to your `claude_desktop_config.json`:
 
@@ -127,7 +127,7 @@ Add to your `claude_desktop_config.json`:
   "mcpServers": {
     "country-state-city": {
       "command": "npx",
-      "args": ["-y", "@tansuasici/country-state-city"]
+      "args": ["-y", "@tansuasici/country-state-city-mcp"]
     }
   }
 }

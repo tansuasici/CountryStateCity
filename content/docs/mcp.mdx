@@ -10,6 +10,12 @@ import { Steps, Step } from 'fumadocs-ui/components/steps';
 
 The **Model Context Protocol (MCP)** integration allows you to connect location data directly to Claude Desktop and other MCP-compatible AI assistants. Query countries, states, and cities through natural language.
 
+<Callout type="warn" title="Changed in 4.0">
+  The MCP server moved to its own package, `@tansuasici/country-state-city-mcp`. A configuration
+  that runs `npx -y @tansuasici/country-state-city` no longer starts a server; change the package
+  name as shown below. The command installed globally is still `country-state-city-mcp`.
+</Callout>
+
 ## Setup
 
 <Steps>
@@ -23,7 +29,7 @@ Open your Claude Desktop configuration file and add:
   "mcpServers": {
     "country-state-city": {
       "command": "npx",
-      "args": ["-y", "@tansuasici/country-state-city"]
+      "args": ["-y", "@tansuasici/country-state-city-mcp"]
     }
   }
 }

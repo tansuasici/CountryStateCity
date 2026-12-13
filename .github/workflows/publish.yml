@@ -32,3 +32,8 @@ jobs:
       - run: npm publish --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      # The MCP package depends on the core release above, so it is published second.
+      - run: npm publish --access public
+        working-directory: countrystatecity-mcp
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

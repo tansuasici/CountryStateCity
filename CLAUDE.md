@@ -73,7 +73,7 @@ country-state-city/
 │   │   ├── types.ts              # Package type definitions
 │   │   └── formatters.ts         # Package formatters
 │   └── dist/                     # Built package output
-├── countrystatecity-mcp/         # MCP server source
+├── countrystatecity-mcp/         # MCP server: separate package @tansuasici/country-state-city-mcp
 ├── source.config.ts              # Fumadocs MDX collection config
 ├── next.config.mjs               # Next.js config (wrapped with createMDX)
 ├── postcss.config.mjs            # PostCSS config (@tailwindcss/postcss)
@@ -89,7 +89,7 @@ country-state-city/
 npm run dev              # Start dev server (Turbopack)
 npm run build:prod       # Build for production (auto version bump)
 npm run build:lib        # Build NPM package with Rollup
-npm run build:mcp        # Build MCP server with esbuild
+npm run build:mcp        # Build the MCP package bin with esbuild
 npm run lint             # Run ESLint
 npm run test             # Run tests with Vitest
 ```
@@ -157,6 +157,7 @@ The `CountryStateCity` class uses static methods with lazy loading. Since 4.0 ev
 - **Website**: Nginx serves the static `out/` export from `/opt/countrystatecity/current/web`
 - **Hosted API**: A systemd-managed Node service listens only on `127.0.0.1:5310`; Nginx proxies `/api`
 - **NPM Package**: Published to npm as `@tansuasici/country-state-city`
+- **MCP Package**: `@tansuasici/country-state-city-mcp` (from `countrystatecity-mcp/`), published right after the core package with the same version; its bin imports the core package instead of bundling data
 - `prepublishOnly` hook runs `build:lib` before npm publish
 
 ## Important Considerations

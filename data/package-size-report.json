@@ -5,9 +5,9 @@
   "measuredAt": "2026-08-08T00:00:00.000Z",
   "passed": true,
   "measurement": {
-    "packedBytes": 2470999,
-    "unpackedBytes": 12101821,
-    "files": 29,
+    "packedBytes": 2286635,
+    "unpackedBytes": 11352197,
+    "files": 26,
     "browserEntrypointBytes": 40272
   },
   "budgets": {
@@ -18,9 +18,9 @@
   },
   "reductionBaseline": {
     "previousUnpackedBytes": 165785789,
-    "currentUnpackedBytes": 12101821,
-    "bytesRemoved": 153683968,
-    "reductionPercent": 92.7
+    "currentUnpackedBytes": 11352197,
+    "bytesRemoved": 154433592,
+    "reductionPercent": 93.15
   },
   "largestFiles": [
     {
@@ -34,10 +34,6 @@
     {
       "file": "data/admin/districts/tr.json",
       "bytes": 753596
-    },
-    {
-      "file": "countrystatecity-mcp/dist/index.js",
-      "bytes": 737795
     },
     {
       "file": "data/coverage-report.json",
@@ -65,30 +61,34 @@
     },
     {
       "file": "data/README.md",
-      "bytes": 19426
+      "bytes": 19435
     },
     {
       "file": "README.md",
-      "bytes": 15091
-    },
-    {
-      "file": "package.json",
-      "bytes": 12144
-    },
-    {
-      "file": "countrystatecity-mcp/dist/THIRD_PARTY_LICENSES.txt",
-      "bytes": 11441
+      "bytes": 15127
     },
     {
       "file": "countrystatecity-npm/README.md",
-      "bytes": 11357
+      "bytes": 11637
+    },
+    {
+      "file": "package.json",
+      "bytes": 11452
+    },
+    {
+      "file": "countrystatecity-npm/dist/types.d.ts",
+      "bytes": 8611
+    },
+    {
+      "file": "countrystatecity-npm/dist/index.d.ts",
+      "bytes": 5554
     }
   ],
   "violations": [],
   "decisions": {
     "node": "The Node entrypoint reconstructs full City objects lazily from the single column-oriented city asset instead of publishing the 89 MB canonical city source.",
     "browser": "The browser entrypoint references package JSON assets with import attributes; it no longer embeds a second copy of country, state, city, district, or coverage data.",
-    "mcp": "The MCP bundle reuses the Node runtime and the same column-oriented city asset.",
+    "mcp": "Since 4.0 the MCP server is the separate @tansuasici/country-state-city-mcp package, which depends on this package and reads its data files.",
     "countryShards": "Per-country shards remain deterministic repository/CDN artifacts but are excluded from the core npm package because shipping them beside the all-city asset would duplicate the dataset. A future optional shards package can publish them without changing the core API.",
     "auditEvidence": "Large verification evidence such as the 39 MB per-city Wikidata QID report remains available in the source repository and release artifacts, not in the runtime package."
   }

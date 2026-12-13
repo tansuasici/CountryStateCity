@@ -21,13 +21,34 @@ try {
     root
   );
   const tarball = path.join(temporaryRoot, JSON.parse(packResult.stdout)[0].filename);
+  // The MCP server is its own package since 4.0; install it next to the core tarball it depends on.
+  const mcpPackResult = run(
+    'npm',
+    ['pack', '--json', '--ignore-scripts', '--pack-destination', temporaryRoot],
+    path.join(root, 'countrystatecity-mcp')
+  );
+  const mcpTarball = path.join(temporaryRoot, JSON.parse(mcpPackResult.stdout)[0].filename);
+  assert.deepEqual(
+    JSON.parse(mcpPackResult.stdout)[0]
+      .files.map((file) => file.path)
+      .sort(),
+    ['LICENSE', 'README.md', 'dist/index.js', 'package.json']
+  );
   await writeFile(
     path.join(temporaryRoot, 'package.json'),
     `${JSON.stringify({ private: true, type: 'module' }, null, 2)}\n`
   );
   run(
     'npm',
-    ['install', '--ignore-scripts', '--no-audit', '--no-fund', '--no-package-lock', tarball],
+    [
+      'install',
+      '--ignore-scripts',
+      '--no-audit',
+      '--no-fund',
+      '--no-package-lock',
+      tarball,
+      mcpTarball,
+    ],
     temporaryRoot
   );
   await writeFile(
@@ -35,7 +56,6 @@ try {
     `
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
-import { fileURLToPath } from 'node:url';
 import { CountryStateCity as rootApi, decodeCities } from '@tansuasici/country-state-city';
 import { CountryStateCity as nodeApi } from '@tansuasici/country-state-city/node';
 import { CountryStateCity as browserApi } from '@tansuasici/country-state-city/browser';
@@ -76,8 +96,10 @@ for (const kept of ['districts/tr.json', 'coverage-report.json', 'production-man
 }
 const require = createRequire(import.meta.url);
 assert.equal(require('@tansuasici/country-state-city').CountryStateCity.getAllCountries().length, 250);
-const mcpPath = fileURLToPath(import.meta.resolve('@tansuasici/country-state-city/mcp'));
-console.log(JSON.stringify({ mcpPath }));
+await assert.rejects(import('@tansuasici/country-state-city/mcp'), {
+  code: 'ERR_PACKAGE_PATH_NOT_EXPORTED',
+});
+console.log('core entrypoints ok');
 `
   );
   const entrypoints = run(
@@ -85,7 +107,8 @@ console.log(JSON.stringify({ mcpPath }));
     [path.join(temporaryRoot, 'entrypoints.mjs')],
     unrelatedDirectory
   );
-  const { mcpPath } = JSON.parse(entrypoints.stdout.trim().split('\n').at(-1));
+  assert.equal(entrypoints.stdout.trim().split('\n').at(-1), 'core entrypoints ok');
+  const mcpPath = path.join(temporaryRoot, 'node_modules/.bin/country-state-city-mcp');
   // Published declarations must resolve every re-export and describe the async city API, under
   // both bundler and Node (nodenext) resolution; nodenext needs explicit .js extensions.
   await writeFile(
@@ -123,6 +146,10 @@ export { decode, cities, latitude };
   }
   assert((await readFile(mcpPath, 'utf8')).startsWith('#!/usr/bin/env node'));
   run('node', ['--check', mcpPath], temporaryRoot);
+  // The bin must read the snapshot from the installed core package, not carry its own copy.
+  const mcpSource = await readFile(mcpPath, 'utf8');
+  assert(mcpSource.includes('@tansuasici/country-state-city/data/production-manifest.json'));
+  assert(Buffer.byteLength(mcpSource) < 50_000, 'MCP bin bundles data or dependencies');
   const initialize = {
     jsonrpc: '2.0',
     id: 1,
@@ -133,10 +160,14 @@ export { decode, cities, latitude };
       clientInfo: { name: 'packed-test', version: '1.0.0' },
     },
   };
-  const mcp = run('node', [mcpPath], unrelatedDirectory, `${JSON.stringify(initialize)}\n`);
-  assert(JSON.parse(mcp.stdout.trim().split('\n')[0]).result.serverInfo, 'MCP did not initialize');
+  const mcp = run(mcpPath, [], unrelatedDirectory, `${JSON.stringify(initialize)}\n`);
+  const { serverInfo } = JSON.parse(mcp.stdout.trim().split('\n')[0]).result;
+  assert.equal(
+    serverInfo.version,
+    JSON.parse(await readFile(path.join(root, 'package.json'))).version
+  );
   console.log(
-    'Packed entrypoints passed: root ESM, Node ESM/CJS, browser ESM, city columns, published types, removed reference exports, and MCP.'
+    'Packed entrypoints passed: root ESM, Node ESM/CJS, browser ESM, city columns, published types, removed reference exports, and the separate MCP package.'
   );
 } finally {
   await rm(temporaryRoot, { recursive: true, force: true });

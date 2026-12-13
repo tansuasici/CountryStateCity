@@ -230,18 +230,18 @@ const publicId = toPublicId('city', 107863); // csc:city:107863
 const parsed = parsePublicId(publicId);
 ```
 
-Version-pair redirects and successors are published under `data/migrations/`.
+Version-pair redirects and successors are published by the website under `https://countrystatecity.tansuasici.com/data/reference/<version>/migrations/`.
 
 ## MCP server
 
-The package includes a stdio MCP server for compatible AI clients:
+Since 4.0 the stdio MCP server is its own package, [`@tansuasici/country-state-city-mcp`](https://www.npmjs.com/package/@tansuasici/country-state-city-mcp). It installs this package and reads the same data:
 
 ```json
 {
   "mcpServers": {
     "country-state-city": {
       "command": "npx",
-      "args": ["-y", "@tansuasici/country-state-city"]
+      "args": ["-y", "@tansuasici/country-state-city-mcp"]
     }
   }
 }
