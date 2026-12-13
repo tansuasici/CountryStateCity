@@ -1,6 +1,6 @@
 # Türkiye OSM boundary ETL review
 
-Reviewed: 2026-08-06
+Reviewed: 2026-08-06; central districts added 2026-12-13
 
 Linear: TAN-5525
 
@@ -8,7 +8,7 @@ Machine-readable report: [`turkey_osm_boundary_etl_report.json`](turkey_osm_boun
 
 ## Decision
 
-OpenStreetMap is a redistribution-compatible ODbL source for the optional Türkiye boundary layer. The pinned manifest reconciles exactly 81 province relations and 922 unique district relations to the CSC administrative layer. Six ambiguous district names use reviewed relation IDs; Wikidata IDs are not used because the legacy dataset contains known QID drift.
+OpenStreetMap is a redistribution-compatible ODbL source for the optional Türkiye boundary layer. The pinned manifest reconciles exactly 81 province relations and 973 unique district relations to the CSC administrative layer. Six ambiguous district names and the 51 central districts use reviewed relation IDs; Wikidata IDs are not used because the legacy dataset contains known QID drift.
 
 The normalized geometry is publishable as a **derived administrative visualization layer**. It is not a cadastral, legal, or survey-grade boundary product.
 
@@ -16,12 +16,14 @@ The normalized geometry is publishable as a **derived administrative visualizati
 
 The raw pinned relations remain unchanged and are audited separately in `sourceTopology`:
 
-- 13 positive-area district overlap pairs occur in Adana, Ankara, Diyarbakır, and Mersin.
+- 19 positive-area district overlap pairs occur between the pinned relations.
 - Ankara and Çankırı province relations overlap.
 - Eldivan and Şabanözü extend outside the pinned Çankırı province relation.
 - Province relations include administrative/maritime extents that district relations do not model identically.
 
 These findings are not hidden with a numeric tolerance and the raw province geometry is not presented as equivalent to district coverage.
+
+The 51 central district relations were read from the OpenStreetMap API on 2026-12-13, one request per relation; the other relations keep the 2026-08-06 snapshot named in the source manifest. Isparta Gönen is the one neighbour refreshed to its current version, because it handed about 36 km² to the central district after that snapshot and the older version would have claimed the area back. Other neighbours have changed in OpenStreetMap since August and were not refreshed.
 
 ## Published geometry model
 
@@ -34,7 +36,7 @@ Every repair records the pair, winner, trimmed district, source overlap area, ru
 
 ## Verified output
 
-- Exactly 81 province and 922 district Polygon/MultiPolygon features.
+- Exactly 81 province and 973 district Polygon/MultiPolygon features.
 - Unique CSC public IDs and unique pinned OSM relation IDs.
 - No invalid output feature.
 - No positive-area overlap in raw product geometry or any zoom profile.
@@ -43,7 +45,7 @@ Every repair records the pair, winner, trimmed district, source overlap area, ru
 - Deterministic raw GeoJSON, raw TopoJSON, and zoom-profile TopoJSON hashes.
 - Source attribution is `© OpenStreetMap contributors`, ODbL 1.0.
 
-The one-metre repair separation may create sub-map-scale slivers around the 13 repaired source overlaps. `coverageValid` therefore remains an informational diagnostic; the release gate requires valid, non-overlapping geometry and exact parent coverage under the documented model.
+The one-metre repair separation may create sub-map-scale slivers around the 19 repaired source overlaps. Slivers that only appear when projected edges return to geographic coordinates are trimmed by the same nearest-centre rule and are not listed as repairs. `coverageValid` therefore remains an informational diagnostic; the release gate requires valid, non-overlapping geometry and exact parent coverage under the documented model.
 
 ## Output profiles
 

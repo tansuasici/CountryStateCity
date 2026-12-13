@@ -1041,5 +1041,14 @@
         "wikidata": "Q206885"
       }
     }
+  ],
+  "refreshedRelations": [
+    {
+      "relationId": 1827189,
+      "version": 9,
+      "timestamp": "2026-08-24T16:22:53Z",
+      "changeset": 187947509,
+      "reason": "Isparta Gönen handed about 36 km² to the central district after the base snapshot; the older version would claim it back."
+    }
   ]
 }

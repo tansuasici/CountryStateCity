@@ -214,8 +214,11 @@ def build_level(level, entities, manifest, config, cache_dir, offline):
     # Relations reviewed after the base snapshot are read one by one from the OpenStreetMap API, so
     # adding them neither invalidates the cached chunks nor sends bulk queries to Overpass.
     reviewed = [item for item in entities if item.get("sourceSnapshotDate")]
+    # A refreshed relation stays in its base chunk, which keeps the cache key, and is replaced below.
     base_ids = [
-        item["osmRelationId"] for item in entities if not item.get("sourceSnapshotDate")
+        item["osmRelationId"]
+        for item in entities
+        if not item.get("sourceSnapshotDate") or item.get("refreshed")
     ]
     for index in range(0, len(base_ids), chunk_size):
         chunk = base_ids[index : index + chunk_size]
@@ -304,7 +307,9 @@ def load_chunk(level, index, relation_ids, manifest, config, cache_dir, offline)
     for endpoint in config["overpassEndpoints"]:
         for attempt in range(config["request"]["attemptsPerEndpoint"]):
             try:
-                request = urllib.request.Request(endpoint, data=encoded)
+                request = urllib.request.Request(
+                    endpoint, data=encoded, headers={"User-Agent": USER_AGENT}
+                )
                 with urllib.request.urlopen(
                     request, timeout=config["request"]["timeoutSeconds"] + 20
                 ) as response:

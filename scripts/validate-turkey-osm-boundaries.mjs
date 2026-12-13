@@ -24,8 +24,8 @@ assert.deepEqual(report.geometryModel, config.geometryModel);
 assert.equal(report.fetch.provinces.versionMismatches.length, 0);
 assert.equal(report.fetch.districts.versionMismatches.length, 0);
 assert.equal(report.sourceTopology.provinces.positiveAreaOverlapPairs, 1);
-assert.equal(report.sourceTopology.districts.positiveAreaOverlapPairs, 20);
-assert.equal(report.normalization.districtOverlapRepairs.length, 20);
+assert.equal(report.sourceTopology.districts.positiveAreaOverlapPairs, 19);
+assert.equal(report.normalization.districtOverlapRepairs.length, 19);
 assert.ok(
   report.normalization.districtOverlapRepairs.every(
     (item) =>
@@ -76,7 +76,7 @@ for (const [filename, expectedHash] of Object.entries(report.outputSha256)) {
 }
 
 console.log(
-  'Türkiye boundary layer passed: 81 provinces, 973 districts, 20 documented source-overlap repairs, valid non-overlapping output, and verified zoom-profile hashes.'
+  'Türkiye boundary layer passed: 81 provinces, 973 districts, 19 documented source-overlap repairs, valid non-overlapping output, and verified zoom-profile hashes.'
 );
 
 async function readJson(relativePath) {

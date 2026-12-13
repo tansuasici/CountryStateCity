@@ -113,6 +113,17 @@ export function applyToBoundaryManifest(manifest, supplement, states) {
     });
   }
 
+  // Neighbours whose border with a central district changed after the base snapshot.
+  for (const refreshed of supplement.refreshedRelations) {
+    const item = districts.find((district) => district.osmRelationId === refreshed.relationId);
+    if (!item) throw new Error(`Refreshed relation is not pinned: ${refreshed.relationId}`);
+    item.osmVersion = refreshed.version;
+    item.osmTimestamp = refreshed.timestamp;
+    item.osmChangeset = refreshed.changeset;
+    item.sourceSnapshotDate = supplement.snapshotDate;
+    item.refreshed = true;
+  }
+
   // Province names follow the canonical state records.
   for (const item of districts) item.stateName = statesById.get(item.stateId).name;
   for (const province of manifest.provinces) province.name = statesById.get(province.id).name;

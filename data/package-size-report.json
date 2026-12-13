@@ -5,8 +5,8 @@
   "measuredAt": "2026-08-08T00:00:00.000Z",
   "passed": true,
   "measurement": {
-    "packedBytes": 3976423,
-    "unpackedBytes": 23957160,
+    "packedBytes": 3976362,
+    "unpackedBytes": 23956514,
     "files": 63,
     "browserEntrypointBytes": 35902
   },
@@ -18,8 +18,8 @@
   },
   "reductionBaseline": {
     "previousUnpackedBytes": 165785789,
-    "currentUnpackedBytes": 23957160,
-    "bytesRemoved": 141828629,
+    "currentUnpackedBytes": 23956514,
+    "bytesRemoved": 141829275,
     "reductionPercent": 85.55
   },
   "largestFiles": [
@@ -37,7 +37,7 @@
     },
     {
       "file": "data/boundaries/tr/turkey-admin-z0-4.json",
-      "bytes": 1002623
+      "bytes": 1001878
     },
     {
       "file": "countrystatecity-mcp/dist/index.js",

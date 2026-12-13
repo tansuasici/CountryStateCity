@@ -8288,12 +8288,14 @@
       "officialCodeStatus": "not-published-by-validation-source",
       "matchMethod": "canonical-name-and-network",
       "osmRelationId": 1827189,
-      "osmVersion": 8,
-      "osmTimestamp": "2024-12-30T15:14:42Z",
-      "osmChangeset": 160796434,
+      "osmVersion": 9,
+      "osmTimestamp": "2026-08-24T16:22:53Z",
+      "osmChangeset": 187947509,
       "osmName": "Gönen",
       "osmNetwork": "TR32-districts",
-      "osmWikidataId": "Q1559368"
+      "osmWikidataId": "Q1559368",
+      "sourceSnapshotDate": "2026-12-13T18:19:04Z",
+      "refreshed": true
     },
     {
       "id": 107989,

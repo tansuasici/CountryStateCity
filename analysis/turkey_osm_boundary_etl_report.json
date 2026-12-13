@@ -14,7 +14,7 @@
         { "cache": "districts-007-46740b723b106da9.json", "source": "cache" },
         { "cache": "districts-008-0e7c85d23526bf95.json", "source": "cache" },
         { "cache": "districts-009-c785ebfc49701f63.json", "source": "cache" },
-        { "relations": 51, "source": "openstreetmap-api" }
+        { "relations": 52, "source": "openstreetmap-api" }
       ],
       "versionMismatches": []
     },
@@ -153,16 +153,6 @@
         "winner": "csc:district:107611"
       },
       {
-        "areaSquareMeters": 35737409.53957758,
-        "iteration": 1,
-        "left": "csc:district:107707",
-        "right": "csc:district:107850",
-        "rule": "nearest-published-district-centre",
-        "separationMeters": 1,
-        "trimmed": "csc:district:107850",
-        "winner": "csc:district:107707"
-      },
-      {
         "areaSquareMeters": 719.0714152935077,
         "iteration": 1,
         "left": "csc:district:107727",
@@ -235,12 +225,12 @@
     ]
   },
   "outputSha256": {
-    "turkey-admin-z0-4.topojson": "d539b7ef4d13d581d0a9c8c55cf90577a1a20b367a90f4af7244b0fbca613dff",
-    "turkey-admin-z5-7.topojson": "d606207c90271ec9f9eb14626f02038f2f25691262938e21252c91db5af2fe28",
-    "turkey-admin-z8-plus.topojson": "96bb0e76eec177be89be20a669e3a7a8555ffb87c4a8b89c2869f7370044bc91",
-    "turkey-admin.topojson": "77264a8aba78eef333be19413d1ea1d9bbd4109b33037f23ea1523d48e8c500c",
-    "turkey-districts.geojson": "8d5059eb4797366076a3fbb4a882c6a277f373e54ec7a2be21c3ba4c55e403a3",
-    "turkey-provinces.geojson": "7acd7a50432e9d20b91ba365570c693af2de93960f1ff960f33cc52b8fa5be5f"
+    "turkey-admin-z0-4.topojson": "3e6060b8cde528c9a75e21f5d5a126c838b7de3ae5e51eeeb57056966def9168",
+    "turkey-admin-z5-7.topojson": "fbd3691d6f42ca10d3181567b3746a6ca30bdfbe7d2ccffc39069090b715b52f",
+    "turkey-admin-z8-plus.topojson": "836c2ad4794d4633c4d8b553f398269d132f133b3d8e146fa928167c47dadf06",
+    "turkey-admin.topojson": "63fc79f21a4b55ae39f7792be64eda3430ae3689b62b7babff362c592133c9ad",
+    "turkey-districts.geojson": "1433dbcd99cb47309935e9d10907eca818f9f86bf7ed0658374f58852402906c",
+    "turkey-provinces.geojson": "526123c65a70d665a2afa77fabbf15242e998cf855a1ea0e748a0c7859106a5e"
   },
   "qualityGate": {
     "checks": {
@@ -261,7 +251,7 @@
       "method": "shared-coverage-simplify-then-normalize-overlaps",
       "nonOverlappingGeometry": true,
       "overlapRepairs": [],
-      "sha256": "d539b7ef4d13d581d0a9c8c55cf90577a1a20b367a90f4af7244b0fbca613dff",
+      "sha256": "3e6060b8cde528c9a75e21f5d5a126c838b7de3ae5e51eeeb57056966def9168",
       "toleranceMeters": 5000,
       "validGeometry": true
     },
@@ -281,7 +271,7 @@
           "winner": "csc:district:107202"
         }
       ],
-      "sha256": "d606207c90271ec9f9eb14626f02038f2f25691262938e21252c91db5af2fe28",
+      "sha256": "fbd3691d6f42ca10d3181567b3746a6ca30bdfbe7d2ccffc39069090b715b52f",
       "toleranceMeters": 1000,
       "validGeometry": true
     },
@@ -311,7 +301,7 @@
           "winner": "csc:district:107202"
         }
       ],
-      "sha256": "96bb0e76eec177be89be20a669e3a7a8555ffb87c4a8b89c2869f7370044bc91",
+      "sha256": "836c2ad4794d4633c4d8b553f398269d132f133b3d8e146fa928167c47dadf06",
       "toleranceMeters": 100,
       "validGeometry": true
     }
@@ -398,11 +388,6 @@
           "right": "csc:district:108106"
         },
         {
-          "areaDegreesSquared": 0.00227642482798001,
-          "left": "csc:district:107707",
-          "right": "csc:district:107850"
-        },
-        {
           "areaDegreesSquared": 8.309864839836847e-11,
           "left": "csc:district:107079",
           "right": "csc:district:108536"
@@ -433,7 +418,7 @@
           "right": "csc:district:108178"
         }
       ],
-      "positiveAreaOverlapPairs": 20
+      "positiveAreaOverlapPairs": 19
     },
     "provinces": {
       "coverageValid": false,

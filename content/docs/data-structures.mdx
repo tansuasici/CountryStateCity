@@ -165,6 +165,7 @@ interface District {
   stateId: number;
   stateCode: string;
   stateName: string;
+  isCentralDistrict?: boolean; // the Merkez district of a non-metropolitan province
   latitude: string;
   longitude: string;
   coordinateStatus: 'source' | 'corroborated' | 'corrected' | 'review-required';
