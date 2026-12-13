@@ -1,40 +1,11 @@
 // Turns the published data files into the records both package entries return. The data files keep
 // coordinates as text; the API returns numbers, and null where a record has no coordinate.
-import type { City, Country, District, State } from './types';
-import { decodeCities, type CityColumns } from './city-columns';
-import { deriveCityEntityClassification } from './entity-levels';
+import type { City, Country, District, State } from './types.js';
+import { decodeCities, type CityColumns } from './city-columns.js';
+import { deriveCityEntityClassification } from './entity-levels.js';
+import { withNumericCoordinates, type WithTextCoordinates } from './coordinates.js';
 
-type WithTextCoordinates<T> = Omit<T, 'latitude' | 'longitude'> & {
-  latitude: string | number | null;
-  longitude: string | number | null;
-};
-
-export function toCoordinate(value: string | number | null | undefined): number | null {
-  if (value === null || value === undefined) return null;
-  if (typeof value === 'string' && value.trim() === '') return null;
-  const coordinate = typeof value === 'number' ? value : Number(value);
-  return Number.isFinite(coordinate) ? coordinate : null;
-}
-
-function withNumericCoordinates<T extends { latitude: unknown; longitude: unknown }>(
-  record: WithTextCoordinates<T>
-): T {
-  return {
-    ...record,
-    latitude: toCoordinate(record.latitude),
-    longitude: toCoordinate(record.longitude),
-  } as unknown as T;
-}
-
-export function buildCountries(rows: unknown[]): Country[] {
-  return (rows as WithTextCoordinates<Country>[]).map((row) =>
-    withNumericCoordinates<Country>(row)
-  );
-}
-
-export function buildStates(rows: unknown[]): State[] {
-  return (rows as WithTextCoordinates<State>[]).map((row) => withNumericCoordinates<State>(row));
-}
+export { buildCountries, buildStates, toCoordinate } from './coordinates.js';
 
 export function buildDistricts(rows: unknown[]): District[] {
   return (rows as WithTextCoordinates<District>[]).map((row) => {

@@ -5,9 +5,9 @@
   "measuredAt": "2026-08-08T00:00:00.000Z",
   "passed": true,
   "measurement": {
-    "packedBytes": 2961961,
-    "unpackedBytes": 16599608,
-    "files": 63,
+    "packedBytes": 2962577,
+    "unpackedBytes": 16601380,
+    "files": 64,
     "browserEntrypointBytes": 40272
   },
   "budgets": {
@@ -18,8 +18,8 @@
   },
   "reductionBaseline": {
     "previousUnpackedBytes": 165785789,
-    "currentUnpackedBytes": 16599608,
-    "bytesRemoved": 149186181,
+    "currentUnpackedBytes": 16601380,
+    "bytesRemoved": 149184409,
     "reductionPercent": 89.99
   },
   "largestFiles": [
@@ -69,11 +69,11 @@
     },
     {
       "file": "countrystatecity-npm/dist/index.node.cjs",
-      "bytes": 67627
+      "bytes": 67628
     },
     {
       "file": "countrystatecity-npm/dist/index.node.mjs",
-      "bytes": 65874
+      "bytes": 65875
     },
     {
       "file": "data/quality-report.json",

@@ -1,4 +1,4 @@
-import type { Country, CountryTranslationAlias, CountryTranslationLocale } from './types';
+import type { Country, CountryTranslationAlias, CountryTranslationLocale } from './types.js';
 
 const DEPRECATED_ALIASES: Record<CountryTranslationAlias, CountryTranslationLocale> = {
   br: 'pt-BR',

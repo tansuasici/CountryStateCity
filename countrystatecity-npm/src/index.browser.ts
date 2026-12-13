@@ -15,8 +15,8 @@ import {
   CoordinatePoint,
   NearestCenterOptions,
   NearestCenterResult,
-} from './types';
-import { DataFormatter } from './formatters';
+} from './types.js';
+import { DataFormatter } from './formatters.js';
 import {
   buildCities,
   buildCountries,
@@ -26,20 +26,20 @@ import {
   NEAREST_DEFAULT_TYPES,
   SEARCH_DEFAULT_TYPES,
   type DatasetCounts,
-} from './records';
+} from './records.js';
 import {
   getCountryTranslation as resolveCountryTranslation,
   getCountryTranslations as resolveCountryTranslations,
-} from './translations';
-import { getTimezoneOffset as observeTimezoneOffset } from './timezones';
-import { CenterReverseGeocoder } from './reverse-geocoding';
+} from './translations.js';
+import { getTimezoneOffset as observeTimezoneOffset } from './timezones.js';
+import { CenterReverseGeocoder } from './reverse-geocoding.js';
 import {
   createLocationSearchEntities,
   LocationSearchIndex,
   type LocationAliasPolicy,
   type LocationSearchMatch,
   type LocationSearchOptions,
-} from './search';
+} from './search.js';
 
 // Import JSON data directly for browser compatibility
 import countriesData from '../../data/country.json' with { type: 'json' };
@@ -49,21 +49,21 @@ import coverageReportData from '../../data/coverage-report.json' with { type: 'j
 import productionManifestData from '../../data/production-manifest.json' with { type: 'json' };
 import searchAliasPolicyData from '../../data/search/alias-policy.json' with { type: 'json' };
 
-export * from './types';
-export * from './location-names';
-export * from './public-id';
-export * from './translations';
-export * from './timezones';
-export * from './reverse-geocoding';
-export * from './search';
-export { DataFormatter } from './formatters';
+export * from './types.js';
+export * from './location-names.js';
+export * from './public-id.js';
+export * from './translations.js';
+export * from './timezones.js';
+export * from './reverse-geocoding.js';
+export * from './search.js';
+export { DataFormatter } from './formatters.js';
 export {
   decodeCities,
   CITY_COLUMNS_FORMAT,
   CITY_COLUMNS_FORMAT_VERSION,
   type CityColumns,
   type CityRow,
-} from './city-columns';
+} from './city-columns.js';
 
 /** Case folding that also lets `istanbul` match `İstanbul`. */
 const foldCase = (value: string) => value.replace(/İ/g, 'i').toLowerCase();

@@ -1,4 +1,4 @@
-import type { City, GeographicEntityClassification, State } from './types';
+import type { City, GeographicEntityClassification, State } from './types.js';
 
 const ADMINISTRATIVE_PLACE_TYPES: Array<[string, string]> = [
   ['shahrestān', 'shahrestan'],

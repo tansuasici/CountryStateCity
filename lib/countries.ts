@@ -1,7 +1,7 @@
 import countriesData from '@/data/country.json';
 import statesData from '@/data/state.json';
 import { deriveCityEntityClassification } from '@/countrystatecity-npm/src/entity-levels';
-import { buildCountries, buildStates } from '@/countrystatecity-npm/src/records';
+import { buildCountries, buildStates } from '@/countrystatecity-npm/src/coordinates';
 import type { Country, State, City } from '@/types';
 import { STATS } from '@/lib/stats';
 

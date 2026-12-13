@@ -83,36 +83,41 @@ console.log(JSON.stringify({ mcpPath }));
     unrelatedDirectory
   );
   const { mcpPath } = JSON.parse(entrypoints.stdout.trim().split('\n').at(-1));
-  // Published declarations must resolve every re-export and describe the async city API.
-  // (bundler resolution: the declarations use extensionless relative imports, which nodenext rejects.)
+  // Published declarations must resolve every re-export and describe the async city API, under
+  // both bundler and Node (nodenext) resolution; nodenext needs explicit .js extensions.
   await writeFile(
     path.join(temporaryRoot, 'consumer.ts'),
     `
 import { CountryStateCity, decodeCities, type City, type CityColumns } from '@tansuasici/country-state-city';
 const decode: (file: CityColumns) => ReturnType<typeof decodeCities> = decodeCities;
 const cities: City[] | string = await CountryStateCity.getCitiesByStateId(2170);
-const latitude: number | null = CountryStateCity.getAllCountries()[0] ? 0 : null;
+const latitude: number | null = CountryStateCity.getCountryByIso2('TR')?.latitude ?? null;
 // @ts-expect-error city methods return a Promise that must be awaited
 CountryStateCity.getCitiesByStateId(2170).length;
 export { decode, cities, latitude };
 `
   );
-  run(
-    'node',
-    [
-      path.join(root, 'node_modules/typescript/bin/tsc'),
-      '--noEmit',
-      '--strict',
-      '--target',
-      'es2022',
-      '--module',
-      'esnext',
-      '--moduleResolution',
-      'bundler',
-      'consumer.ts',
-    ],
-    temporaryRoot
-  );
+  for (const [module, moduleResolution] of [
+    ['esnext', 'bundler'],
+    ['nodenext', 'nodenext'],
+  ]) {
+    run(
+      'node',
+      [
+        path.join(root, 'node_modules/typescript/bin/tsc'),
+        '--noEmit',
+        '--strict',
+        '--target',
+        'es2022',
+        '--module',
+        module,
+        '--moduleResolution',
+        moduleResolution,
+        'consumer.ts',
+      ],
+      temporaryRoot
+    );
+  }
   assert((await readFile(mcpPath, 'utf8')).startsWith('#!/usr/bin/env node'));
   run('node', ['--check', mcpPath], temporaryRoot);
   const initialize = {
