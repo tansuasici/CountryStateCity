@@ -1,0 +1,1054 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2026-12-13T18:19:04Z",
+  "reviewedAt": "2026-12-13",
+  "note": "Central (Merkez) districts of the 51 non-metropolitan provinces. They have no kaymakamlik, so the official governorate list used for the other 922 districts does not contain them.",
+  "sources": [
+    {
+      "id": "openstreetmap",
+      "license": "ODbL-1.0",
+      "role": "boundary relation and admin-centre coordinate"
+    },
+    {
+      "id": "geonames",
+      "license": "CC-BY-4.0",
+      "role": "ADM2 identity"
+    },
+    {
+      "id": "wikidata",
+      "license": "CC0-1.0",
+      "role": "district item identity"
+    }
+  ],
+  "districts": [
+    {
+      "stateCode": "02",
+      "stateId": 2155,
+      "districtId": 108194,
+      "newIdentity": false,
+      "geoNameId": 7732069,
+      "wikiDataId": "Q13428422",
+      "latitude": "37.76029850",
+      "longitude": "38.27729860",
+      "osmNodeId": 26487468,
+      "osm": {
+        "relationId": 1825792,
+        "version": 17,
+        "timestamp": "2025-11-30T12:00:22Z",
+        "changeset": 175309847,
+        "name": "Adıyaman Merkez",
+        "network": "TR02-districts",
+        "wikidata": "Q168197"
+      }
+    },
+    {
+      "stateCode": "03",
+      "stateId": 2179,
+      "districtId": 108190,
+      "newIdentity": false,
+      "geoNameId": 7732070,
+      "wikiDataId": "Q1911729",
+      "latitude": "38.75685970",
+      "longitude": "30.53870440",
+      "osmNodeId": 25869720,
+      "osm": {
+        "relationId": 1263753,
+        "version": 11,
+        "timestamp": "2024-05-19T08:56:06Z",
+        "changeset": 151524266,
+        "name": "Afyonkarahisar Merkez",
+        "network": "TR03-districts",
+        "wikidata": "Q166824"
+      }
+    },
+    {
+      "stateCode": "04",
+      "stateId": 2193,
+      "districtId": 107244,
+      "newIdentity": false,
+      "geoNameId": 11778423,
+      "wikiDataId": "Q13432975",
+      "latitude": "39.71912500",
+      "longitude": "43.05048940",
+      "osmNodeId": 26486334,
+      "osm": {
+        "relationId": 1837704,
+        "version": 19,
+        "timestamp": "2026-03-03T10:29:44Z",
+        "changeset": 179294492,
+        "name": "Ağrı Merkez",
+        "network": "TR04-districts",
+        "wikidata": "Q199575"
+      }
+    },
+    {
+      "stateCode": "05",
+      "stateId": 2161,
+      "districtId": 999105,
+      "newIdentity": true,
+      "geoNameId": 7732078,
+      "wikiDataId": "Q21810719",
+      "latitude": "40.65032480",
+      "longitude": "35.83291480",
+      "osmNodeId": 26482974,
+      "osm": {
+        "relationId": 1837141,
+        "version": 17,
+        "timestamp": "2024-12-30T16:36:34Z",
+        "changeset": 160799954,
+        "name": "Amasya Merkez",
+        "network": "TR05-districts",
+        "wikidata": "Q170532"
+      }
+    },
+    {
+      "stateCode": "08",
+      "stateId": 2191,
+      "districtId": 999108,
+      "newIdentity": true,
+      "geoNameId": 13308779,
+      "wikiDataId": "Q13430625",
+      "latitude": "41.18308110",
+      "longitude": "41.82874480",
+      "osmNodeId": 26482975,
+      "osm": {
+        "relationId": 1838464,
+        "version": 12,
+        "timestamp": "2025-02-09T22:04:22Z",
+        "changeset": 162330247,
+        "name": "Artvin Merkez",
+        "network": "TR08-districts",
+        "wikidata": "Q193445"
+      }
+    },
+    {
+      "stateCode": "11",
+      "stateId": 2221,
+      "districtId": 107356,
+      "newIdentity": false,
+      "geoNameId": 13308771,
+      "wikiDataId": "Q2499235",
+      "latitude": "40.14351010",
+      "longitude": "29.97529110",
+      "osmNodeId": 25869729,
+      "osm": {
+        "relationId": 1238969,
+        "version": 11,
+        "timestamp": "2024-05-31T08:24:36Z",
+        "changeset": 152068201,
+        "name": "Bilecik Merkez",
+        "network": "TR11-districts",
+        "wikidata": "Q208006"
+      }
+    },
+    {
+      "stateCode": "12",
+      "stateId": 2153,
+      "districtId": 108182,
+      "newIdentity": false,
+      "geoNameId": 7732205,
+      "wikiDataId": "Q1812528",
+      "latitude": "38.88612650",
+      "longitude": "40.49723330",
+      "osmNodeId": 26486414,
+      "osm": {
+        "relationId": 1836191,
+        "version": 11,
+        "timestamp": "2024-05-19T09:48:28Z",
+        "changeset": 151526299,
+        "name": "Bingöl Merkez",
+        "network": "TR12-districts",
+        "wikidata": "Q208472"
+      }
+    },
+    {
+      "stateCode": "13",
+      "stateId": 2215,
+      "districtId": 108189,
+      "newIdentity": false,
+      "geoNameId": 7732206,
+      "wikiDataId": "Q2550582",
+      "latitude": "38.40205390",
+      "longitude": "42.10845680",
+      "osmNodeId": 26486498,
+      "osm": {
+        "relationId": 1836397,
+        "version": 26,
+        "timestamp": "2024-05-19T09:52:00Z",
+        "changeset": 151526443,
+        "name": "Bitlis Merkez",
+        "network": "TR13-districts",
+        "wikidata": "Q83531"
+      }
+    },
+    {
+      "stateCode": "14",
+      "stateId": 2172,
+      "districtId": 107366,
+      "newIdentity": false,
+      "geoNameId": 13308778,
+      "wikiDataId": "Q2680945",
+      "latitude": "40.73329530",
+      "longitude": "31.61104790",
+      "osmNodeId": 3479054194,
+      "osm": {
+        "relationId": 1795630,
+        "version": 54,
+        "timestamp": "2026-08-26T01:30:34Z",
+        "changeset": 188018203,
+        "name": "Bolu Merkez",
+        "network": "TR14-districts",
+        "wikidata": "Q200951"
+      }
+    },
+    {
+      "stateCode": "15",
+      "stateId": 2209,
+      "districtId": 108180,
+      "newIdentity": false,
+      "geoNameId": 7732207,
+      "wikiDataId": "Q2198994",
+      "latitude": "37.72483940",
+      "longitude": "30.28872860",
+      "osmNodeId": 25869752,
+      "osm": {
+        "relationId": 1280048,
+        "version": 10,
+        "timestamp": "2024-05-17T16:22:21Z",
+        "changeset": 151462619,
+        "name": "Burdur Merkez",
+        "network": "TR15-districts",
+        "wikidata": "Q211811"
+      }
+    },
+    {
+      "stateCode": "17",
+      "stateId": 2216,
+      "districtId": 108193,
+      "newIdentity": false,
+      "geoNameId": 7732344,
+      "wikiDataId": "Q1967623",
+      "latitude": "40.14627100",
+      "longitude": "26.40288920",
+      "osmNodeId": 25869575,
+      "osm": {
+        "relationId": 1816280,
+        "version": 24,
+        "timestamp": "2026-11-13T00:59:34Z",
+        "changeset": 191869180,
+        "name": "Çanakkale Merkez",
+        "network": "TR17-districts",
+        "wikidata": "Q199712"
+      }
+    },
+    {
+      "stateCode": "18",
+      "stateId": 2168,
+      "districtId": 153353,
+      "newIdentity": false,
+      "geoNameId": 13308782,
+      "wikiDataId": "Q2739668",
+      "latitude": "40.59719470",
+      "longitude": "33.62127040",
+      "osmNodeId": 5798692759,
+      "osm": {
+        "relationId": 1647154,
+        "version": 25,
+        "timestamp": "2026-11-13T01:14:55Z",
+        "changeset": 191869545,
+        "name": "Çankırı Merkez",
+        "network": "TR18-districts",
+        "wikidata": "Q209925"
+      }
+    },
+    {
+      "stateCode": "19",
+      "stateId": 2173,
+      "districtId": 999119,
+      "newIdentity": true,
+      "geoNameId": 7732348,
+      "wikiDataId": "Q25399088",
+      "latitude": "40.54991060",
+      "longitude": "34.95373440",
+      "osmNodeId": 26483306,
+      "osm": {
+        "relationId": 1331279,
+        "version": 6,
+        "timestamp": "2024-05-31T08:24:36Z",
+        "changeset": 152068201,
+        "name": "Çorum Merkez",
+        "network": "TR19-districts",
+        "wikidata": "Q206900"
+      }
+    },
+    {
+      "stateCode": "22",
+      "stateId": 2151,
+      "districtId": 107549,
+      "newIdentity": false,
+      "geoNameId": 13308783,
+      "wikiDataId": "Q1911990",
+      "latitude": "41.67593270",
+      "longitude": "26.55872250",
+      "osmNodeId": 25869574,
+      "osm": {
+        "relationId": 1834221,
+        "version": 47,
+        "timestamp": "2026-09-21T20:54:01Z",
+        "changeset": 189368614,
+        "name": "Edirne Merkez",
+        "network": "TR22-districts",
+        "wikidata": "Q43387"
+      }
+    },
+    {
+      "stateCode": "23",
+      "stateId": 2159,
+      "districtId": 107558,
+      "newIdentity": false,
+      "geoNameId": 7732370,
+      "wikiDataId": "Q2963425",
+      "latitude": "38.67471640",
+      "longitude": "39.22271350",
+      "osmNodeId": 26486523,
+      "osm": {
+        "relationId": 1830507,
+        "version": 19,
+        "timestamp": "2024-05-30T10:07:11Z",
+        "changeset": 152026181,
+        "name": "Elâzığ Merkez",
+        "network": "TR23-districts",
+        "wikidata": "Q174060"
+      }
+    },
+    {
+      "stateCode": "24",
+      "stateId": 2160,
+      "districtId": 107602,
+      "newIdentity": false,
+      "geoNameId": 13308784,
+      "wikiDataId": "Q4881497",
+      "latitude": "39.74675520",
+      "longitude": "39.49103000",
+      "osmNodeId": 26486753,
+      "osm": {
+        "relationId": 1754243,
+        "version": 14,
+        "timestamp": "2026-11-13T01:01:31Z",
+        "changeset": 191869231,
+        "name": "Erzincan Merkez",
+        "network": "TR24-districts",
+        "wikidata": "Q136217"
+      }
+    },
+    {
+      "stateCode": "28",
+      "stateId": 2186,
+      "districtId": 107675,
+      "newIdentity": false,
+      "geoNameId": 7732374,
+      "wikiDataId": "Q2912751",
+      "latitude": "40.91763460",
+      "longitude": "38.38415340",
+      "osmNodeId": 26483307,
+      "osm": {
+        "relationId": 1835986,
+        "version": 12,
+        "timestamp": "2026-09-11T12:47:55Z",
+        "changeset": 188870920,
+        "name": "Giresun Merkez",
+        "network": "TR28-districts",
+        "wikidata": "Q201095"
+      }
+    },
+    {
+      "stateCode": "29",
+      "stateId": 2204,
+      "districtId": 107677,
+      "newIdentity": false,
+      "geoNameId": 7732375,
+      "wikiDataId": "Q1999114",
+      "latitude": "40.46178440",
+      "longitude": "39.47573390",
+      "osmNodeId": 26483350,
+      "osm": {
+        "relationId": 1835700,
+        "version": 17,
+        "timestamp": "2025-10-01T05:53:48Z",
+        "changeset": 172689090,
+        "name": "Gümüşhane Merkez",
+        "network": "TR29-districts",
+        "wikidata": "Q214303"
+      }
+    },
+    {
+      "stateCode": "30",
+      "stateId": 2190,
+      "districtId": 107774,
+      "newIdentity": false,
+      "geoNameId": 13308785,
+      "wikiDataId": "Q2209990",
+      "latitude": "37.57669590",
+      "longitude": "43.73778620",
+      "osmNodeId": 26480484,
+      "osm": {
+        "relationId": 1381572,
+        "version": 12,
+        "timestamp": "2024-05-19T09:11:06Z",
+        "changeset": 151524869,
+        "name": "Hakkari Merkez",
+        "network": "TR30-districts",
+        "wikidata": "Q206895"
+      }
+    },
+    {
+      "stateCode": "32",
+      "stateId": 2222,
+      "districtId": 107850,
+      "newIdentity": false,
+      "geoNameId": 13308770,
+      "wikiDataId": "Q2204619",
+      "latitude": "37.76367220",
+      "longitude": "30.55505690",
+      "osmNodeId": 212488422,
+      "osm": {
+        "relationId": 1827190,
+        "version": 20,
+        "timestamp": "2026-08-24T18:55:20Z",
+        "changeset": 187954881,
+        "name": "Isparta Merkez",
+        "network": "TR32-districts",
+        "wikidata": "Q171031"
+      }
+    },
+    {
+      "stateCode": "36",
+      "stateId": 2208,
+      "districtId": 107931,
+      "newIdentity": false,
+      "geoNameId": 13308773,
+      "wikiDataId": "Q2583548",
+      "latitude": "40.60707610",
+      "longitude": "43.09475210",
+      "osmNodeId": 26486777,
+      "osm": {
+        "relationId": 1838392,
+        "version": 7,
+        "timestamp": "2024-05-30T12:33:43Z",
+        "changeset": 152033105,
+        "name": "Kars Merkez",
+        "network": "TR36-districts",
+        "wikidata": "Q127063"
+      }
+    },
+    {
+      "stateCode": "37",
+      "stateId": 2197,
+      "districtId": 107939,
+      "newIdentity": false,
+      "geoNameId": 13308787,
+      "wikiDataId": "Q1958465",
+      "latitude": "41.37653590",
+      "longitude": "33.77700870",
+      "osmNodeId": 26485876,
+      "osm": {
+        "relationId": 1801994,
+        "version": 27,
+        "timestamp": "2025-05-23T22:02:10Z",
+        "changeset": 166675676,
+        "name": "Kastamonu Merkez",
+        "network": "TR37-districts",
+        "wikidata": "Q155915"
+      }
+    },
+    {
+      "stateCode": "39",
+      "stateId": 2176,
+      "districtId": 108106,
+      "newIdentity": false,
+      "geoNameId": 13308788,
+      "wikiDataId": "Q13746545",
+      "latitude": "41.73702230",
+      "longitude": "27.22355230",
+      "osmNodeId": 25869577,
+      "osm": {
+        "relationId": 1834227,
+        "version": 70,
+        "timestamp": "2026-11-13T01:16:40Z",
+        "changeset": 191869583,
+        "name": "Kırklareli Merkez",
+        "network": "TR39-districts",
+        "wikidata": "Q206903"
+      }
+    },
+    {
+      "stateCode": "40",
+      "stateId": 2180,
+      "districtId": 108110,
+      "newIdentity": false,
+      "geoNameId": 13308775,
+      "wikiDataId": "Q1945209",
+      "latitude": "39.14611420",
+      "longitude": "34.16055870",
+      "osmNodeId": 26482519,
+      "osm": {
+        "relationId": 1830538,
+        "version": 16,
+        "timestamp": "2026-06-16T11:28:01Z",
+        "changeset": 184177029,
+        "name": "Kırşehir Merkez",
+        "network": "TR40-districts",
+        "wikidata": "Q208005"
+      }
+    },
+    {
+      "stateCode": "43",
+      "stateId": 2149,
+      "districtId": 108092,
+      "newIdentity": false,
+      "geoNameId": 13308789,
+      "wikiDataId": "Q1958902",
+      "latitude": "39.41991060",
+      "longitude": "29.98578860",
+      "osmNodeId": 25869815,
+      "osm": {
+        "relationId": 1824951,
+        "version": 14,
+        "timestamp": "2026-11-12T17:58:42Z",
+        "changeset": 191854975,
+        "name": "Kütahya Merkez",
+        "network": "TR43-districts",
+        "wikidata": "Q188894"
+      }
+    },
+    {
+      "stateCode": "49",
+      "stateId": 2162,
+      "districtId": 999149,
+      "newIdentity": true,
+      "geoNameId": 7732944,
+      "wikiDataId": "Q2012030",
+      "latitude": "38.73222210",
+      "longitude": "41.48989250",
+      "osmNodeId": 26486736,
+      "osm": {
+        "relationId": 1831013,
+        "version": 16,
+        "timestamp": "2024-05-28T11:09:43Z",
+        "changeset": 151938836,
+        "name": "Muş Merkez",
+        "network": "TR49-districts",
+        "wikidata": "Q118995"
+      }
+    },
+    {
+      "stateCode": "50",
+      "stateId": 2196,
+      "districtId": 999991,
+      "newIdentity": false,
+      "geoNameId": 7732945,
+      "wikiDataId": "Q2440301",
+      "latitude": "38.62503890",
+      "longitude": "34.71506850",
+      "osmNodeId": 26482523,
+      "osm": {
+        "relationId": 282342,
+        "version": 21,
+        "timestamp": "2025-11-26T19:08:57Z",
+        "changeset": 175168381,
+        "name": "Nevşehir Merkez",
+        "network": "TR50-districts",
+        "wikidata": "Q430693"
+      }
+    },
+    {
+      "stateCode": "51",
+      "stateId": 2189,
+      "districtId": 999992,
+      "newIdentity": false,
+      "geoNameId": 7732948,
+      "wikiDataId": "Q2184900",
+      "latitude": "37.96984900",
+      "longitude": "34.67644950",
+      "osmNodeId": 26482716,
+      "osm": {
+        "relationId": 1249730,
+        "version": 34,
+        "timestamp": "2025-11-10T09:03:21Z",
+        "changeset": 174451887,
+        "name": "Niğde Merkez",
+        "network": "TR51-districts",
+        "wikidata": "Q194146"
+      }
+    },
+    {
+      "stateCode": "53",
+      "stateId": 2219,
+      "districtId": 108371,
+      "newIdentity": false,
+      "geoNameId": 13308777,
+      "wikiDataId": "Q2282923",
+      "latitude": "41.02482490",
+      "longitude": "40.51991420",
+      "osmNodeId": 26486097,
+      "osm": {
+        "relationId": 1838682,
+        "version": 38,
+        "timestamp": "2026-11-30T20:15:13Z",
+        "changeset": 192678894,
+        "name": "Rize Merkez",
+        "network": "TR-53-counties",
+        "wikidata": "Q201101"
+      }
+    },
+    {
+      "stateCode": "56",
+      "stateId": 2207,
+      "districtId": 108457,
+      "newIdentity": false,
+      "geoNameId": 440907,
+      "wikiDataId": "Q2278307",
+      "latitude": "37.92736230",
+      "longitude": "41.94218000",
+      "osmNodeId": 26487823,
+      "osm": {
+        "relationId": 1246473,
+        "version": 12,
+        "timestamp": "2024-05-30T12:01:38Z",
+        "changeset": 152031596,
+        "name": "Siirt Merkez",
+        "network": "TR56-districts",
+        "wikidata": "Q185084"
+      }
+    },
+    {
+      "stateCode": "57",
+      "stateId": 4854,
+      "districtId": 142120,
+      "newIdentity": false,
+      "geoNameId": 7733028,
+      "wikiDataId": "Q2598233",
+      "latitude": "42.02657980",
+      "longitude": "35.15115120",
+      "osmNodeId": 26486164,
+      "osm": {
+        "relationId": 1428703,
+        "version": 27,
+        "timestamp": "2024-05-30T16:02:52Z",
+        "changeset": 152043185,
+        "name": "Sinop Merkez",
+        "network": "TR57-districts",
+        "wikidata": "Q599416"
+      }
+    },
+    {
+      "stateCode": "58",
+      "stateId": 2181,
+      "districtId": 108187,
+      "newIdentity": false,
+      "geoNameId": 7732989,
+      "wikiDataId": "Q2545979",
+      "latitude": "39.75035740",
+      "longitude": "37.01451730",
+      "osmNodeId": 26482940,
+      "osm": {
+        "relationId": 1440079,
+        "version": 28,
+        "timestamp": "2025-09-06T12:46:03Z",
+        "changeset": 171540683,
+        "name": "Sivas Merkez",
+        "network": "TR58-districts",
+        "wikidata": "Q107401"
+      }
+    },
+    {
+      "stateCode": "60",
+      "stateId": 2199,
+      "districtId": 108580,
+      "newIdentity": false,
+      "geoNameId": 13308791,
+      "wikiDataId": "Q25399091",
+      "latitude": "40.32335340",
+      "longitude": "36.55216200",
+      "osmNodeId": 26486186,
+      "osm": {
+        "relationId": 1804178,
+        "version": 11,
+        "timestamp": "2026-02-02T02:20:40Z",
+        "changeset": 177987623,
+        "name": "Tokat Merkez",
+        "network": "TR60-districts",
+        "wikidata": "Q183651"
+      }
+    },
+    {
+      "stateCode": "62",
+      "stateId": 2192,
+      "districtId": 108179,
+      "newIdentity": false,
+      "geoNameId": 7732998,
+      "wikiDataId": "Q4924439",
+      "latitude": "39.10606410",
+      "longitude": "39.54826930",
+      "osmNodeId": 26487261,
+      "osm": {
+        "relationId": 1829330,
+        "version": 12,
+        "timestamp": "2024-05-19T10:22:13Z",
+        "changeset": 151527576,
+        "name": "Tunceli Merkez",
+        "network": "TR62-districts",
+        "wikidata": "Q202195"
+      }
+    },
+    {
+      "stateCode": "64",
+      "stateId": 2201,
+      "districtId": 108183,
+      "newIdentity": false,
+      "geoNameId": 7732999,
+      "wikiDataId": "Q2346605",
+      "latitude": "38.67404010",
+      "longitude": "29.40584190",
+      "osmNodeId": 25869820,
+      "osm": {
+        "relationId": 1609669,
+        "version": 30,
+        "timestamp": "2026-04-23T17:59:29Z",
+        "changeset": 181731841,
+        "name": "Uşak Merkez",
+        "network": "TR64-districts",
+        "wikidata": "Q189134"
+      }
+    },
+    {
+      "stateCode": "66",
+      "stateId": 2188,
+      "districtId": 108735,
+      "newIdentity": false,
+      "geoNameId": 13308792,
+      "wikiDataId": "Q2705482",
+      "latitude": "39.82219740",
+      "longitude": "34.80809720",
+      "osmNodeId": 26482958,
+      "osm": {
+        "relationId": 1561849,
+        "version": 8,
+        "timestamp": "2024-05-31T08:00:02Z",
+        "changeset": 152067232,
+        "name": "Yozgat Merkez",
+        "network": "TR66-districts",
+        "wikidata": "Q210292"
+      }
+    },
+    {
+      "stateCode": "67",
+      "stateId": 2213,
+      "districtId": 108755,
+      "newIdentity": false,
+      "geoNameId": 13308780,
+      "wikiDataId": "Q14528487",
+      "latitude": "41.45267650",
+      "longitude": "31.78759800",
+      "osmNodeId": 26486267,
+      "osm": {
+        "relationId": 1840251,
+        "version": 21,
+        "timestamp": "2026-06-03T12:09:01Z",
+        "changeset": 183590819,
+        "name": "Zonguldak Merkez",
+        "network": "TR67-districts",
+        "wikidata": "Q187895"
+      }
+    },
+    {
+      "stateCode": "68",
+      "stateId": 2210,
+      "districtId": 108178,
+      "newIdentity": false,
+      "geoNameId": 7732073,
+      "wikiDataId": "Q1977993",
+      "latitude": "38.37054160",
+      "longitude": "34.02690700",
+      "osmNodeId": 26482228,
+      "osm": {
+        "relationId": 1717633,
+        "version": 26,
+        "timestamp": "2024-05-30T07:31:49Z",
+        "changeset": 152019349,
+        "name": "Aksaray Merkez",
+        "network": "TR68-districts",
+        "wikidata": "Q182025"
+      }
+    },
+    {
+      "stateCode": "69",
+      "stateId": 2177,
+      "districtId": 107297,
+      "newIdentity": false,
+      "geoNameId": 13308768,
+      "wikiDataId": "Q2474878",
+      "latitude": "40.25516080",
+      "longitude": "40.22050360",
+      "osmNodeId": 26483234,
+      "osm": {
+        "relationId": 1596962,
+        "version": 15,
+        "timestamp": "2024-05-28T11:12:30Z",
+        "changeset": 151938935,
+        "name": "Bayburt Merkez",
+        "network": "TR69-districts",
+        "wikidata": "Q211828"
+      }
+    },
+    {
+      "stateCode": "70",
+      "stateId": 2184,
+      "districtId": 107905,
+      "newIdentity": false,
+      "geoNameId": 13308786,
+      "wikiDataId": "Q2625002",
+      "latitude": "37.18085020",
+      "longitude": "33.21945540",
+      "osmNodeId": 26482281,
+      "osm": {
+        "relationId": 1477819,
+        "version": 26,
+        "timestamp": "2026-11-13T00:51:35Z",
+        "changeset": 191869008,
+        "name": "Karaman Merkez",
+        "network": "TR70-districts",
+        "wikidata": "Q262579"
+      }
+    },
+    {
+      "stateCode": "71",
+      "stateId": 2178,
+      "districtId": 108109,
+      "newIdentity": false,
+      "geoNameId": 13308772,
+      "wikiDataId": "Q2317097",
+      "latitude": "39.84104830",
+      "longitude": "33.50585360",
+      "osmNodeId": 26482294,
+      "osm": {
+        "relationId": 1251199,
+        "version": 15,
+        "timestamp": "2025-12-23T21:40:21Z",
+        "changeset": 176327490,
+        "name": "Kırıkkale Merkez",
+        "network": "TR71-districts",
+        "wikidata": "Q206891"
+      }
+    },
+    {
+      "stateCode": "72",
+      "stateId": 2194,
+      "districtId": 108186,
+      "newIdentity": false,
+      "geoNameId": 7732202,
+      "wikiDataId": "Q1902897",
+      "latitude": "37.88357380",
+      "longitude": "41.12775650",
+      "osmNodeId": 26487469,
+      "osm": {
+        "relationId": 1842145,
+        "version": 32,
+        "timestamp": "2024-05-31T15:50:23Z",
+        "changeset": 152087594,
+        "name": "Batman Merkez",
+        "network": "TR72-districts",
+        "wikidata": "Q159835"
+      }
+    },
+    {
+      "stateCode": "73",
+      "stateId": 2225,
+      "districtId": 108966,
+      "newIdentity": false,
+      "geoNameId": 438773,
+      "wikiDataId": "Q2264974",
+      "latitude": "37.52195770",
+      "longitude": "42.45703110",
+      "osmNodeId": 26487882,
+      "osm": {
+        "relationId": 1751843,
+        "version": 14,
+        "timestamp": "2025-10-17T06:07:44Z",
+        "changeset": 173393496,
+        "name": "Şırnak Merkez",
+        "network": "TR73-districts",
+        "wikidata": "Q647378"
+      }
+    },
+    {
+      "stateCode": "74",
+      "stateId": 2148,
+      "districtId": 107286,
+      "newIdentity": false,
+      "geoNameId": 13308767,
+      "wikiDataId": "Q2554791",
+      "latitude": "41.63504610",
+      "longitude": "32.33662050",
+      "osmNodeId": 26483113,
+      "osm": {
+        "relationId": 1423097,
+        "version": 30,
+        "timestamp": "2024-07-27T02:35:27Z",
+        "changeset": 154466226,
+        "name": "Bartın Merkez",
+        "network": "TR74-districts",
+        "wikidata": "Q211805"
+      }
+    },
+    {
+      "stateCode": "75",
+      "stateId": 2185,
+      "districtId": 999175,
+      "newIdentity": true,
+      "geoNameId": 13308766,
+      "wikiDataId": "Q1828238",
+      "latitude": "41.11029660",
+      "longitude": "42.70355850",
+      "osmNodeId": 26486338,
+      "osm": {
+        "relationId": 1651536,
+        "version": 9,
+        "timestamp": "2024-05-29T15:14:03Z",
+        "changeset": 151994178,
+        "name": "Ardahan Merkez",
+        "network": "TR75-districts",
+        "wikidata": "Q202188"
+      }
+    },
+    {
+      "stateCode": "76",
+      "stateId": 2166,
+      "districtId": 107852,
+      "newIdentity": false,
+      "geoNameId": 13308774,
+      "wikiDataId": "Q2490719",
+      "latitude": "39.92187840",
+      "longitude": "44.04679570",
+      "osmNodeId": 26480597,
+      "osm": {
+        "relationId": 1251330,
+        "version": 17,
+        "timestamp": "2026-08-29T14:50:33Z",
+        "changeset": 188201455,
+        "name": "Iğdır Merkez",
+        "network": null,
+        "wikidata": "Q483331"
+      }
+    },
+    {
+      "stateCode": "77",
+      "stateId": 2218,
+      "districtId": 108665,
+      "newIdentity": false,
+      "geoNameId": 7732689,
+      "wikiDataId": "Q1966811",
+      "latitude": "40.65825290",
+      "longitude": "29.26999160",
+      "osmNodeId": 25869857,
+      "osm": {
+        "relationId": 1840933,
+        "version": 46,
+        "timestamp": "2025-08-24T15:23:41Z",
+        "changeset": 170931401,
+        "name": "Yalova Merkez",
+        "network": "TR77-districts",
+        "wikidata": "Q205942"
+      }
+    },
+    {
+      "stateCode": "78",
+      "stateId": 2223,
+      "districtId": 107889,
+      "newIdentity": false,
+      "geoNameId": 13308776,
+      "wikiDataId": "Q2167840",
+      "latitude": "41.19554020",
+      "longitude": "32.62311540",
+      "osmNodeId": 26485694,
+      "osm": {
+        "relationId": 1245154,
+        "version": 23,
+        "timestamp": "2026-03-13T08:15:15Z",
+        "changeset": 179795959,
+        "name": "Karabük Merkez",
+        "network": "TR78-provinces",
+        "wikidata": "Q189697"
+      }
+    },
+    {
+      "stateCode": "79",
+      "stateId": 2154,
+      "districtId": 107997,
+      "newIdentity": false,
+      "geoNameId": 437628,
+      "wikiDataId": "Q2468544",
+      "latitude": "36.71655520",
+      "longitude": "37.11460690",
+      "osmNodeId": 26487717,
+      "osm": {
+        "relationId": 1240868,
+        "version": 42,
+        "timestamp": "2024-07-14T07:36:54Z",
+        "changeset": 153918894,
+        "name": "Kilis Merkez",
+        "network": "TR79-districts",
+        "wikidata": "Q206881"
+      }
+    },
+    {
+      "stateCode": "80",
+      "stateId": 2214,
+      "districtId": 108294,
+      "newIdentity": false,
+      "geoNameId": 13308790,
+      "wikiDataId": "Q2519013",
+      "latitude": "37.07335880",
+      "longitude": "36.25076730",
+      "osmNodeId": 26481742,
+      "osm": {
+        "relationId": 1248433,
+        "version": 14,
+        "timestamp": "2026-03-04T11:31:38Z",
+        "changeset": 179344700,
+        "name": "Osmaniye Merkez",
+        "network": "TR80-districts",
+        "wikidata": "Q181379"
+      }
+    },
+    {
+      "stateCode": "81",
+      "stateId": 2202,
+      "districtId": 107542,
+      "newIdentity": false,
+      "geoNameId": 13308769,
+      "wikiDataId": "Q2313103",
+      "latitude": "40.83915310",
+      "longitude": "31.15953610",
+      "osmNodeId": 25869768,
+      "osm": {
+        "relationId": 1393953,
+        "version": 20,
+        "timestamp": "2026-05-31T07:44:54Z",
+        "changeset": 183430062,
+        "name": "Düzce Merkez",
+        "network": "TR81-districts",
+        "wikidata": "Q206885"
+      }
+    }
+  ],
+  "refreshedRelations": [
+    {
+      "relationId": 1827189,
+      "version": 9,
+      "timestamp": "2026-08-24T16:22:53Z",
+      "changeset": 187947509,
+      "reason": "Isparta Gönen handed about 36 km² to the central district after the base snapshot; the older version would claim it back."
+    }
+  ]
+}

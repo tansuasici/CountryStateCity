@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "dataVersion": "sha256:d59e4c004e44d69de09b327282ed81787d295b732c41d85d7d81c619ca0cbb71",
-  "packageVersion": "3.1.0",
-  "generatedAt": "2026-12-13T16:59:07.337Z",
+  "dataVersion": "sha256:01eabc57f5aaf36ef56d60115d7930f71584169928f67afcdfb4b8c01236ce8b",
+  "packageVersion": "3.2.0",
+  "generatedAt": "2026-12-13T19:20:07.775Z",
   "counts": {
     "countries": 250,
     "states": 4963,
     "cities": 147737,
-    "districts": 922
+    "districts": 973
   },
   "coverage": [
     {
@@ -1786,7 +1786,7 @@
     }
   },
   "digestAlgorithm": "sha256(file-path + NUL + file-sha256 + LF)",
-  "digest": "d59e4c004e44d69de09b327282ed81787d295b732c41d85d7d81c619ca0cbb71",
+  "digest": "01eabc57f5aaf36ef56d60115d7930f71584169928f67afcdfb4b8c01236ce8b",
   "files": [
     {
       "file": "countrystatecity-npm/data/cities/ad.json",
@@ -2770,8 +2770,8 @@
     },
     {
       "file": "data/admin/districts/tr.json",
-      "bytes": 711881,
-      "sha256": "63b21e7b473fc68f80f199df44cd9226543c72506cfe1dd78d7ac11e108abe23"
+      "bytes": 753596,
+      "sha256": "112437b95bfb1b503de79ebb0bf066f0566a1dd581c44cf9fbdb55e21a4a7989"
     },
     {
       "file": "data/city-optimized.json",
@@ -2806,7 +2806,7 @@
     {
       "file": "data/distribution-manifest.json",
       "bytes": 38030,
-      "sha256": "a7a2c73e8332a58a86bfc8ea19582dd65b70864ac0c45bb8507c1fe9031ed546"
+      "sha256": "b0b66b6ff91137a0b04a0c2e1eac2d2dbc588f615179007bceea96e49257c377"
     },
     {
       "file": "data/entity-level-policy.json",
@@ -2860,8 +2860,8 @@
     },
     {
       "file": "data/migrations/tr-city-to-district.json",
-      "bytes": 347206,
-      "sha256": "848bc1c19b0e2a4d61c19174b7a95bb99f22d03937d143ca14fd5b6f5e91a4a8"
+      "bytes": 350779,
+      "sha256": "2f4d732820c2860c6fc4de998e840877cb5f124683c6853d726ea7be4b0fdb8b"
     },
     {
       "file": "data/provenance.json",
@@ -2876,7 +2876,7 @@
     {
       "file": "data/quality-policy.json",
       "bytes": 1462,
-      "sha256": "c1853b0713b017827a774d2f62808e69acb7e0850fe0c2cecd17d4ba18c34752"
+      "sha256": "a37992f72bc7722688528465d643df2deac5297812ed1af0a909671b6c68dc74"
     },
     {
       "file": "data/schema-normalization-policy.json",

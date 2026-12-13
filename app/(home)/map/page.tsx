@@ -795,7 +795,7 @@ export default function MapPage() {
                       <div>
                         <Layers3 aria-hidden="true" />
                         <span>
-                          <strong>81 provinces · 922 districts</strong>
+                          <strong>81 provinces · 973 districts</strong>
                           <small>
                             {boundaryCountry.source.attribution} · {boundaryCountry.source.license}
                           </small>

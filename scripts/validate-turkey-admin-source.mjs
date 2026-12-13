@@ -52,17 +52,30 @@ assert.equal(reconciliation.gate.passes, false);
 assert.equal(districtLayer.schemaVersion, 1);
 assert.equal(districtLayer.countryCode, 'TR');
 assert.equal(districtLayer.counts.provinces, 81);
-assert.equal(districtLayer.counts.districts, 922);
+assert.equal(districtLayer.counts.districts, 973);
 assert.equal(districtLayer.counts.coordinateCorroborated, 11);
 assert.equal(districtLayer.counts.coordinateCorrected, 2);
 assert.equal(districtLayer.counts.coordinateReviewRequired, 0);
 assert.equal(districtLayer.counts.reviewedLegacyAliases, 3);
 assert.equal(districtLayer.counts.reviewedGeoNamesAliases, 6);
-assert.equal(new Set(districtLayer.districts.map((item) => item.id)).size, 922);
-assert.equal(new Set(districtLayer.districts.map((item) => item.publicId)).size, 922);
-assert.equal(new Set(districtLayer.districts.map((item) => item.geoNameId)).size, 922);
+assert.equal(new Set(districtLayer.districts.map((item) => item.id)).size, 973);
+assert.equal(new Set(districtLayer.districts.map((item) => item.publicId)).size, 973);
+assert.equal(new Set(districtLayer.districts.map((item) => item.geoNameId)).size, 973);
 assert.equal(districtLayer.districts.filter((item) => item.name.endsWith(' İlçesi')).length, 0);
-assert.equal(districtLayer.districts.filter((item) => item.name === 'Merkez').length, 0);
+const central = districtLayer.districts.filter((item) => item.isCentralDistrict);
+assert.equal(central.length, 51);
+assert.equal(districtLayer.counts.centralDistricts, 51);
+assert.equal(new Set(central.map((item) => item.stateCode)).size, 51);
+assert.equal(districtLayer.districts.filter((item) => item.name === 'Merkez').length, 51);
+for (const district of central) {
+  assert.equal(district.name, 'Merkez');
+  assert.deepEqual(district.aliases, [district.stateName, `${district.stateName} Merkez`]);
+}
+// A central district and an official (kaymakamlık) district never share a province and name.
+assert.equal(
+  new Set(districtLayer.districts.map((item) => `${item.stateCode}:${item.name}`)).size,
+  973
+);
 assert.equal(districtLayer.districts.find((item) => item.id === 107956)?.name, 'Kahramankazan');
 assert.equal(districtLayer.districts.find((item) => item.id === 999001)?.name, 'Efeler');
 assert.equal(districtLayer.districts.find((item) => item.id === 107590)?.name, 'Ereğli');
@@ -84,10 +97,10 @@ for (const district of districtLayer.districts) {
 
 assert.equal(migration.schemaVersion, 1);
 assert.equal(migration.mode, 'non-destructive-alias');
-assert.equal(migration.counts.districtAliases, 922);
-assert.equal(migration.counts.remainingPlaces, 104);
-assert.equal(new Set(migration.aliases.map((item) => item.legacyPublicId)).size, 922);
-assert.equal(new Set(migration.remainingPlaces.map((item) => item.publicId)).size, 104);
+assert.equal(migration.counts.districtAliases, 968);
+assert.equal(migration.counts.remainingPlaces, 58);
+assert.equal(new Set(migration.aliases.map((item) => item.legacyPublicId)).size, 968);
+assert.equal(new Set(migration.remainingPlaces.map((item) => item.publicId)).size, 58);
 assert.equal(
   new Set([
     ...migration.aliases.map((item) => item.legacyPublicId),
@@ -99,5 +112,5 @@ const districtPublicIds = new Set(districtLayer.districts.map((item) => item.pub
 for (const item of migration.aliases) assert.ok(districtPublicIds.has(item.districtPublicId));
 
 console.log(
-  'Türkiye district layer passed: 81 provinces, 922 districts, 922 legacy aliases, 104 remaining places; 11 coordinate conflicts corroborated, 2 corrected and 0 unresolved. The missing official-code limitation remains explicit.'
+  'Türkiye district layer passed: 81 provinces, 973 districts (51 central), 968 legacy aliases, 58 remaining places; 11 coordinate conflicts corroborated, 2 corrected and 0 unresolved. The missing official-code limitation remains explicit.'
 );

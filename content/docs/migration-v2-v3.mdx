@@ -86,7 +86,7 @@ Each entry carries `previousId`, `selector`, `redirect`, and a `reason` explaini
 
 ## Türkiye districts are additive
 
-v3 adds an explicit district layer for Türkiye — 922 records — but does **not** remove the legacy
+v3 adds an explicit district layer for Türkiye — 973 records — but does **not** remove the legacy
 city rows they came from. The migration is recorded as `non-destructive-alias`: every legacy
 `csc:city:*` public ID still resolves.
 
@@ -99,7 +99,7 @@ const districts = CountryStateCity.getDistrictsByStateId(2170);
 ```
 
 Move to `getDistrictsByStateId()` when you need the administrative grain. Stay on
-`getCitiesByStateId()` if you want the populated-place list — 104 Türkiye places are settlements
+`getCitiesByStateId()` if you want the populated-place list — 58 Türkiye places are settlements
 rather than districts and appear only there.
 
 ## What v3 adds

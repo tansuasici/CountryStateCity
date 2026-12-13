@@ -28,6 +28,7 @@ from shapely.strtree import STRtree
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_CONFIG = ROOT / "analysis" / "turkey_osm_boundary_etl_config.json"
+USER_AGENT = "CountryStateCity-boundary-etl/1.0 (https://countrystatecity.tansuasici.com)"
 
 
 def main() -> None:
@@ -207,12 +208,20 @@ def main() -> None:
 
 
 def build_level(level, entities, manifest, config, cache_dir, offline):
-    relation_ids = [item["osmRelationId"] for item in entities]
     relation_by_id = {}
     requests = []
     chunk_size = int(config["request"]["chunkSize"])
-    for index in range(0, len(relation_ids), chunk_size):
-        chunk = relation_ids[index : index + chunk_size]
+    # Relations reviewed after the base snapshot are read one by one from the OpenStreetMap API, so
+    # adding them neither invalidates the cached chunks nor sends bulk queries to Overpass.
+    reviewed = [item for item in entities if item.get("sourceSnapshotDate")]
+    # A refreshed relation stays in its base chunk, which keeps the cache key, and is replaced below.
+    base_ids = [
+        item["osmRelationId"]
+        for item in entities
+        if not item.get("sourceSnapshotDate") or item.get("refreshed")
+    ]
+    for index in range(0, len(base_ids), chunk_size):
+        chunk = base_ids[index : index + chunk_size]
         payload, request_report = load_chunk(
             level, index // chunk_size, chunk, manifest, config, cache_dir, offline
         )
@@ -220,6 +229,11 @@ def build_level(level, entities, manifest, config, cache_dir, offline):
         for relation in payload["elements"]:
             if relation.get("type") == "relation":
                 relation_by_id[relation["id"]] = relation
+    for entity in reviewed:
+        relation = load_pinned_osm_api_relation(entity, cache_dir, offline)
+        relation_by_id[relation["id"]] = relation
+    if reviewed:
+        requests.append({"source": "openstreetmap-api", "relations": len(reviewed)})
 
     version_mismatches = []
     output_features = []
@@ -256,7 +270,8 @@ def build_level(level, entities, manifest, config, cache_dir, offline):
                 or ("published-province-code" if level == "provinces" else None),
                 "osmRelationId": entity["osmRelationId"],
                 "osmVersion": entity["osmVersion"],
-                "sourceSnapshotDate": manifest["source"]["snapshotDate"],
+                "sourceSnapshotDate": entity.get("sourceSnapshotDate")
+                or manifest["source"]["snapshotDate"],
                 "source": "OpenStreetMap",
                 "license": "ODbL-1.0",
             }
@@ -292,11 +307,15 @@ def load_chunk(level, index, relation_ids, manifest, config, cache_dir, offline)
     for endpoint in config["overpassEndpoints"]:
         for attempt in range(config["request"]["attemptsPerEndpoint"]):
             try:
-                request = urllib.request.Request(endpoint, data=encoded)
+                request = urllib.request.Request(
+                    endpoint, data=encoded, headers={"User-Agent": USER_AGENT}
+                )
                 with urllib.request.urlopen(
                     request, timeout=config["request"]["timeoutSeconds"] + 20
                 ) as response:
                     payload = json.load(response)
+                if "elements" not in payload:
+                    raise ValueError(payload.get("error") or "response has no elements")
                 write_json(cache_path, payload)
                 return payload, {
                     "cache": cache_path.name,
@@ -358,8 +377,10 @@ def load_chunk(level, index, relation_ids, manifest, config, cache_dir, offline)
 
 def load_osm_api_relation(relation_id):
     url = f"https://api.openstreetmap.org/api/0.6/relation/{relation_id}/full.json"
-    with urllib.request.urlopen(url, timeout=120) as response:
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(request, timeout=120) as response:
         payload = json.load(response)
+    time.sleep(1)  # One request at a time, as the API usage policy asks.
     nodes = {
         item["id"]: {"lat": item["lat"], "lon": item["lon"]}
         for item in payload["elements"]
@@ -387,12 +408,14 @@ def load_osm_api_relation(relation_id):
     }
 
 
-def load_pinned_osm_api_relation(entity, cache_dir):
+def load_pinned_osm_api_relation(entity, cache_dir, offline=False):
     cache_path = cache_dir / (
         f"osm-api-{entity['osmRelationId']}-v{entity['osmVersion']}.json"
     )
     if cache_path.exists():
         payload = read_json(cache_path)
+    elif offline:
+        raise SystemExit(f"Missing offline cache: {cache_path}")
     else:
         payload = load_osm_api_relation(entity["osmRelationId"])
         write_json(cache_path, payload)
@@ -525,7 +548,33 @@ def normalize_district_overlaps(features, geometries, district_layer, config):
         polygonal_only(make_valid(transform(reverse.transform, item)))
         for item in projected
     ]
+    trim_reprojection_slivers(features, normalized, district_layer)
     return normalized, repairs
+
+
+def trim_reprojection_slivers(features, geometries, district_layer):
+    """Remove slivers that only appear when projected edges return to geographic coordinates.
+
+    A straight edge is not the same line in both reference systems, so neighbours that no longer
+    overlap in the working CRS can still overlap by a few square metres afterwards.
+    """
+    centre_by_id = {
+        item["publicId"]: Point(float(item["longitude"]), float(item["latitude"]))
+        for item in district_layer["districts"]
+    }
+    index_by_id = {item["publicId"]: index for index, item in enumerate(features)}
+    for item in topology_report(geometries, features)["overlaps"]:
+        left, right = index_by_id[item["left"]], index_by_id[item["right"]]
+        point = geometries[left].intersection(geometries[right]).representative_point()
+        winner, loser = (
+            (left, right)
+            if point.distance(centre_by_id[item["left"]])
+            < point.distance(centre_by_id[item["right"]])
+            else (right, left)
+        )
+        geometries[loser] = polygonal_only(
+            make_valid(geometries[loser].difference(geometries[winner]))
+        )
 
 
 def positive_area_overlaps(geometries, features):

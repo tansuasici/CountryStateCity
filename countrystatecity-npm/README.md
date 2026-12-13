@@ -14,7 +14,7 @@ Versioned world location data for Node.js and browsers, with TypeScript types, m
 | Countries and territories |     250 | ISO metadata, translations, timezones, currencies                  |
 | Administrative areas      |   4,963 | Explicit level, type, lifecycle, parent, and coordinate provenance |
 | Populated places          | 147,737 | Compact distribution with lazy full-object reconstruction          |
-| Türkiye districts         |     922 | Province parents, aliases, stable IDs, coordinate review status    |
+| Türkiye districts         |     973 | Province parents, aliases, stable IDs, coordinate review status    |
 
 The package publishes machine-readable provenance, coverage, quality, normalization, identity, and migration contracts alongside the data.
 
@@ -133,6 +133,8 @@ CountryStateCity.getDistrictsByStateId(stateId, format?, options?);
 CountryStateCity.getDistrictsByCountryCode(countryCode);
 CountryStateCity.searchDistricts(query, stateId?);
 ```
+
+The 51 non-metropolitan provinces each include their central district, named `Merkez`, with `isCentralDistrict: true` and the province name as an alias (`Aksaray`, `Aksaray Merkez`). Use `stateName` when you show these rows outside their province.
 
 CountryStateCity does not invent official codes that its validation source does not publish. `officialDistrictCode` is therefore `null`, with an explicit status field explaining why.
 

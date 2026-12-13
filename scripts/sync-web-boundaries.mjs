@@ -11,7 +11,8 @@ const sourceManifest = await readJson('data/sources/osm-tr-admin-boundaries-2026
 const report = await readJson('analysis/turkey_osm_boundary_etl_report.json');
 const checkOnly = process.argv.includes('--check');
 const snapshotDay = sourceManifest.source.snapshotDate.slice(0, 10);
-const datasetVersion = `${snapshotDay}.1`;
+// The second revision of this snapshot adds the 51 central districts.
+const datasetVersion = `${snapshotDay}.2`;
 
 const definitions = {
   overview: {
@@ -48,15 +49,15 @@ const downloadDefinitions = {
     mediaType: 'application/geo+json',
     administrativeLevel: 1,
     features: 81,
-    maxBytes: 13_000_000,
+    maxBytes: 14_000_000,
   },
   admin2: {
     filename: 'turkey-districts.geojson',
     format: 'geojson',
     mediaType: 'application/geo+json',
     administrativeLevel: 2,
-    features: 922,
-    maxBytes: 24_000_000,
+    features: 973,
+    maxBytes: 26_000_000,
   },
 };
 
@@ -140,7 +141,7 @@ if (checkOnly) {
 
 assert(report.qualityGate.passes, 'Boundary quality gate must pass before publication');
 assert(report.counts.provinces === 81, 'Unexpected province count');
-assert(report.counts.districts === 922, 'Unexpected district count');
+assert(report.counts.districts === 973, 'Unexpected district count');
 console.log(
   `Web boundaries ${checkOnly ? 'verified' : 'generated'}: ${datasetVersion}, Türkiye admin-1/admin-2, ${Object.keys(profiles).length} map profiles.`
 );

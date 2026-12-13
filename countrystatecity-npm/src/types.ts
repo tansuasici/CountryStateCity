@@ -216,6 +216,8 @@ export interface District {
   name: string;
   aliases: string[];
   entityType: 'district';
+  /** The central (Merkez) district of a non-metropolitan province. */
+  isCentralDistrict?: boolean;
   countryId: number;
   countryCode: string;
   countryName: string;

@@ -11,7 +11,7 @@
     "countries": 250,
     "states": 4963,
     "cities": 147737,
-    "districts": 922,
+    "districts": 973,
     "normalizedStateDuplicateGroups": 2,
     "normalizedCityDuplicateGroups": 0,
     "classifiedCountryPolygonOutliers": 632,

@@ -113,6 +113,10 @@ const kadikoy = CountryStateCity.getDistrictByPublicId('csc:district:107863');
 const istanbulDistricts = CountryStateCity.getDistrictsByStateId(2170);
 ```
 
+The 51 non-metropolitan provinces each include their central district, named `Merkez`, with
+`isCentralDistrict: true` and the province name as an alias. Show `stateName` next to it when the
+province is not already clear from context.
+
 `officialDistrictCode` remains `null` because the validation source does not publish an
 authoritative national district code.
 
