@@ -31,6 +31,10 @@ describe.each(['../index', '../index.browser'] as const)('lazy city loading (%s)
     });
     await api.searchLocations('İstanbul', { entityTypes: ['state'] });
     await api.nearestCenters({ latitude: 41, longitude: 29 }, { entityTypes: ['country'] });
+    for (const type of ['countries', 'states', 'districts'] as const) {
+      expect((await api.exportData(type, 'json')).length).toBeGreaterThan(0);
+    }
+    expect((await api.getAdministrativeAreas()).length).toBeGreaterThan(0);
     expect(loadState(api).citiesPromise).toBeNull();
   });
 

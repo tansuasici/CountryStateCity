@@ -83,6 +83,36 @@ console.log(JSON.stringify({ mcpPath }));
     unrelatedDirectory
   );
   const { mcpPath } = JSON.parse(entrypoints.stdout.trim().split('\n').at(-1));
+  // Published declarations must resolve every re-export and describe the async city API.
+  // (bundler resolution: the declarations use extensionless relative imports, which nodenext rejects.)
+  await writeFile(
+    path.join(temporaryRoot, 'consumer.ts'),
+    `
+import { CountryStateCity, decodeCities, type City, type CityColumns } from '@tansuasici/country-state-city';
+const decode: (file: CityColumns) => ReturnType<typeof decodeCities> = decodeCities;
+const cities: City[] | string = await CountryStateCity.getCitiesByStateId(2170);
+const latitude: number | null = CountryStateCity.getAllCountries()[0] ? 0 : null;
+// @ts-expect-error city methods return a Promise that must be awaited
+CountryStateCity.getCitiesByStateId(2170).length;
+export { decode, cities, latitude };
+`
+  );
+  run(
+    'node',
+    [
+      path.join(root, 'node_modules/typescript/bin/tsc'),
+      '--noEmit',
+      '--strict',
+      '--target',
+      'es2022',
+      '--module',
+      'esnext',
+      '--moduleResolution',
+      'bundler',
+      'consumer.ts',
+    ],
+    temporaryRoot
+  );
   assert((await readFile(mcpPath, 'utf8')).startsWith('#!/usr/bin/env node'));
   run('node', ['--check', mcpPath], temporaryRoot);
   const initialize = {
@@ -98,7 +128,7 @@ console.log(JSON.stringify({ mcpPath }));
   const mcp = run('node', [mcpPath], unrelatedDirectory, `${JSON.stringify(initialize)}\n`);
   assert(JSON.parse(mcp.stdout.trim().split('\n')[0]).result.serverInfo, 'MCP did not initialize');
   console.log(
-    'Packed entrypoints passed: root ESM, Node ESM/CJS, browser ESM, city columns, lazy boundary assets, and MCP.'
+    'Packed entrypoints passed: root ESM, Node ESM/CJS, browser ESM, city columns, published types, lazy boundary assets, and MCP.'
   );
 } finally {
   await rm(temporaryRoot, { recursive: true, force: true });

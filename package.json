@@ -20,6 +20,7 @@
     "countrystatecity-npm/dist/timezones.d.ts",
     "countrystatecity-npm/dist/reverse-geocoding.d.ts",
     "countrystatecity-npm/dist/search.d.ts",
+    "countrystatecity-npm/dist/city-columns.d.ts",
     "countrystatecity-mcp/dist",
     "data/country.json",
     "data/country-metadata-policy.json",

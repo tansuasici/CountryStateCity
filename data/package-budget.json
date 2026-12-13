@@ -12,6 +12,8 @@
     "countrystatecity-npm/dist/index.browser.js",
     "countrystatecity-npm/dist/index.node.cjs",
     "countrystatecity-npm/dist/index.node.mjs",
+    "countrystatecity-npm/dist/index.d.ts",
+    "countrystatecity-npm/dist/city-columns.d.ts",
     "countrystatecity-mcp/dist/index.js",
     "data/country.json",
     "data/state.json",
