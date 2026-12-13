@@ -7,7 +7,7 @@ The package ships only the 963 kB overview topology plus the versioned boundary 
 | File                            | Contents                                |
 | ------------------------------- | --------------------------------------- |
 | `turkey-provinces.geojson`      | 81 derived province features            |
-| `turkey-districts.geojson`      | 922 normalized district features        |
+| `turkey-districts.geojson`      | 973 normalized district features        |
 | `turkey-admin.topojson`         | Raw combined province/district topology |
 | `turkey-admin-z0-4.topojson`    | 5 km overview profile                   |
 | `turkey-admin-z5-7.topojson`    | 1 km regional profile                   |

@@ -28,7 +28,7 @@
   ],
   "qualityGate": {
     "expectedProvinces": 81,
-    "expectedDistricts": 922,
+    "expectedDistricts": 973,
     "maximumPositiveAreaOverlapPairs": 0,
     "maximumProvinceInteriorCoverageGapRatio": 0.001,
     "provinceInteriorBufferMeters": 25000

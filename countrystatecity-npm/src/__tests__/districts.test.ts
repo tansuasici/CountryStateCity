@@ -5,19 +5,28 @@ import type { District } from '../types';
 describe('Türkiye district layer', () => {
   const districts = CountryStateCity.getAllDistricts() as District[];
 
-  it('publishes exactly one current district identity for each of the 922 districts', () => {
-    expect(districts).toHaveLength(922);
-    expect(new Set(districts.map((item) => item.id))).toHaveProperty('size', 922);
-    expect(new Set(districts.map((item) => item.publicId))).toHaveProperty('size', 922);
-    expect(new Set(districts.map((item) => item.geoNameId))).toHaveProperty('size', 922);
+  it('publishes exactly one current district identity for each of the 973 districts', () => {
+    expect(districts).toHaveLength(973);
+    expect(new Set(districts.map((item) => item.id))).toHaveProperty('size', 973);
+    expect(new Set(districts.map((item) => item.publicId))).toHaveProperty('size', 973);
+    expect(new Set(districts.map((item) => item.geoNameId))).toHaveProperty('size', 973);
   });
 
   it('keeps the province parent and administrative grain explicit', () => {
     const provinces = new Set(districts.map((item) => item.stateId));
     expect(provinces.size).toBe(81);
     expect(districts.every((item) => item.entityType === 'district')).toBe(true);
-    expect(districts.some((item) => item.name === 'Merkez')).toBe(false);
     expect(districts.some((item) => item.name.endsWith(' İlçesi'))).toBe(false);
+  });
+
+  it('publishes the central district of each non-metropolitan province as Merkez', () => {
+    const central = districts.filter((item) => item.isCentralDistrict);
+    expect(central).toHaveLength(51);
+    expect(central.every((item) => item.name === 'Merkez')).toBe(true);
+    expect(districts.filter((item) => item.name === 'Merkez')).toHaveLength(51);
+    expect(CountryStateCity.searchDistricts('Aksaray')).toContainEqual(
+      expect.objectContaining({ name: 'Merkez', stateName: 'Aksaray' })
+    );
   });
 
   it('resolves reviewed current names without destroying legacy aliases', () => {
@@ -35,8 +44,8 @@ describe('Türkiye district layer', () => {
   it('filters and exports districts through the public API', () => {
     const adana = CountryStateCity.getDistrictsByStateId(2212) as District[];
     expect(adana).toHaveLength(15);
-    expect(CountryStateCity.getDistrictsByCountryCode('tr')).toHaveLength(922);
-    expect(JSON.parse(CountryStateCity.exportData('districts', 'json'))).toHaveLength(922);
+    expect(CountryStateCity.getDistrictsByCountryCode('tr')).toHaveLength(973);
+    expect(JSON.parse(CountryStateCity.exportData('districts', 'json'))).toHaveLength(973);
   });
 
   it('does not present CSC identities as official government district codes', () => {

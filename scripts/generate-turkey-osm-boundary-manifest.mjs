@@ -5,6 +5,8 @@ import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import process from 'node:process';
 
+import { applyToBoundaryManifest } from './lib/turkey-central-districts.mjs';
+
 const root = path.resolve(import.meta.dirname, '..');
 const args = parseArgs(process.argv.slice(2));
 const provinceMetaPath = path.resolve(args['province-meta'] ?? '');
@@ -25,7 +27,9 @@ const [provinceMeta, districtMeta, states, districtLayer] = await Promise.all([
 
 const turkeyStates = states.filter((state) => state.countryCode === 'TR');
 assert.equal(turkeyStates.length, 81, 'Expected 81 Türkiye provinces');
-assert.equal(districtLayer.districts.length, 922, 'Expected 922 Türkiye districts');
+// Central districts carry their reviewed relation ids in the supplement and are appended below.
+const listedDistricts = districtLayer.districts.filter((district) => !district.isCentralDistrict);
+assert.equal(listedDistricts.length, 922, 'Expected 922 listed Türkiye districts');
 
 const provinceRelations = provinceMeta.elements.filter(isAdministrativeRelation);
 const districtRelations = districtMeta.elements.filter(isAdministrativeRelation);
@@ -54,7 +58,7 @@ const reviewedDistrictRelationOverrides = new Map([
 ]);
 
 const districtByName = indexRelationsByName(districtRelations);
-const districts = districtLayer.districts.map((district) => {
+const districts = listedDistricts.map((district) => {
   const entityKey = `${district.stateCode}:${normalizeName(district.name)}`;
   const reviewedRelationId = reviewedDistrictRelationOverrides.get(entityKey);
   const candidatesById = new Map();
@@ -128,6 +132,12 @@ const manifest = {
       left.stateCode.localeCompare(right.stateCode) || left.name.localeCompare(right.name, 'tr')
   ),
 };
+
+applyToBoundaryManifest(
+  manifest,
+  await readJson(path.join(root, 'analysis/turkey_central_districts.json')),
+  states
+);
 
 await writeFile(outputPath, `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
 console.log(

@@ -37,7 +37,7 @@ import { CountryStateCity as browserApi } from '@tansuasici/country-state-city/b
 import compactCities from '@tansuasici/country-state-city/data/cities.optimized.json' with { type: 'json' };
 
 for (const api of [rootApi, nodeApi, browserApi]) {
-  assert.deepEqual(api.getStats(), { countries: 250, states: 4963, cities: 147737, districts: 922 });
+  assert.deepEqual(api.getStats(), { countries: 250, states: 4963, cities: 147737, districts: 973 });
   assert.equal(api.getCityById(107863)?.name, 'Kadıköy');
 }
 assert.equal(compactCities.length, 147737);
@@ -52,7 +52,7 @@ const turkeyOverview = (await import(
 )).default;
 assert.deepEqual(boundaryManifest.countries.TR.administrativeLevels, [1, 2]);
 assert.equal(turkeyOverview.objects.provinces.geometries.length, 81);
-assert.equal(turkeyOverview.objects.districts.geometries.length, 922);
+assert.equal(turkeyOverview.objects.districts.geometries.length, 973);
 const require = createRequire(import.meta.url);
 assert.equal(require('@tansuasici/country-state-city').CountryStateCity.getAllCountries().length, 250);
 const mcpPath = fileURLToPath(import.meta.resolve('@tansuasici/country-state-city/mcp'));

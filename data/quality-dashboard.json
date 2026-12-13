@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-08-08T00:00:00.000Z",
-  "dataVersion": "sha256:d59e4c004e44d69de09b327282ed81787d295b732c41d85d7d81c619ca0cbb71",
-  "packageVersion": "3.1.0",
+  "dataVersion": "sha256:01eabc57f5aaf36ef56d60115d7930f71584169928f67afcdfb4b8c01236ce8b",
+  "packageVersion": "3.2.0",
   "release": {
     "sourceRelease": "v3.2-export.7",
     "sourceRevision": "624a208c3928937d1262ab1646d0b8fc9cacceee",
@@ -30,7 +30,7 @@
     "countries": 250,
     "states": 4963,
     "cities": 147737,
-    "districts": 922
+    "districts": 973
   },
   "metrics": [
     {
@@ -106,8 +106,8 @@
   ],
   "trend": [
     {
-      "packageVersion": "3.1.0",
-      "dataVersion": "sha256:d59e4c004e44d69de09b327282ed81787d295b732c41d85d7d81c619ca0cbb71",
+      "packageVersion": "3.2.0",
+      "dataVersion": "sha256:01eabc57f5aaf36ef56d60115d7930f71584169928f67afcdfb4b8c01236ce8b",
       "generatedAt": "2026-08-08T00:00:00.000Z",
       "gatePassed": true,
       "unresolvedBlockingFindings": 0,
@@ -117,9 +117,9 @@
         "countries": 250,
         "states": 4963,
         "cities": 147737,
-        "districts": 922
+        "districts": 973
       },
-      "releaseChanges": 2,
+      "releaseChanges": 51,
       "breakingIdentityChanges": 0
     }
   ],

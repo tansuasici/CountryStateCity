@@ -4,6 +4,8 @@ import { createHash } from 'node:crypto';
 import { readFile, stat, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 
+import { applyToDistrictLayer, applyToMigration } from './lib/turkey-central-districts.mjs';
+
 const root = path.resolve(import.meta.dirname, '..');
 const options = parseArguments(process.argv.slice(2));
 const geoNamesDirectory = path.resolve(options.geoNamesDirectory);
@@ -275,6 +277,10 @@ const migration = {
   remainingPlaces,
 };
 
+const centralDistricts = await readJson('analysis/turkey_central_districts.json');
+applyToDistrictLayer(districtLayer, centralDistricts, states, country);
+applyToMigration(migration, centralDistricts, states);
+
 await mkdir(path.dirname(path.resolve(options.output)), { recursive: true });
 await mkdir(path.dirname(path.resolve(options.migrationOutput)), { recursive: true });
 await Promise.all([
@@ -283,7 +289,7 @@ await Promise.all([
 ]);
 
 console.log(
-  `Generated ${districtRows.length} Türkiye districts, ${migrationRows.length} legacy aliases and ${remainingPlaces.length} remaining places.`
+  `Generated ${districtLayer.counts.districts} Türkiye districts, ${migration.counts.districtAliases} legacy aliases and ${migration.counts.remainingPlaces} remaining places.`
 );
 
 async function loadGeoNames(directory) {

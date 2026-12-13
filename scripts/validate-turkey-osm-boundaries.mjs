@@ -12,20 +12,20 @@ const [manifest, report, config] = await Promise.all([
 assert.equal(manifest.schemaVersion, 1);
 assert.equal(manifest.source.license, 'ODbL-1.0');
 assert.equal(manifest.counts.provinces, 81);
-assert.equal(manifest.counts.districts, 922);
+assert.equal(manifest.counts.districts, 973);
 assert.equal(manifest.counts.reviewedDistrictRelationOverrides, 6);
 assert.equal(new Set(manifest.provinces.map((item) => item.publicId)).size, 81);
 assert.equal(new Set(manifest.provinces.map((item) => item.osmRelationId)).size, 81);
-assert.equal(new Set(manifest.districts.map((item) => item.publicId)).size, 922);
-assert.equal(new Set(manifest.districts.map((item) => item.osmRelationId)).size, 922);
+assert.equal(new Set(manifest.districts.map((item) => item.publicId)).size, 973);
+assert.equal(new Set(manifest.districts.map((item) => item.osmRelationId)).size, 973);
 
-assert.deepEqual(report.counts, { districts: 922, provinces: 81 });
+assert.deepEqual(report.counts, { districts: 973, provinces: 81 });
 assert.deepEqual(report.geometryModel, config.geometryModel);
 assert.equal(report.fetch.provinces.versionMismatches.length, 0);
 assert.equal(report.fetch.districts.versionMismatches.length, 0);
 assert.equal(report.sourceTopology.provinces.positiveAreaOverlapPairs, 1);
-assert.equal(report.sourceTopology.districts.positiveAreaOverlapPairs, 13);
-assert.equal(report.normalization.districtOverlapRepairs.length, 13);
+assert.equal(report.sourceTopology.districts.positiveAreaOverlapPairs, 20);
+assert.equal(report.normalization.districtOverlapRepairs.length, 20);
 assert.ok(
   report.normalization.districtOverlapRepairs.every(
     (item) =>
@@ -48,7 +48,7 @@ const [provinceGeoJson, districtGeoJson, overviewTopology] = await Promise.all([
   readJson('../data/boundaries/tr/turkey-admin-z0-4.topojson'),
 ]);
 assert.equal(provinceGeoJson.features.length, 81);
-assert.equal(districtGeoJson.features.length, 922);
+assert.equal(districtGeoJson.features.length, 973);
 assert.deepEqual(provinceGeoJson['csc:geometryModel'], config.geometryModel);
 assert.deepEqual(districtGeoJson['csc:geometryModel'], config.geometryModel);
 assert.ok(
@@ -60,7 +60,7 @@ assert.ok(
   )
 );
 assert.equal(overviewTopology.objects.provinces.geometries.length, 81);
-assert.equal(overviewTopology.objects.districts.geometries.length, 922);
+assert.equal(overviewTopology.objects.districts.geometries.length, 973);
 
 for (const [name, profile] of Object.entries(report.simplification)) {
   assert.equal(profile.validGeometry, true, `${name} contains invalid geometry`);
@@ -76,7 +76,7 @@ for (const [filename, expectedHash] of Object.entries(report.outputSha256)) {
 }
 
 console.log(
-  'Türkiye boundary layer passed: 81 provinces, 922 districts, 13 documented source-overlap repairs, valid non-overlapping output, and verified zoom-profile hashes.'
+  'Türkiye boundary layer passed: 81 provinces, 973 districts, 20 documented source-overlap repairs, valid non-overlapping output, and verified zoom-profile hashes.'
 );
 
 async function readJson(relativePath) {

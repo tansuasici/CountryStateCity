@@ -26,6 +26,11 @@
       "role": "reviewed district admin-centre correction",
       "snapshotDate": "2026-08-05",
       "license": "ODbL-1.0"
+    },
+    {
+      "id": "wikidata",
+      "role": "central district item identity",
+      "license": "CC0-1.0"
     }
   ],
   "verification": {
@@ -36,13 +41,14 @@
   },
   "counts": {
     "provinces": 81,
-    "districts": 922,
-    "coordinateSource": 909,
+    "districts": 973,
+    "coordinateSource": 960,
     "coordinateCorroborated": 11,
     "coordinateCorrected": 2,
     "coordinateReviewRequired": 0,
     "reviewedLegacyAliases": 3,
-    "reviewedGeoNamesAliases": 6
+    "reviewedGeoNamesAliases": 6,
+    "centralDistricts": 51
   },
   "districts": [
     {
@@ -491,6 +497,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 108194,
+      "publicId": "csc:district:108194",
+      "name": "Merkez",
+      "aliases": [
+        "Adıyaman",
+        "Adıyaman Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2155,
+      "stateCode": "02",
+      "stateName": "Adıyaman",
+      "latitude": "37.76029850",
+      "longitude": "38.27729860",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26487468",
+      "geoNameId": 7732069,
+      "wikiDataId": "Q13428422",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108379,
       "publicId": "csc:district:108379",
       "name": "Samsat",
@@ -816,6 +849,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 108190,
+      "publicId": "csc:district:108190",
+      "name": "Merkez",
+      "aliases": [
+        "Afyonkarahisar",
+        "Afyonkarahisar Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2179,
+      "stateCode": "03",
+      "stateName": "Afyonkarahisar",
+      "latitude": "38.75685970",
+      "longitude": "30.53870440",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/25869720",
+      "geoNameId": 7732070,
+      "wikiDataId": "Q1911729",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108383,
       "publicId": "csc:district:108383",
       "name": "Sandıklı",
@@ -1114,6 +1174,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 107244,
+      "publicId": "csc:district:107244",
+      "name": "Merkez",
+      "aliases": [
+        "Ağrı",
+        "Ağrı Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2193,
+      "stateCode": "04",
+      "stateName": "Ağrı",
+      "latitude": "39.71912500",
+      "longitude": "43.05048940",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26486334",
+      "geoNameId": 11778423,
+      "wikiDataId": "Q13432975",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108316,
       "publicId": "csc:district:108316",
       "name": "Patnos",
@@ -1262,6 +1349,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 999105,
+      "publicId": "csc:district:999105",
+      "name": "Merkez",
+      "aliases": [
+        "Amasya",
+        "Amasya Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2161,
+      "stateCode": "05",
+      "stateName": "Amasya",
+      "latitude": "40.65032480",
+      "longitude": "35.83291480",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26482974",
+      "geoNameId": 7732078,
+      "wikiDataId": "Q21810719",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108200,
@@ -2536,6 +2650,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 999108,
+      "publicId": "csc:district:999108",
+      "name": "Merkez",
+      "aliases": [
+        "Artvin",
+        "Artvin Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2191,
+      "stateCode": "08",
+      "stateName": "Artvin",
+      "latitude": "41.18308110",
+      "longitude": "41.82874480",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26482975",
+      "geoNameId": 13308779,
+      "wikiDataId": "Q13430625",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108226,
       "publicId": "csc:district:108226",
       "name": "Murgul",
@@ -3580,6 +3721,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 107356,
+      "publicId": "csc:district:107356",
+      "name": "Merkez",
+      "aliases": [
+        "Bilecik",
+        "Bilecik Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2221,
+      "stateCode": "11",
+      "stateName": "Bilecik",
+      "latitude": "40.14351010",
+      "longitude": "29.97529110",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/25869729",
+      "geoNameId": 13308771,
+      "wikiDataId": "Q2499235",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108291,
       "publicId": "csc:district:108291",
       "name": "Osmaneli",
@@ -3805,6 +3973,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 108182,
+      "publicId": "csc:district:108182",
+      "name": "Merkez",
+      "aliases": [
+        "Bingöl",
+        "Bingöl Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2153,
+      "stateCode": "12",
+      "stateName": "Bingöl",
+      "latitude": "38.88612650",
+      "longitude": "40.49723330",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26486414",
+      "geoNameId": 7732205,
+      "wikiDataId": "Q1812528",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108483,
       "publicId": "csc:district:108483",
       "name": "Solhan",
@@ -3980,6 +4175,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 108189,
+      "publicId": "csc:district:108189",
+      "name": "Merkez",
+      "aliases": [
+        "Bitlis",
+        "Bitlis Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2215,
+      "stateCode": "13",
+      "stateName": "Bitlis",
+      "latitude": "38.40205390",
+      "longitude": "42.10845680",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26486498",
+      "geoNameId": 7732206,
+      "wikiDataId": "Q2550582",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108233,
       "publicId": "csc:district:108233",
       "name": "Mutki",
@@ -4151,6 +4373,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 107366,
+      "publicId": "csc:district:107366",
+      "name": "Merkez",
+      "aliases": [
+        "Bolu",
+        "Bolu Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2172,
+      "stateCode": "14",
+      "stateName": "Bolu",
+      "latitude": "40.73329530",
+      "longitude": "31.61104790",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/3479054194",
+      "geoNameId": 13308778,
+      "wikiDataId": "Q2680945",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108218,
@@ -4376,6 +4625,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 108180,
+      "publicId": "csc:district:108180",
+      "name": "Merkez",
+      "aliases": [
+        "Burdur",
+        "Burdur Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2209,
+      "stateCode": "15",
+      "stateName": "Burdur",
+      "latitude": "37.72483940",
+      "longitude": "30.28872860",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/25869752",
+      "geoNameId": 7732207,
+      "wikiDataId": "Q2198994",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108556,
@@ -5110,6 +5386,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 108193,
+      "publicId": "csc:district:108193",
+      "name": "Merkez",
+      "aliases": [
+        "Çanakkale",
+        "Çanakkale Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2216,
+      "stateCode": "17",
+      "stateName": "Çanakkale",
+      "latitude": "40.14627100",
+      "longitude": "26.40288920",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/25869575",
+      "geoNameId": 7732344,
+      "wikiDataId": "Q1967623",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108691,
       "publicId": "csc:district:108691",
       "name": "Yenice",
@@ -5333,6 +5636,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 153353,
+      "publicId": "csc:district:153353",
+      "name": "Merkez",
+      "aliases": [
+        "Çankırı",
+        "Çankırı Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2168,
+      "stateCode": "18",
+      "stateName": "Çankırı",
+      "latitude": "40.59719470",
+      "longitude": "33.62127040",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/5798692759",
+      "geoNameId": 13308782,
+      "wikiDataId": "Q2739668",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108276,
@@ -5606,6 +5936,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 999119,
+      "publicId": "csc:district:999119",
+      "name": "Merkez",
+      "aliases": [
+        "Çorum",
+        "Çorum Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2173,
+      "stateCode": "19",
+      "stateName": "Çorum",
+      "latitude": "40.54991060",
+      "longitude": "34.95373440",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26483306",
+      "geoNameId": 7732348,
+      "wikiDataId": "Q25399088",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108286,
@@ -6761,6 +7118,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 107549,
+      "publicId": "csc:district:107549",
+      "name": "Merkez",
+      "aliases": [
+        "Edirne",
+        "Edirne Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2151,
+      "stateCode": "22",
+      "stateName": "Edirne",
+      "latitude": "41.67593270",
+      "longitude": "26.55872250",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/25869574",
+      "geoNameId": 13308783,
+      "wikiDataId": "Q1911990",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108523,
       "publicId": "csc:district:108523",
       "name": "Süloğlu",
@@ -7032,6 +7416,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 107558,
+      "publicId": "csc:district:107558",
+      "name": "Merkez",
+      "aliases": [
+        "Elazığ",
+        "Elazığ Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2159,
+      "stateCode": "23",
+      "stateName": "Elazığ",
+      "latitude": "38.67471640",
+      "longitude": "39.22271350",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26486523",
+      "geoNameId": 7732370,
+      "wikiDataId": "Q2963425",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108308,
       "publicId": "csc:district:108308",
       "name": "Palu",
@@ -7130,6 +7541,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 107602,
+      "publicId": "csc:district:107602",
+      "name": "Merkez",
+      "aliases": [
+        "Erzincan",
+        "Erzincan Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2160,
+      "stateCode": "24",
+      "stateName": "Erzincan",
+      "latitude": "39.74675520",
+      "longitude": "39.49103000",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26486753",
+      "geoNameId": 13308784,
+      "wikiDataId": "Q4881497",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108295,
@@ -8564,6 +9002,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 107675,
+      "publicId": "csc:district:107675",
+      "name": "Merkez",
+      "aliases": [
+        "Giresun",
+        "Giresun Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2186,
+      "stateCode": "28",
+      "stateName": "Giresun",
+      "latitude": "40.91763460",
+      "longitude": "38.38415340",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26483307",
+      "geoNameId": 7732374,
+      "wikiDataId": "Q2912751",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108343,
       "publicId": "csc:district:108343",
       "name": "Piraziz",
@@ -8785,6 +9250,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 107677,
+      "publicId": "csc:district:107677",
+      "name": "Merkez",
+      "aliases": [
+        "Gümüşhane",
+        "Gümüşhane Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2204,
+      "stateCode": "29",
+      "stateName": "Gümüşhane",
+      "latitude": "40.46178440",
+      "longitude": "39.47573390",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26483350",
+      "geoNameId": 7732375,
+      "wikiDataId": "Q1999114",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108591,
       "publicId": "csc:district:108591",
       "name": "Torul",
@@ -8856,6 +9348,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 107774,
+      "publicId": "csc:district:107774",
+      "name": "Merkez",
+      "aliases": [
+        "Hakkâri",
+        "Hakkâri Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2190,
+      "stateCode": "30",
+      "stateName": "Hakkâri",
+      "latitude": "37.57669590",
+      "longitude": "43.73778620",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26480484",
+      "geoNameId": 13308785,
+      "wikiDataId": "Q2209990",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108744,
@@ -9446,6 +9965,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 107850,
+      "publicId": "csc:district:107850",
+      "name": "Merkez",
+      "aliases": [
+        "Isparta",
+        "Isparta Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2222,
+      "stateCode": "32",
+      "stateName": "Isparta",
+      "latitude": "37.76367220",
+      "longitude": "30.55505690",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/212488422",
+      "geoNameId": 13308770,
+      "wikiDataId": "Q2204619",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108436,
@@ -11624,6 +12170,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 107931,
+      "publicId": "csc:district:107931",
+      "name": "Merkez",
+      "aliases": [
+        "Kars",
+        "Kars Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2208,
+      "stateCode": "36",
+      "stateName": "Kars",
+      "latitude": "40.60707610",
+      "longitude": "43.09475210",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26486777",
+      "geoNameId": 13308773,
+      "wikiDataId": "Q2583548",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108401,
       "publicId": "csc:district:108401",
       "name": "Sarıkamış",
@@ -11970,6 +12543,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 107939,
+      "publicId": "csc:district:107939",
+      "name": "Merkez",
+      "aliases": [
+        "Kastamonu",
+        "Kastamonu Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2197,
+      "stateCode": "37",
+      "stateName": "Kastamonu",
+      "latitude": "41.37653590",
+      "longitude": "33.77700870",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26485876",
+      "geoNameId": 13308787,
+      "wikiDataId": "Q1958465",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108358,
@@ -12666,6 +13266,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 108106,
+      "publicId": "csc:district:108106",
+      "name": "Merkez",
+      "aliases": [
+        "Kırklareli",
+        "Kırklareli Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2176,
+      "stateCode": "39",
+      "stateName": "Kırklareli",
+      "latitude": "41.73702230",
+      "longitude": "27.22355230",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/25869577",
+      "geoNameId": 13308788,
+      "wikiDataId": "Q13746545",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108333,
       "publicId": "csc:district:108333",
       "name": "Pehlivanköy",
@@ -12839,6 +13466,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 108110,
+      "publicId": "csc:district:108110",
+      "name": "Merkez",
+      "aliases": [
+        "Kırşehir",
+        "Kırşehir Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2180,
+      "stateCode": "40",
+      "stateName": "Kırşehir",
+      "latitude": "39.14611420",
+      "longitude": "34.16055870",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26482519",
+      "geoNameId": 13308775,
+      "wikiDataId": "Q1945209",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108215,
@@ -14123,6 +14777,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 108092,
+      "publicId": "csc:district:108092",
+      "name": "Merkez",
+      "aliases": [
+        "Kütahya",
+        "Kütahya Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2149,
+      "stateCode": "43",
+      "stateName": "Kütahya",
+      "latitude": "39.41991060",
+      "longitude": "29.98578860",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/25869815",
+      "geoNameId": 13308789,
+      "wikiDataId": "Q1958902",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108327,
@@ -15912,6 +16593,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 999149,
+      "publicId": "csc:district:999149",
+      "name": "Merkez",
+      "aliases": [
+        "Muş",
+        "Muş Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2162,
+      "stateCode": "49",
+      "stateName": "Muş",
+      "latitude": "38.73222210",
+      "longitude": "41.48989250",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26486736",
+      "geoNameId": 7732944,
+      "wikiDataId": "Q2012030",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108647,
       "publicId": "csc:district:108647",
       "name": "Varto",
@@ -16087,6 +16795,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 999991,
+      "publicId": "csc:district:999991",
+      "name": "Merkez",
+      "aliases": [
+        "Nevşehir",
+        "Nevşehir Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2196,
+      "stateCode": "50",
+      "stateName": "Nevşehir",
+      "latitude": "38.62503890",
+      "longitude": "34.71506850",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26482523",
+      "geoNameId": 7732945,
+      "wikiDataId": "Q2440301",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108873,
       "publicId": "csc:district:108873",
       "name": "Ürgüp",
@@ -16156,6 +16891,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 999992,
+      "publicId": "csc:district:999992",
+      "name": "Merkez",
+      "aliases": [
+        "Niğde",
+        "Niğde Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2189,
+      "stateCode": "51",
+      "stateName": "Niğde",
+      "latitude": "37.96984900",
+      "longitude": "34.67644950",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26482716",
+      "geoNameId": 7732948,
+      "wikiDataId": "Q2184900",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108628,
@@ -16846,6 +17608,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 108371,
+      "publicId": "csc:district:108371",
+      "name": "Merkez",
+      "aliases": [
+        "Rize",
+        "Rize Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2219,
+      "stateCode": "53",
+      "stateName": "Rize",
+      "latitude": "41.02482490",
+      "longitude": "40.51991420",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26486097",
+      "geoNameId": 13308777,
+      "wikiDataId": "Q2282923",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108321,
@@ -17851,6 +18640,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 108457,
+      "publicId": "csc:district:108457",
+      "name": "Merkez",
+      "aliases": [
+        "Siirt",
+        "Siirt Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2207,
+      "stateCode": "56",
+      "stateName": "Siirt",
+      "latitude": "37.92736230",
+      "longitude": "41.94218000",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26487823",
+      "geoNameId": 440907,
+      "wikiDataId": "Q2278307",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108339,
       "publicId": "csc:district:108339",
       "name": "Pervari",
@@ -18072,6 +18888,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 142120,
+      "publicId": "csc:district:142120",
+      "name": "Merkez",
+      "aliases": [
+        "Sinop",
+        "Sinop Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 4854,
+      "stateCode": "57",
+      "stateName": "Sinop",
+      "latitude": "42.02657980",
+      "longitude": "35.15115120",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26486164",
+      "geoNameId": 7733028,
+      "wikiDataId": "Q2598233",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 142121,
@@ -18372,6 +19215,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 108187,
+      "publicId": "csc:district:108187",
+      "name": "Merkez",
+      "aliases": [
+        "Sivas",
+        "Sivas Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2181,
+      "stateCode": "58",
+      "stateName": "Sivas",
+      "latitude": "39.75035740",
+      "longitude": "37.01451730",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26482940",
+      "geoNameId": 7732989,
+      "wikiDataId": "Q2545979",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108513,
@@ -18883,6 +19753,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 108580,
+      "publicId": "csc:district:108580",
+      "name": "Merkez",
+      "aliases": [
+        "Tokat",
+        "Tokat Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2199,
+      "stateCode": "60",
+      "stateName": "Tokat",
+      "latitude": "40.32335340",
+      "longitude": "36.55216200",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26486186",
+      "geoNameId": 13308791,
+      "wikiDataId": "Q25399091",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108248,
@@ -19540,6 +20437,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 108179,
+      "publicId": "csc:district:108179",
+      "name": "Merkez",
+      "aliases": [
+        "Tunceli",
+        "Tunceli Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2192,
+      "stateCode": "62",
+      "stateName": "Tunceli",
+      "latitude": "39.10606410",
+      "longitude": "39.54826930",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26487261",
+      "geoNameId": 7732998,
+      "wikiDataId": "Q4924439",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108244,
       "publicId": "csc:district:108244",
       "name": "Nazımiye",
@@ -20059,6 +20983,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 108183,
+      "publicId": "csc:district:108183",
+      "name": "Merkez",
+      "aliases": [
+        "Uşak",
+        "Uşak Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2201,
+      "stateCode": "64",
+      "stateName": "Uşak",
+      "latitude": "38.67404010",
+      "longitude": "29.40584190",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/25869820",
+      "geoNameId": 7732999,
+      "wikiDataId": "Q2346605",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108474,
       "publicId": "csc:district:108474",
       "name": "Sivaslı",
@@ -20524,6 +21475,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 108735,
+      "publicId": "csc:district:108735",
+      "name": "Merkez",
+      "aliases": [
+        "Yozgat",
+        "Yozgat Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2188,
+      "stateCode": "66",
+      "stateName": "Yozgat",
+      "latitude": "39.82219740",
+      "longitude": "34.80809720",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26482958",
+      "geoNameId": 13308792,
+      "wikiDataId": "Q2705482",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108391,
       "publicId": "csc:district:108391",
       "name": "Saraykent",
@@ -20893,6 +21871,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 108755,
+      "publicId": "csc:district:108755",
+      "name": "Merkez",
+      "aliases": [
+        "Zonguldak",
+        "Zonguldak Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2213,
+      "stateCode": "67",
+      "stateName": "Zonguldak",
+      "latitude": "41.45267650",
+      "longitude": "31.78759800",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26486267",
+      "geoNameId": 13308780,
+      "wikiDataId": "Q14528487",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108798,
       "publicId": "csc:district:108798",
       "name": "Çaycuma",
@@ -21018,6 +22023,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 108178,
+      "publicId": "csc:district:108178",
+      "name": "Merkez",
+      "aliases": [
+        "Aksaray",
+        "Aksaray Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2210,
+      "stateCode": "68",
+      "stateName": "Aksaray",
+      "latitude": "38.37054160",
+      "longitude": "34.02690700",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26482228",
+      "geoNameId": 7732073,
+      "wikiDataId": "Q1977993",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108283,
       "publicId": "csc:district:108283",
       "name": "Ortaköy",
@@ -21141,6 +22173,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 107297,
+      "publicId": "csc:district:107297",
+      "name": "Merkez",
+      "aliases": [
+        "Bayburt",
+        "Bayburt Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2177,
+      "stateCode": "69",
+      "stateName": "Bayburt",
+      "latitude": "40.25516080",
+      "longitude": "40.22050360",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26483234",
+      "geoNameId": 13308768,
+      "wikiDataId": "Q2474878",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 107228,
       "publicId": "csc:district:107228",
       "name": "Ayrancı",
@@ -21239,6 +22298,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 107905,
+      "publicId": "csc:district:107905",
+      "name": "Merkez",
+      "aliases": [
+        "Karaman",
+        "Karaman Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2184,
+      "stateCode": "70",
+      "stateName": "Karaman",
+      "latitude": "37.18085020",
+      "longitude": "33.21945540",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26482281",
+      "geoNameId": 13308786,
+      "wikiDataId": "Q2625002",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108407,
@@ -21389,6 +22475,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 108109,
+      "publicId": "csc:district:108109",
+      "name": "Merkez",
+      "aliases": [
+        "Kırıkkale",
+        "Kırıkkale Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2178,
+      "stateCode": "71",
+      "stateName": "Kırıkkale",
+      "latitude": "39.84104830",
+      "longitude": "33.50585360",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26482294",
+      "geoNameId": 13308772,
+      "wikiDataId": "Q2317097",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108490,
@@ -21566,6 +22679,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 108186,
+      "publicId": "csc:district:108186",
+      "name": "Merkez",
+      "aliases": [
+        "Batman",
+        "Batman Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2194,
+      "stateCode": "72",
+      "stateName": "Batman",
+      "latitude": "37.88357380",
+      "longitude": "41.12775650",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26487469",
+      "geoNameId": 7732202,
+      "wikiDataId": "Q1902897",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108415,
       "publicId": "csc:district:108415",
       "name": "Sason",
@@ -21662,6 +22802,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 108966,
+      "publicId": "csc:district:108966",
+      "name": "Merkez",
+      "aliases": [
+        "Şırnak",
+        "Şırnak Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2225,
+      "stateCode": "73",
+      "stateName": "Şırnak",
+      "latitude": "37.52195770",
+      "longitude": "42.45703110",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26487882",
+      "geoNameId": 438773,
+      "wikiDataId": "Q2264974",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108461,
@@ -21789,6 +22956,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 107286,
+      "publicId": "csc:district:107286",
+      "name": "Merkez",
+      "aliases": [
+        "Bartın",
+        "Bartın Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2148,
+      "stateCode": "74",
+      "stateName": "Bartın",
+      "latitude": "41.63504610",
+      "longitude": "32.33662050",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26483113",
+      "geoNameId": 13308767,
+      "wikiDataId": "Q2554791",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108629,
       "publicId": "csc:district:108629",
       "name": "Ulus",
@@ -21887,6 +23081,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 999175,
+      "publicId": "csc:district:999175",
+      "name": "Merkez",
+      "aliases": [
+        "Ardahan",
+        "Ardahan Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2185,
+      "stateCode": "75",
+      "stateName": "Ardahan",
+      "latitude": "41.11029660",
+      "longitude": "42.70355850",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26486338",
+      "geoNameId": 13308766,
+      "wikiDataId": "Q1828238",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108347,
@@ -21989,6 +23210,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 107852,
+      "publicId": "csc:district:107852",
+      "name": "Merkez",
+      "aliases": [
+        "Iğdır",
+        "Iğdır Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2166,
+      "stateCode": "76",
+      "stateName": "Iğdır",
+      "latitude": "39.92187840",
+      "longitude": "44.04679570",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26480597",
+      "geoNameId": 13308774,
+      "wikiDataId": "Q2490719",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108610,
       "publicId": "csc:district:108610",
       "name": "Tuzluca",
@@ -22062,6 +23310,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 108665,
+      "publicId": "csc:district:108665",
+      "name": "Merkez",
+      "aliases": [
+        "Yalova",
+        "Yalova Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2218,
+      "stateCode": "77",
+      "stateName": "Yalova",
+      "latitude": "40.65825290",
+      "longitude": "29.26999160",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/25869857",
+      "geoNameId": 7732689,
+      "wikiDataId": "Q1966811",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108572,
@@ -22189,6 +23464,33 @@
       "sourceSnapshotDate": "2026-08-05"
     },
     {
+      "id": 107889,
+      "publicId": "csc:district:107889",
+      "name": "Merkez",
+      "aliases": [
+        "Karabük",
+        "Karabük Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2223,
+      "stateCode": "78",
+      "stateName": "Karabük",
+      "latitude": "41.19554020",
+      "longitude": "32.62311540",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26485694",
+      "geoNameId": 13308776,
+      "wikiDataId": "Q2167840",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
+    },
+    {
       "id": 108299,
       "publicId": "csc:district:108299",
       "name": "Ovacık",
@@ -22287,6 +23589,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 107997,
+      "publicId": "csc:district:107997",
+      "name": "Merkez",
+      "aliases": [
+        "Kilis",
+        "Kilis Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2154,
+      "stateCode": "79",
+      "stateName": "Kilis",
+      "latitude": "36.71655520",
+      "longitude": "37.11460690",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26487717",
+      "geoNameId": 437628,
+      "wikiDataId": "Q2468544",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108228,
@@ -22437,6 +23766,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 108294,
+      "publicId": "csc:district:108294",
+      "name": "Merkez",
+      "aliases": [
+        "Osmaniye",
+        "Osmaniye Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2214,
+      "stateCode": "80",
+      "stateName": "Osmaniye",
+      "latitude": "37.07335880",
+      "longitude": "36.25076730",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/26481742",
+      "geoNameId": 13308790,
+      "wikiDataId": "Q2519013",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108504,
@@ -22610,6 +23966,33 @@
       "officialDistrictCode": null,
       "officialDistrictCodeStatus": "not-published-by-validation-source",
       "sourceSnapshotDate": "2026-08-05"
+    },
+    {
+      "id": 107542,
+      "publicId": "csc:district:107542",
+      "name": "Merkez",
+      "aliases": [
+        "Düzce",
+        "Düzce Merkez"
+      ],
+      "entityType": "district",
+      "isCentralDistrict": true,
+      "countryId": 225,
+      "countryCode": "TR",
+      "countryName": "Türkiye",
+      "stateId": 2202,
+      "stateCode": "81",
+      "stateName": "Düzce",
+      "latitude": "40.83915310",
+      "longitude": "31.15953610",
+      "coordinateStatus": "source",
+      "coordinateSource": "openstreetmap",
+      "coordinateValidation": "admin-centre:node/25869768",
+      "geoNameId": 13308769,
+      "wikiDataId": "Q2313103",
+      "officialDistrictCode": null,
+      "officialDistrictCodeStatus": "not-published-by-validation-source",
+      "sourceSnapshotDate": "2026-12-13"
     },
     {
       "id": 108748,

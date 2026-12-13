@@ -6,8 +6,8 @@
   "mode": "non-destructive-alias",
   "note": "Legacy city records remain available for backward compatibility. Consumers that need the administrative district grain should use districtPublicId.",
   "counts": {
-    "districtAliases": 922,
-    "remainingPlaces": 104
+    "districtAliases": 968,
+    "remainingPlaces": 58
   },
   "aliases": [
     {
@@ -951,6 +951,16 @@
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
+      "legacyPublicId": "csc:city:107244",
+      "districtPublicId": "csc:district:107244",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2193,
+      "stateCode": "04",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
       "legacyPublicId": "csc:city:107246",
       "districtPublicId": "csc:district:107246",
       "legacyName": "Ağın",
@@ -1121,6 +1131,16 @@
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
+      "legacyPublicId": "csc:city:107286",
+      "districtPublicId": "csc:district:107286",
+      "legacyName": "Bartın",
+      "canonicalName": "Merkez",
+      "stateId": 2148,
+      "stateCode": "74",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
       "legacyPublicId": "csc:city:107288",
       "districtPublicId": "csc:district:107288",
       "legacyName": "Baskil",
@@ -1158,6 +1178,16 @@
       "stateId": 2173,
       "stateCode": "19",
       "matchMethod": "normalized-name-and-parent",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:107297",
+      "districtPublicId": "csc:district:107297",
+      "legacyName": "Bayburt",
+      "canonicalName": "Merkez",
+      "stateId": 2177,
+      "stateCode": "69",
+      "matchMethod": "reviewed-central-district",
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
@@ -1481,6 +1511,16 @@
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
+      "legacyPublicId": "csc:city:107356",
+      "districtPublicId": "csc:district:107356",
+      "legacyName": "Bilecik",
+      "canonicalName": "Merkez",
+      "stateId": 2221,
+      "stateCode": "11",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
       "legacyPublicId": "csc:city:107359",
       "districtPublicId": "csc:district:107359",
       "legacyName": "Birecik",
@@ -1508,6 +1548,16 @@
       "stateId": 2182,
       "stateCode": "48",
       "matchMethod": "normalized-name-and-parent",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:107366",
+      "districtPublicId": "csc:district:107366",
+      "legacyName": "Bolu",
+      "canonicalName": "Merkez",
+      "stateId": 2172,
+      "stateCode": "14",
+      "matchMethod": "reviewed-central-district",
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
@@ -2301,6 +2351,16 @@
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
+      "legacyPublicId": "csc:city:107542",
+      "districtPublicId": "csc:district:107542",
+      "legacyName": "Düzce",
+      "canonicalName": "Merkez",
+      "stateId": 2202,
+      "stateCode": "81",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
       "legacyPublicId": "csc:city:107543",
       "districtPublicId": "csc:district:107543",
       "legacyName": "Düziçi",
@@ -2328,6 +2388,16 @@
       "stateId": 2216,
       "stateCode": "17",
       "matchMethod": "normalized-name-and-parent",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:107549",
+      "districtPublicId": "csc:district:107549",
+      "legacyName": "Edirne",
+      "canonicalName": "Merkez",
+      "stateId": 2151,
+      "stateCode": "22",
+      "matchMethod": "reviewed-central-district",
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
@@ -2368,6 +2438,16 @@
       "stateId": 2227,
       "stateCode": "46",
       "matchMethod": "normalized-name-and-parent",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:107558",
+      "districtPublicId": "csc:district:107558",
+      "legacyName": "Elazığ",
+      "canonicalName": "Merkez",
+      "stateId": 2159,
+      "stateCode": "23",
+      "matchMethod": "reviewed-central-district",
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
@@ -2588,6 +2668,16 @@
       "stateId": 2211,
       "stateCode": "31",
       "matchMethod": "normalized-name-and-parent",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:107602",
+      "districtPublicId": "csc:district:107602",
+      "legacyName": "Erzincan",
+      "canonicalName": "Merkez",
+      "stateId": 2160,
+      "stateCode": "24",
+      "matchMethod": "reviewed-central-district",
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
@@ -2988,6 +3078,26 @@
       "stateId": 2150,
       "stateCode": "54",
       "matchMethod": "normalized-name-and-parent",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:107675",
+      "districtPublicId": "csc:district:107675",
+      "legacyName": "Giresun",
+      "canonicalName": "Merkez",
+      "stateId": 2186,
+      "stateCode": "28",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:107677",
+      "districtPublicId": "csc:district:107677",
+      "legacyName": "Gümüşhane",
+      "canonicalName": "Merkez",
+      "stateId": 2204,
+      "stateCode": "29",
+      "matchMethod": "reviewed-central-district",
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
@@ -3451,6 +3561,16 @@
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
+      "legacyPublicId": "csc:city:107774",
+      "districtPublicId": "csc:district:107774",
+      "legacyName": "Hakkâri",
+      "canonicalName": "Merkez",
+      "stateId": 2190,
+      "stateCode": "30",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
       "legacyPublicId": "csc:city:107775",
       "districtPublicId": "csc:district:107775",
       "legacyName": "Halfeti",
@@ -3831,6 +3951,26 @@
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
+      "legacyPublicId": "csc:city:107850",
+      "districtPublicId": "csc:district:107850",
+      "legacyName": "Isparta",
+      "canonicalName": "Merkez",
+      "stateId": 2222,
+      "stateCode": "32",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:107852",
+      "districtPublicId": "csc:district:107852",
+      "legacyName": "Iğdır",
+      "canonicalName": "Merkez",
+      "stateId": 2166,
+      "stateCode": "76",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
       "legacyPublicId": "csc:city:107855",
       "districtPublicId": "csc:district:107855",
       "legacyName": "Kabadüz",
@@ -3991,6 +4131,16 @@
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
+      "legacyPublicId": "csc:city:107889",
+      "districtPublicId": "csc:district:107889",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2223,
+      "stateCode": "78",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
       "legacyPublicId": "csc:city:107890",
       "districtPublicId": "csc:district:107890",
       "legacyName": "Karacabey",
@@ -4068,6 +4218,16 @@
       "stateId": 2183,
       "stateCode": "63",
       "matchMethod": "normalized-name-and-parent",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:107905",
+      "districtPublicId": "csc:district:107905",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2184,
+      "stateCode": "70",
+      "matchMethod": "reviewed-central-district",
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
@@ -4201,6 +4361,16 @@
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
+      "legacyPublicId": "csc:city:107931",
+      "districtPublicId": "csc:district:107931",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2208,
+      "stateCode": "36",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
       "legacyPublicId": "csc:city:107933",
       "districtPublicId": "csc:district:107933",
       "legacyName": "Kartal",
@@ -4228,6 +4398,16 @@
       "stateId": 2205,
       "stateCode": "35",
       "matchMethod": "normalized-name-and-parent",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:107939",
+      "districtPublicId": "csc:district:107939",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2197,
+      "stateCode": "37",
+      "matchMethod": "reviewed-central-district",
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
@@ -4498,6 +4678,16 @@
       "stateId": 2213,
       "stateCode": "67",
       "matchMethod": "normalized-name-and-parent",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:107997",
+      "districtPublicId": "csc:district:107997",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2154,
+      "stateCode": "79",
+      "matchMethod": "reviewed-central-district",
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
@@ -4921,6 +5111,16 @@
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
+      "legacyPublicId": "csc:city:108092",
+      "districtPublicId": "csc:district:108092",
+      "legacyName": "Kütahya",
+      "canonicalName": "Merkez",
+      "stateId": 2149,
+      "stateCode": "43",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
       "legacyPublicId": "csc:city:108095",
       "districtPublicId": "csc:district:108095",
       "legacyName": "Küçükçekmece",
@@ -4961,6 +5161,16 @@
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
+      "legacyPublicId": "csc:city:108106",
+      "districtPublicId": "csc:district:108106",
+      "legacyName": "Kırklareli",
+      "canonicalName": "Merkez",
+      "stateId": 2176,
+      "stateCode": "39",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
       "legacyPublicId": "csc:city:108107",
       "districtPublicId": "csc:district:108107",
       "legacyName": "Kırıkhan",
@@ -4968,6 +5178,26 @@
       "stateId": 2211,
       "stateCode": "31",
       "matchMethod": "normalized-name-and-parent",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:108109",
+      "districtPublicId": "csc:district:108109",
+      "legacyName": "Kırıkkale",
+      "canonicalName": "Merkez",
+      "stateId": 2178,
+      "stateCode": "71",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:108110",
+      "districtPublicId": "csc:district:108110",
+      "legacyName": "Kırşehir",
+      "canonicalName": "Merkez",
+      "stateId": 2180,
+      "stateCode": "40",
+      "matchMethod": "reviewed-central-district",
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
@@ -5288,6 +5518,116 @@
       "stateId": 2151,
       "stateCode": "22",
       "matchMethod": "normalized-name-and-parent",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:108178",
+      "districtPublicId": "csc:district:108178",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2210,
+      "stateCode": "68",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:108179",
+      "districtPublicId": "csc:district:108179",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2192,
+      "stateCode": "62",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:108180",
+      "districtPublicId": "csc:district:108180",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2209,
+      "stateCode": "15",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:108182",
+      "districtPublicId": "csc:district:108182",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2153,
+      "stateCode": "12",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:108183",
+      "districtPublicId": "csc:district:108183",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2201,
+      "stateCode": "64",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:108186",
+      "districtPublicId": "csc:district:108186",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2194,
+      "stateCode": "72",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:108187",
+      "districtPublicId": "csc:district:108187",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2181,
+      "stateCode": "58",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:108189",
+      "districtPublicId": "csc:district:108189",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2215,
+      "stateCode": "13",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:108190",
+      "districtPublicId": "csc:district:108190",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2179,
+      "stateCode": "03",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:108193",
+      "districtPublicId": "csc:district:108193",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2216,
+      "stateCode": "17",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:108194",
+      "districtPublicId": "csc:district:108194",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2155,
+      "stateCode": "02",
+      "matchMethod": "reviewed-central-district",
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
@@ -5751,6 +6091,16 @@
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
+      "legacyPublicId": "csc:city:108294",
+      "districtPublicId": "csc:district:108294",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2214,
+      "stateCode": "80",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
       "legacyPublicId": "csc:city:108295",
       "districtPublicId": "csc:district:108295",
       "legacyName": "Otlukbeli",
@@ -6118,6 +6468,16 @@
       "stateId": 2199,
       "stateCode": "60",
       "matchMethod": "normalized-name-and-parent",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:108371",
+      "districtPublicId": "csc:district:108371",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2219,
+      "stateCode": "53",
+      "matchMethod": "reviewed-central-district",
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
@@ -6538,6 +6898,16 @@
       "stateId": 2164,
       "stateCode": "26",
       "matchMethod": "normalized-name-and-parent",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:108457",
+      "districtPublicId": "csc:district:108457",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2207,
+      "stateCode": "56",
+      "matchMethod": "reviewed-central-district",
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
@@ -7121,6 +7491,16 @@
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
+      "legacyPublicId": "csc:city:108580",
+      "districtPublicId": "csc:district:108580",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2199,
+      "stateCode": "60",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
       "legacyPublicId": "csc:city:108581",
       "districtPublicId": "csc:district:108581",
       "legacyName": "Tomarza",
@@ -7531,6 +7911,16 @@
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
+      "legacyPublicId": "csc:city:108665",
+      "districtPublicId": "csc:district:108665",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2218,
+      "stateCode": "77",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
       "legacyPublicId": "csc:city:108666",
       "districtPublicId": "csc:district:108666",
       "legacyName": "Yalvaç",
@@ -7811,6 +8201,16 @@
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
+      "legacyPublicId": "csc:city:108735",
+      "districtPublicId": "csc:district:108735",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2188,
+      "stateCode": "66",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
       "legacyPublicId": "csc:city:108737",
       "districtPublicId": "csc:district:108737",
       "legacyName": "Yumurtalık",
@@ -7928,6 +8328,16 @@
       "stateId": 2199,
       "stateCode": "60",
       "matchMethod": "normalized-name-and-parent",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:108755",
+      "districtPublicId": "csc:district:108755",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2213,
+      "stateCode": "67",
+      "matchMethod": "reviewed-central-district",
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
@@ -9081,6 +9491,16 @@
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
+      "legacyPublicId": "csc:city:108966",
+      "districtPublicId": "csc:district:108966",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2225,
+      "stateCode": "73",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
       "legacyPublicId": "csc:city:142113",
       "districtPublicId": "csc:district:142113",
       "legacyName": "Boyabat",
@@ -9131,6 +9551,16 @@
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
+      "legacyPublicId": "csc:city:142120",
+      "districtPublicId": "csc:district:142120",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 4854,
+      "stateCode": "57",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
       "legacyPublicId": "csc:city:142121",
       "districtPublicId": "csc:district:142121",
       "legacyName": "Saraydüzü",
@@ -9148,6 +9578,16 @@
       "stateId": 4854,
       "stateCode": "57",
       "matchMethod": "normalized-name-and-parent",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:153353",
+      "districtPublicId": "csc:district:153353",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2168,
+      "stateCode": "18",
+      "matchMethod": "reviewed-central-district",
       "relationship": "legacy-city-record-reclassified-as-district-centre"
     },
     {
@@ -9229,6 +9669,26 @@
       "stateCode": "31",
       "matchMethod": "normalized-name-and-parent",
       "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:999991",
+      "districtPublicId": "csc:district:999991",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2196,
+      "stateCode": "50",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
+    },
+    {
+      "legacyPublicId": "csc:city:999992",
+      "districtPublicId": "csc:district:999992",
+      "legacyName": "Merkez",
+      "canonicalName": "Merkez",
+      "stateId": 2189,
+      "stateCode": "51",
+      "matchMethod": "reviewed-central-district",
+      "relationship": "legacy-city-record-reclassified-as-district-centre"
     }
   ],
   "remainingPlaces": [
@@ -9273,16 +9733,6 @@
       "classificationStatus": "verified-not-current-district"
     },
     {
-      "publicId": "csc:city:107244",
-      "id": 107244,
-      "name": "Merkez",
-      "stateId": 2193,
-      "stateCode": "04",
-      "stateName": "Ağrı",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
       "publicId": "csc:city:107269",
       "id": 107269,
       "name": "Balarim",
@@ -9303,32 +9753,12 @@
       "classificationStatus": "verified-not-current-district"
     },
     {
-      "publicId": "csc:city:107286",
-      "id": 107286,
-      "name": "Bartın",
-      "stateId": 2148,
-      "stateCode": "74",
-      "stateName": "Bartın",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
       "publicId": "csc:city:107291",
       "id": 107291,
       "name": "Batman",
       "stateId": 2194,
       "stateCode": "72",
       "stateName": "Batman",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:107297",
-      "id": 107297,
-      "name": "Bayburt",
-      "stateId": 2177,
-      "stateCode": "69",
-      "stateName": "Bayburt",
       "entityType": "place",
       "classificationStatus": "verified-not-current-district"
     },
@@ -9349,16 +9779,6 @@
       "stateId": 2194,
       "stateCode": "72",
       "stateName": "Batman",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:107356",
-      "id": 107356,
-      "name": "Bilecik",
-      "stateId": 2221,
-      "stateCode": "11",
-      "stateName": "Bilecik",
       "entityType": "place",
       "classificationStatus": "verified-not-current-district"
     },
@@ -9389,16 +9809,6 @@
       "stateId": 2215,
       "stateCode": "13",
       "stateName": "Bitlis",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:107366",
-      "id": 107366,
-      "name": "Bolu",
-      "stateId": 2172,
-      "stateCode": "14",
-      "stateName": "Bolu",
       "entityType": "place",
       "classificationStatus": "verified-not-current-district"
     },
@@ -9493,36 +9903,6 @@
       "classificationStatus": "verified-not-current-district"
     },
     {
-      "publicId": "csc:city:107542",
-      "id": 107542,
-      "name": "Düzce",
-      "stateId": 2202,
-      "stateCode": "81",
-      "stateName": "Düzce",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:107549",
-      "id": 107549,
-      "name": "Edirne",
-      "stateId": 2151,
-      "stateCode": "22",
-      "stateName": "Edirne",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:107558",
-      "id": 107558,
-      "name": "Elazığ",
-      "stateId": 2159,
-      "stateCode": "23",
-      "stateName": "Elazığ",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
       "publicId": "csc:city:107560",
       "id": 107560,
       "name": "Elbeyli",
@@ -9539,16 +9919,6 @@
       "stateId": 2194,
       "stateCode": "72",
       "stateName": "Batman",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:107602",
-      "id": 107602,
-      "name": "Erzincan",
-      "stateId": 2160,
-      "stateCode": "24",
-      "stateName": "Erzincan",
       "entityType": "place",
       "classificationStatus": "verified-not-current-district"
     },
@@ -9583,36 +9953,6 @@
       "classificationStatus": "verified-not-current-district"
     },
     {
-      "publicId": "csc:city:107675",
-      "id": 107675,
-      "name": "Giresun",
-      "stateId": 2186,
-      "stateCode": "28",
-      "stateName": "Giresun",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:107677",
-      "id": 107677,
-      "name": "Gümüşhane",
-      "stateId": 2204,
-      "stateCode": "29",
-      "stateName": "Gümüşhane",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:107774",
-      "id": 107774,
-      "name": "Hakkâri",
-      "stateId": 2190,
-      "stateCode": "30",
-      "stateName": "Hakkâri",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
       "publicId": "csc:city:107785",
       "id": 107785,
       "name": "Hamzabey",
@@ -9633,72 +9973,12 @@
       "classificationStatus": "verified-not-current-district"
     },
     {
-      "publicId": "csc:city:107850",
-      "id": 107850,
-      "name": "Isparta",
-      "stateId": 2222,
-      "stateCode": "32",
-      "stateName": "Isparta",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:107852",
-      "id": 107852,
-      "name": "Iğdır",
-      "stateId": 2166,
-      "stateCode": "76",
-      "stateName": "Iğdır",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:107889",
-      "id": 107889,
-      "name": "Merkez",
-      "stateId": 2223,
-      "stateCode": "78",
-      "stateName": "Karabük",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:107905",
-      "id": 107905,
-      "name": "Merkez",
-      "stateId": 2184,
-      "stateCode": "70",
-      "stateName": "Karaman",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:107931",
-      "id": 107931,
-      "name": "Merkez",
-      "stateId": 2208,
-      "stateCode": "36",
-      "stateName": "Kars",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
       "publicId": "csc:city:107935",
       "id": 107935,
       "name": "Karıncalı",
       "stateId": 2163,
       "stateCode": "16",
       "stateName": "Bursa",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:107939",
-      "id": 107939,
-      "name": "Merkez",
-      "stateId": 2197,
-      "stateCode": "37",
-      "stateName": "Kastamonu",
       "entityType": "place",
       "classificationStatus": "verified-not-current-district"
     },
@@ -9719,16 +9999,6 @@
       "stateId": 2168,
       "stateCode": "18",
       "stateName": "Çankırı",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:107997",
-      "id": 107997,
-      "name": "Merkez",
-      "stateId": 2154,
-      "stateCode": "79",
-      "stateName": "Kilis",
       "entityType": "place",
       "classificationStatus": "verified-not-current-district"
     },
@@ -9773,16 +10043,6 @@
       "classificationStatus": "verified-not-current-district"
     },
     {
-      "publicId": "csc:city:108092",
-      "id": 108092,
-      "name": "Kütahya",
-      "stateId": 2149,
-      "stateCode": "43",
-      "stateName": "Kütahya",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
       "publicId": "csc:city:108094",
       "id": 108094,
       "name": "Küçükkumla",
@@ -9803,36 +10063,6 @@
       "classificationStatus": "verified-not-current-district"
     },
     {
-      "publicId": "csc:city:108106",
-      "id": 108106,
-      "name": "Kırklareli",
-      "stateId": 2176,
-      "stateCode": "39",
-      "stateName": "Kırklareli",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108109",
-      "id": 108109,
-      "name": "Kırıkkale",
-      "stateId": 2178,
-      "stateCode": "71",
-      "stateName": "Kırıkkale",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108110",
-      "id": 108110,
-      "name": "Kırşehir",
-      "stateId": 2180,
-      "stateCode": "40",
-      "stateName": "Kırşehir",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
       "publicId": "csc:city:108116",
       "id": 108116,
       "name": "Kızılkaya",
@@ -9843,132 +10073,12 @@
       "classificationStatus": "verified-not-current-district"
     },
     {
-      "publicId": "csc:city:108178",
-      "id": 108178,
-      "name": "Merkez",
-      "stateId": 2210,
-      "stateCode": "68",
-      "stateName": "Aksaray",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108179",
-      "id": 108179,
-      "name": "Merkez",
-      "stateId": 2192,
-      "stateCode": "62",
-      "stateName": "Tunceli",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108180",
-      "id": 108180,
-      "name": "Merkez",
-      "stateId": 2209,
-      "stateCode": "15",
-      "stateName": "Burdur",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108182",
-      "id": 108182,
-      "name": "Merkez",
-      "stateId": 2153,
-      "stateCode": "12",
-      "stateName": "Bingöl",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108183",
-      "id": 108183,
-      "name": "Merkez",
-      "stateId": 2201,
-      "stateCode": "64",
-      "stateName": "Uşak",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108186",
-      "id": 108186,
-      "name": "Merkez",
-      "stateId": 2194,
-      "stateCode": "72",
-      "stateName": "Batman",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108187",
-      "id": 108187,
-      "name": "Merkez",
-      "stateId": 2181,
-      "stateCode": "58",
-      "stateName": "Sivas",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108189",
-      "id": 108189,
-      "name": "Merkez",
-      "stateId": 2215,
-      "stateCode": "13",
-      "stateName": "Bitlis",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108190",
-      "id": 108190,
-      "name": "Merkez",
-      "stateId": 2179,
-      "stateCode": "03",
-      "stateName": "Afyonkarahisar",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108193",
-      "id": 108193,
-      "name": "Merkez",
-      "stateId": 2216,
-      "stateCode": "17",
-      "stateName": "Çanakkale",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108194",
-      "id": 108194,
-      "name": "Merkez",
-      "stateId": 2155,
-      "stateCode": "02",
-      "stateName": "Adıyaman",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
       "publicId": "csc:city:108239",
       "id": 108239,
       "name": "Narlıca",
       "stateId": 2163,
       "stateCode": "16",
       "stateName": "Bursa",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108294",
-      "id": 108294,
-      "name": "Merkez",
-      "stateId": 2214,
-      "stateCode": "80",
-      "stateName": "Osmaniye",
       "entityType": "place",
       "classificationStatus": "verified-not-current-district"
     },
@@ -10003,32 +10113,12 @@
       "classificationStatus": "verified-not-current-district"
     },
     {
-      "publicId": "csc:city:108371",
-      "id": 108371,
-      "name": "Merkez",
-      "stateId": 2219,
-      "stateCode": "53",
-      "stateName": "Rize",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
       "publicId": "csc:city:108446",
       "id": 108446,
       "name": "Sevinç",
       "stateId": 2164,
       "stateCode": "26",
       "stateName": "Eskişehir",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108457",
-      "id": 108457,
-      "name": "Merkez",
-      "stateId": 2207,
-      "stateCode": "56",
-      "stateName": "Siirt",
       "entityType": "place",
       "classificationStatus": "verified-not-current-district"
     },
@@ -10073,16 +10163,6 @@
       "classificationStatus": "verified-not-current-district"
     },
     {
-      "publicId": "csc:city:108580",
-      "id": 108580,
-      "name": "Merkez",
-      "stateId": 2199,
-      "stateCode": "60",
-      "stateName": "Tokat",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
       "publicId": "csc:city:108632",
       "id": 108632,
       "name": "Umurbey",
@@ -10099,16 +10179,6 @@
       "stateId": 2221,
       "stateCode": "11",
       "stateName": "Bilecik",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108665",
-      "id": 108665,
-      "name": "Merkez",
-      "stateId": 2218,
-      "stateCode": "77",
-      "stateName": "Yalova",
       "entityType": "place",
       "classificationStatus": "verified-not-current-district"
     },
@@ -10163,26 +10233,6 @@
       "classificationStatus": "verified-not-current-district"
     },
     {
-      "publicId": "csc:city:108735",
-      "id": 108735,
-      "name": "Merkez",
-      "stateId": 2188,
-      "stateCode": "66",
-      "stateName": "Yozgat",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108755",
-      "id": 108755,
-      "name": "Merkez",
-      "stateId": 2213,
-      "stateCode": "67",
-      "stateName": "Zonguldak",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
       "publicId": "csc:city:108757",
       "id": 108757,
       "name": "Çakırca",
@@ -10219,56 +10269,6 @@
       "stateId": 2176,
       "stateCode": "39",
       "stateName": "Kırklareli",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:108966",
-      "id": 108966,
-      "name": "Merkez",
-      "stateId": 2225,
-      "stateCode": "73",
-      "stateName": "Şırnak",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:142120",
-      "id": 142120,
-      "name": "Merkez",
-      "stateId": 4854,
-      "stateCode": "57",
-      "stateName": "Sinop",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:153353",
-      "id": 153353,
-      "name": "Merkez",
-      "stateId": 2168,
-      "stateCode": "18",
-      "stateName": "Çankırı",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:999991",
-      "id": 999991,
-      "name": "Merkez",
-      "stateId": 2196,
-      "stateCode": "50",
-      "stateName": "Nevşehir",
-      "entityType": "place",
-      "classificationStatus": "verified-not-current-district"
-    },
-    {
-      "publicId": "csc:city:999992",
-      "id": 999992,
-      "name": "Merkez",
-      "stateId": 2189,
-      "stateCode": "51",
-      "stateName": "Niğde",
       "entityType": "place",
       "classificationStatus": "verified-not-current-district"
     }

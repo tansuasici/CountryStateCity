@@ -10,6 +10,11 @@ import { validateStateCoordinatePolicy } from './lib/state-coordinates.mjs';
 import { validateSchemaNormalization } from './lib/schema-normalization.mjs';
 import { validateTimezonePolicy } from './lib/timezones.mjs';
 
+// Central districts of Artvin, Amasya, Çorum, Muş and Ardahan never had a legacy city record.
+const DISTRICTS_WITHOUT_LEGACY_CITY = new Set(
+  [999105, 999108, 999119, 999149, 999175].map((id) => `csc:district:${id}`)
+);
+
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dataDir = path.join(root, 'data');
 const npmDataDir = path.join(root, 'countrystatecity-npm/data');
@@ -227,9 +232,9 @@ function validateLocationDisplay(display, states, provenance) {
 function validateTurkeyDistrictLayer(layer, migration, countries, states, cities) {
   assert(layer.schemaVersion === 1, 'Unsupported district layer schema');
   assert(layer.countryCode === 'TR', 'Unexpected district layer country');
-  assert(layer.districts.length === 922, 'Türkiye district count must be 922');
-  assert(migration.counts?.districtAliases === 922, 'District migration alias count is stale');
-  assert(migration.counts?.remainingPlaces === 104, 'Remaining Türkiye place count is stale');
+  assert(layer.districts.length === 973, 'Türkiye district count must be 973');
+  assert(migration.counts?.districtAliases === 968, 'District migration alias count is stale');
+  assert(migration.counts?.remainingPlaces === 58, 'Remaining Türkiye place count is stale');
 
   const country = countries.find((item) => item.iso2 === 'TR');
   assert(country, 'Türkiye country record is missing');
@@ -251,7 +256,10 @@ function validateTurkeyDistrictLayer(layer, migration, countries, states, cities
       !geoNameIds.has(district.geoNameId),
       `Duplicate GeoNames district ID: ${district.geoNameId}`
     );
-    assert(cityById.has(district.id), `District has no legacy city identity: ${district.publicId}`);
+    assert(
+      cityById.has(district.id) !== DISTRICTS_WITHOUT_LEGACY_CITY.has(district.publicId),
+      `Unexpected legacy city identity: ${district.publicId}`
+    );
     assert(district.officialDistrictCode === null, `Invented official code: ${district.publicId}`);
     publicIds.add(district.publicId);
     geoNameIds.add(district.geoNameId);

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datasetVersion": "2026-08-06.1",
+  "datasetVersion": "2026-08-06.2",
   "generatedAt": "2026-08-06T12:15:20Z",
   "countries": {
     "TR": {
@@ -45,9 +45,9 @@
           ],
           "toleranceMeters": 5000,
           "npmExport": "@tansuasici/country-state-city/data/boundaries/tr/overview.json",
-          "bytes": 962634,
-          "sha256": "4e99efe4e18c8d716376fb17aa019bbc63fae4234ef8af4d85e47635eae8b7d8",
-          "url": "/data/boundaries/2026-08-06.1/tr/turkey-admin-z0-4.topojson"
+          "bytes": 1002623,
+          "sha256": "d539b7ef4d13d581d0a9c8c55cf90577a1a20b367a90f4af7244b0fbca613dff",
+          "url": "/data/boundaries/2026-08-06.2/tr/turkey-admin-z0-4.topojson"
         },
         "regional": {
           "filename": "turkey-admin-z5-7.topojson",
@@ -58,9 +58,9 @@
             7
           ],
           "toleranceMeters": 1000,
-          "bytes": 2350625,
-          "sha256": "443fd8d6afbeb432842a2d8d23513bd162ea735fbdd361924b19c8d2ab01f164",
-          "url": "/data/boundaries/2026-08-06.1/tr/turkey-admin-z5-7.topojson"
+          "bytes": 2415841,
+          "sha256": "d606207c90271ec9f9eb14626f02038f2f25691262938e21252c91db5af2fe28",
+          "url": "/data/boundaries/2026-08-06.2/tr/turkey-admin-z5-7.topojson"
         },
         "detailed": {
           "filename": "turkey-admin-z8-plus.topojson",
@@ -71,9 +71,9 @@
             16
           ],
           "toleranceMeters": 100,
-          "bytes": 11083226,
-          "sha256": "5f2c83a5d48b979540a43adc2bac40b85e549a01f48314e08b66d4eecdb3d713",
-          "url": "/data/boundaries/2026-08-06.1/tr/turkey-admin-z8-plus.topojson"
+          "bytes": 11314299,
+          "sha256": "96bb0e76eec177be89be20a669e3a7a8555ffb87c4a8b89c2869f7370044bc91",
+          "url": "/data/boundaries/2026-08-06.2/tr/turkey-admin-z8-plus.topojson"
         }
       },
       "downloads": {
@@ -83,19 +83,19 @@
           "mediaType": "application/geo+json",
           "administrativeLevel": 1,
           "features": 81,
-          "bytes": 12694821,
-          "sha256": "dca46fea4d95e055ba5a8432a55e3a63a3d72e68899907a77ecb9d0fdd32bd67",
-          "url": "/data/boundaries/2026-08-06.1/tr/turkey-provinces.geojson"
+          "bytes": 13181437,
+          "sha256": "7acd7a50432e9d20b91ba365570c693af2de93960f1ff960f33cc52b8fa5be5f",
+          "url": "/data/boundaries/2026-08-06.2/tr/turkey-provinces.geojson"
         },
         "admin2": {
           "filename": "turkey-districts.geojson",
           "format": "geojson",
           "mediaType": "application/geo+json",
           "administrativeLevel": 2,
-          "features": 922,
-          "bytes": 22926217,
-          "sha256": "2112d8d59006eba220c497d45ba7f7fa3856f9ebb6f529d3175a034a1aad51bc",
-          "url": "/data/boundaries/2026-08-06.1/tr/turkey-districts.geojson"
+          "features": 973,
+          "bytes": 24578725,
+          "sha256": "8d5059eb4797366076a3fbb4a882c6a277f373e54ec7a2be21c3ba4c55e403a3",
+          "url": "/data/boundaries/2026-08-06.2/tr/turkey-districts.geojson"
         }
       }
     }
