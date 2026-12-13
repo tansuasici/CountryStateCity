@@ -56,6 +56,11 @@ export function encodeCities(rows: CityRow[]): CityColumns {
   const longitudes: number[] = [];
   const wikiDataIds: number[] = [];
   for (const row of rows) {
+    for (const field of ['id', 'stateId', 'countryId'] as const) {
+      if (!Number.isSafeInteger(row[field]) || row[field] <= 0) {
+        throw new Error(`City ${row.id} has an invalid ${field}: ${row[field]}`);
+      }
+    }
     if (row.name.includes('\n')) throw new Error(`City name contains a line feed: ${row.id}`);
     names.push(row.name);
     latitudes.push(scaleCoordinate(row.latitude, row.id));

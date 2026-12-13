@@ -218,10 +218,10 @@ export default function MapPage() {
     const topCountries = getCountries().slice(0, 10);
     setMultipleMarkers(
       topCountries
-        .filter((c) => c.latitude && c.longitude)
+        .filter((c) => c.latitude != null && c.longitude != null)
         .map((country) => ({
-          lat: Number(country.latitude),
-          lng: Number(country.longitude),
+          lat: country.latitude as number,
+          lng: country.longitude as number,
           name: country.name,
           type: 'country' as const,
           data: country,
@@ -232,12 +232,12 @@ export default function MapPage() {
   const handleShowCapitals = async () => {
     const { getCountries } = await import('@/lib/countries');
     const countriesWithCapitals = getCountries()
-      .filter((c) => c.capital && c.latitude && c.longitude)
+      .filter((c) => c.capital && c.latitude != null && c.longitude != null)
       .slice(0, 20);
     setMultipleMarkers(
       countriesWithCapitals.map((country) => ({
-        lat: Number(country.latitude),
-        lng: Number(country.longitude),
+        lat: country.latitude as number,
+        lng: country.longitude as number,
         name: `${country.capital} (${country.name})`,
         type: 'city' as const,
         data: { ...country, name: country.capital },
@@ -283,23 +283,23 @@ export default function MapPage() {
       pitch: number;
       bearing: number;
     } | null = null;
-    if (selectedCity?.latitude && selectedCity?.longitude) {
+    if (selectedCity?.latitude != null && selectedCity?.longitude != null) {
       camera = {
-        center: [Number(selectedCity.longitude), Number(selectedCity.latitude)],
+        center: [selectedCity.longitude, selectedCity.latitude],
         zoom: 11,
         pitch: 58,
         bearing: 18,
       };
-    } else if (selectedState?.latitude && selectedState?.longitude) {
+    } else if (selectedState?.latitude != null && selectedState?.longitude != null) {
       camera = {
-        center: [Number(selectedState.longitude), Number(selectedState.latitude)],
+        center: [selectedState.longitude, selectedState.latitude],
         zoom: 6.5,
         pitch: 45,
         bearing: 18,
       };
-    } else if (selectedCountry?.latitude && selectedCountry?.longitude) {
+    } else if (selectedCountry?.latitude != null && selectedCountry?.longitude != null) {
       camera = {
-        center: [Number(selectedCountry.longitude), Number(selectedCountry.latitude)],
+        center: [selectedCountry.longitude, selectedCountry.latitude],
         zoom: 4.2,
         pitch: 30,
         bearing: -12,

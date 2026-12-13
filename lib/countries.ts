@@ -1,6 +1,7 @@
 import countriesData from '@/data/country.json';
 import statesData from '@/data/state.json';
 import { deriveCityEntityClassification } from '@/countrystatecity-npm/src/entity-levels';
+import { buildCountries, buildStates } from '@/countrystatecity-npm/src/records';
 import type { Country, State, City } from '@/types';
 import { STATS } from '@/lib/stats';
 
@@ -17,8 +18,8 @@ export interface CityShardLoadOptions {
   signal?: AbortSignal;
 }
 
-const countries = countriesData as Country[];
-const states = statesData as State[];
+const countries: Country[] = buildCountries(countriesData);
+const states: State[] = buildStates(statesData);
 const countryById = new Map(countries.map((country) => [country.id, country]));
 const stateById = new Map(states.map((state) => [state.id, state]));
 const cityShardCache = new Map<number, City[]>();
@@ -130,8 +131,8 @@ function inflateCity(row: CompactCity, country: Country): City {
     countryId: country.id,
     countryCode: country.iso2,
     countryName: country.name,
-    latitude: String(row.la),
-    longitude: String(row.lo),
+    latitude: row.la,
+    longitude: row.lo,
     wikiDataId: row.w ?? '',
   };
   return { ...base, ...deriveCityEntityClassification(base, state) };

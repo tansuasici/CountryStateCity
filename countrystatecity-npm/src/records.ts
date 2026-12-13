@@ -10,7 +10,8 @@ type WithTextCoordinates<T> = Omit<T, 'latitude' | 'longitude'> & {
 };
 
 export function toCoordinate(value: string | number | null | undefined): number | null {
-  if (value === null || value === undefined || value === '') return null;
+  if (value === null || value === undefined) return null;
+  if (typeof value === 'string' && value.trim() === '') return null;
   const coordinate = typeof value === 'number' ? value : Number(value);
   return Number.isFinite(coordinate) ? coordinate : null;
 }

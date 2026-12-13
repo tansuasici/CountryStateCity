@@ -35,6 +35,8 @@ describe('city columns', () => {
     expect(() => encodeCities([{ ...row, name: 'a\nb' }])).toThrow(/line feed/);
     expect(() => encodeCities([{ ...row, wikiDataId: 'Q0' }])).toThrow(/Wikidata/);
     expect(() => encodeCities([{ ...row, latitude: 1.23456 }])).toThrow(/coordinate/);
+    expect(() => encodeCities([{ ...row, stateId: 0 }])).toThrow(/stateId/);
+    expect(() => encodeCities([{ ...row, id: 1.5 }])).toThrow(/id/);
   });
 
   it('refuses unknown formats and truncated columns', () => {
@@ -57,7 +59,13 @@ describe('city columns', () => {
 
 describe('numeric coordinates', () => {
   it('maps missing and malformed coordinates to null, never 0', () => {
-    expect([null, undefined, '', 'abc'].map(toCoordinate)).toEqual([null, null, null, null]);
+    expect([null, undefined, '', '  ', 'abc'].map(toCoordinate)).toEqual([
+      null,
+      null,
+      null,
+      null,
+      null,
+    ]);
     expect(toCoordinate('0')).toBe(0);
     expect(toCoordinate('36.95629792')).toBe(36.95629792);
   });

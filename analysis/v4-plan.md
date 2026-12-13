@@ -24,7 +24,7 @@ Kırmadan yapılabilecek tek adım kaldı: veri JSON'larını sıkıştırmak (y
 - **Biçim:** adlar tek bir satır sonuyla birleştirilmiş metin, kimlikler fark kodlu, ülke/il kimlikleri tekrar kodlu (run-length), koordinatlar ×1e4 tam sayı olarak fark kodlu, Wikidata kimlikleri sayı (yoksa 0). Dosyada `format` ve `formatVersion` alanı olur.
 - **Kayıpsız:** çözülünce bugünkü diziyle birebir aynı, satır sırası değişmez (Fable ölçümü).
 - **Çözücü:** paketten `decodeCities(columnar)` olarak dışa açılır (yaklaşık 1 kB), dosyayı doğrudan okuyanlar da kullanabilir.
-- **Kazanç (ölçülmüş):** paket 3,94 → yaklaşık 2,9 MB sıkıştırılmış, 23,8 → yaklaşık 14,3 MB açık. Yaklaşık 85.000 şehirlik yer açılır. Tarayıcı paketine giren şehir verisi 12,0 MB → 4,75 MB.
+- **Kazanç:** tahmin 2,9 MB sıkıştırılmış / 14,3 MB açıktı. Adım 1 sonrası ölçülen: paket 3,94 → 2,96 MB sıkıştırılmış, 23,8 → 16,6 MB açık (63 dosya). Yaklaşık 85.000 şehirlik yer açılır. Tarayıcı paketine giren şehir verisi 12,0 MB → 4,75 MB.
 - **Ayrıştırma süresi:** tek ölçümde 160 ms → 93 ms.
 
 Etkilenen dosyalar: `countrystatecity-npm/src/index.ts`, `index.browser.ts`, `scripts/lib/data-artifacts.mjs`, `scripts/lib/data-manifest.mjs`, `scripts/validate-data-integrity.mjs`, `scripts/test-packed-entrypoints.mjs`, `scripts/build-hosted-api.mjs`, `countrystatecity-api/src/data-store.ts`, `data/package-budget.json` (`requiredFiles`, `singleCopyDatasets`), README'ler, `installation.mdx`, `data/README.md`.
@@ -42,7 +42,7 @@ A, B, C, D ve F seçildi.
 | E   | İl kayıtlarına `publicId` (`csc:state:*`) ekle                                                                                         | —                                               | Yalnızca ek alan; kırıcı değil, 3.x'te de yapılabilir |
 | F   | Tarayıcıda şehirleri tembel yükle (`await` gerektiren API)                                                                             | Ülke/il kullananlar şehir verisini hiç indirmez | Şehir metodlarını çağıran tarayıcı kodu               |
 
-A + B + C + Aşama 1 birlikte: paket yaklaşık 2,26 MB sıkıştırılmış, 10 MB açık, 24 dosya (ölçülmüş). F tarayıcı paketini küçültür ama npm paketinin boyutunu değiştirmez.
+A + B + C + Aşama 1 birlikte: paket yaklaşık 2,26 MB sıkıştırılmış, 10 MB açık, 24 dosya (tahmin; açık boyut tahmini Aşama 1'de 2,3 MB düşük çıktı). F tarayıcı paketini küçültür ama npm paketinin boyutunu değiştirmez.
 
 F için not: tarayıcıda şehir metodları `Promise` döndürür; Node tarafında da aynı imza kullanılmalı ki iki giriş noktası aynı API'yi sunsun. Bu, şehir metodlarını çağıran her kodu etkileyen en büyük değişiklik; geçiş sayfasında önce-sonra örnekleriyle anlatılmalı.
 

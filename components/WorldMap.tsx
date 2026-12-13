@@ -418,28 +418,28 @@ function getSelectedMarker(
   state?: State | null,
   city?: City | null
 ): MapMarker | null {
-  if (city?.latitude && city?.longitude) {
+  if (city?.latitude != null && city?.longitude != null) {
     return {
-      lat: Number(city.latitude),
-      lng: Number(city.longitude),
+      lat: city.latitude,
+      lng: city.longitude,
       name: city.name,
       type: 'city',
       data: city,
     };
   }
-  if (state?.latitude && state?.longitude) {
+  if (state?.latitude != null && state?.longitude != null) {
     return {
-      lat: Number(state.latitude),
-      lng: Number(state.longitude),
+      lat: state.latitude,
+      lng: state.longitude,
       name: state.name,
       type: 'state',
       data: state,
     };
   }
-  if (country?.latitude && country?.longitude) {
+  if (country?.latitude != null && country?.longitude != null) {
     return {
-      lat: Number(country.latitude),
-      lng: Number(country.longitude),
+      lat: country.latitude,
+      lng: country.longitude,
       name: country.name,
       type: 'country',
       data: country,
