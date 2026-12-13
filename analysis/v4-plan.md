@@ -61,7 +61,7 @@ F için not: tarayıcıda şehir metodları `Promise` döndürür; Node tarafın
 
 ## Açık kararlar
 
-1. 3.x ne kadar süre desteklensin?
+1. ~~3.x ne kadar süre desteklensin?~~ Karar (2026-12-14): 4.0 çıkınca 3.x düzeltme almaz. Geçiş sayfası ve sürüm notu bunu açıkça yazar.
 2. ~~F: Node tarafındaki şehir metodları da `async` olsun mu?~~ Karar (2026-12-14): evet, iki girişte de async. `getStats()` manifestten okur ve senkron kalır. `exportData` ve `getAdministrativeAreas` ülke/il/ilçe verisi için de async kalır (tek tip imza; karar 2026-12-14).
 3. C: ayrı MCP paketinin komut adı aynı kalsın mı (`country-state-city-mcp`)?
 
