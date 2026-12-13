@@ -56,7 +56,7 @@
   },
   {
     "id": 2,
-    "name": "Aland Islands",
+    "name": "Åland Islands",
     "iso3": "ALA",
     "iso2": "AX",
     "numericCode": "248",
@@ -84,7 +84,7 @@
     ],
     "translations": {
       "de": "Åland",
-      "en": "Aland Islands",
+      "en": "Åland Islands",
       "es": "Alandia",
       "fa": "جزایر الند",
       "fr": "Åland",
@@ -95,7 +95,7 @@
       "nl": "Ålandeilanden",
       "pt": "Ilhas de Aland",
       "pt-BR": "Ilhas de Aland",
-      "tr": "Aland Adaları",
+      "tr": "Åland Adaları",
       "zh-CN": "奥兰群岛"
     },
     "latitude": "60.11666700",
@@ -15547,7 +15547,7 @@
       "de": "Westsahara",
       "en": "Western Sahara",
       "es": "Sahara Occidental",
-      "fa": "جمهوری دموکراتیک عربی صحرا",
+      "fa": "صحرای غربی",
       "fr": "Sahara Occidental",
       "hr": "Zapadna Sahara",
       "it": "Sahara Occidentale",
@@ -15556,7 +15556,7 @@
       "nl": "Westelijke Sahara",
       "pt": "Saara Ocidental",
       "pt-BR": "Saara Ocidental",
-      "tr": "Sahra Demokratik Arap Cumhuriyeti",
+      "tr": "Batı Sahra",
       "zh-CN": "西撒哈拉"
     },
     "latitude": "24.50000000",

@@ -1,0 +1,1 @@
+{"releaseId":"3.0.3...3.1.0","countryCode":"TR","changes":[{"publicId":"csc:state:2170","entityType":"state","id":2170,"name":"İstanbul","countryCode":"TR","stateCode":"34","changeTypes":["renamed"],"changedFields":[{"field":"name","before":"Istanbul","after":"İstanbul"}],"breakingIdentity":false,"migration":null}]}

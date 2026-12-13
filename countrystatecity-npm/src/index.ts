@@ -1,5 +1,6 @@
-import { readFileSync } from 'fs';
-import { join } from 'path';
+import { existsSync, readFileSync } from 'fs';
+import { dirname, join } from 'path';
+import { fileURLToPath } from 'url';
 import {
   Country,
   State,
@@ -19,7 +20,10 @@ import {
 } from './types';
 import { DataFormatter } from './formatters';
 import { deriveCityEntityClassification } from './entity-levels';
-import { getCountryTranslation as resolveCountryTranslation } from './translations';
+import {
+  getCountryTranslation as resolveCountryTranslation,
+  getCountryTranslations as resolveCountryTranslations,
+} from './translations';
 import { getTimezoneOffset as observeTimezoneOffset } from './timezones';
 import { CenterReverseGeocoder } from './reverse-geocoding';
 import {
@@ -31,7 +35,35 @@ import {
 } from './search';
 import searchAliasPolicyData from '../../data/search/alias-policy.json' with { type: 'json' };
 
-const runtimeDirectory = typeof __dirname === 'string' ? __dirname : process.cwd();
+const moduleDirectory =
+  typeof __dirname === 'string' ? __dirname : dirname(fileURLToPath(import.meta.url));
+let dataDirectory: string | null = null;
+
+/** Finds the data shipped with this package, independently of the working directory. */
+function findDataDirectory(): string {
+  const candidates: string[] = [];
+  let directory = moduleDirectory;
+  for (let depth = 0; depth < 4; depth += 1) {
+    candidates.push(join(directory, 'data'));
+    directory = dirname(directory);
+  }
+  // Bundlers can rewrite the module location; the installed package is the only safe fallback.
+  candidates.push(join(process.cwd(), 'node_modules', '@tansuasici/country-state-city', 'data'));
+  const found = candidates.find((candidate) =>
+    existsSync(join(candidate, 'production-manifest.json'))
+  );
+  if (!found) {
+    throw new Error(
+      `@tansuasici/country-state-city: data files not found (looked in ${candidates.join(', ')})`
+    );
+  }
+  return found;
+}
+
+function readData<T>(...segments: string[]): T {
+  dataDirectory ||= findDataDirectory();
+  return JSON.parse(readFileSync(join(dataDirectory, ...segments), 'utf-8')) as T;
+}
 
 export * from './types';
 export * from './location-names';
@@ -41,6 +73,9 @@ export * from './timezones';
 export * from './reverse-geocoding';
 export * from './search';
 export { DataFormatter } from './formatters';
+
+/** Case folding that also lets `istanbul` match `İstanbul`. */
+const foldCase = (value: string) => value.replace(/İ/g, 'i').toLowerCase();
 
 export class CountryStateCity {
   private static countries: Country[] | null = null;
@@ -53,28 +88,8 @@ export class CountryStateCity {
   private static locationSearchIndexes = new Map<string, LocationSearchIndex>();
 
   private static loadDataVersion(): string {
-    if (this.dataVersion) return this.dataVersion;
-    const paths = [
-      join(runtimeDirectory, 'data', 'production-manifest.json'),
-      join(runtimeDirectory, '..', 'data', 'production-manifest.json'),
-      join(process.cwd(), 'data', 'production-manifest.json'),
-      join(
-        process.cwd(),
-        'node_modules',
-        '@tansuasici/country-state-city',
-        'data',
-        'production-manifest.json'
-      ),
-    ];
-    for (const candidate of paths) {
-      try {
-        this.dataVersion = JSON.parse(readFileSync(candidate, 'utf-8')).dataVersion;
-        break;
-      } catch {
-        // Try the next runtime/package location.
-      }
-    }
-    this.dataVersion ||= 'unavailable';
+    this.dataVersion ||=
+      readData<{ dataVersion?: string }>('production-manifest.json').dataVersion || 'unavailable';
     return this.dataVersion;
   }
 
@@ -131,257 +146,70 @@ export class CountryStateCity {
 
   // Lazy loading to prevent memory issues during build
   private static loadCountries(): Country[] {
-    if (!this.countries) {
-      try {
-        // Try different paths to find the data
-        const paths = [
-          join(runtimeDirectory, 'data', 'country.json'),
-          join(runtimeDirectory, '..', 'data', 'country.json'),
-          join(process.cwd(), 'data', 'country.json'),
-          join(
-            process.cwd(),
-            'node_modules',
-            '@tansuasici/country-state-city',
-            'data',
-            'country.json'
-          ),
-          join(
-            process.cwd(),
-            'node_modules',
-            '@tansuasici/country-state-city',
-            'dist',
-            'data',
-            'country.json'
-          ),
-        ];
-
-        for (const path of paths) {
-          try {
-            const data = readFileSync(path, 'utf-8');
-            this.countries = JSON.parse(data);
-            break;
-          } catch (e) {
-            // Try next path
-          }
-        }
-
-        if (!this.countries) {
-          console.error('Failed to load countries data');
-          this.countries = [];
-        }
-      } catch (error) {
-        console.error('Error loading countries:', error);
-        this.countries = [];
-      }
-    }
+    this.countries ||= readData<Country[]>('country.json');
     return this.countries;
   }
 
   private static loadStates(): State[] {
-    if (!this.states) {
-      try {
-        const paths = [
-          join(runtimeDirectory, 'data', 'state.json'),
-          join(runtimeDirectory, '..', 'data', 'state.json'),
-          join(process.cwd(), 'data', 'state.json'),
-          join(
-            process.cwd(),
-            'node_modules',
-            '@tansuasici/country-state-city',
-            'data',
-            'state.json'
-          ),
-          join(
-            process.cwd(),
-            'node_modules',
-            '@tansuasici/country-state-city',
-            'dist',
-            'data',
-            'state.json'
-          ),
-        ];
-
-        for (const path of paths) {
-          try {
-            const data = readFileSync(path, 'utf-8');
-            this.states = JSON.parse(data);
-            break;
-          } catch (e) {
-            // Try next path
-          }
-        }
-
-        if (!this.states) {
-          console.error('Failed to load states data');
-          this.states = [];
-        }
-      } catch (error) {
-        console.error('Error loading states:', error);
-        this.states = [];
-      }
-    }
+    this.states ||= readData<State[]>('state.json');
     return this.states;
   }
 
   private static loadCities(): City[] {
-    if (!this.cities) {
-      try {
-        const paths = [
-          join(runtimeDirectory, '..', '..', 'data', 'city-optimized.json'),
-          join(runtimeDirectory, '..', 'data', 'city-optimized.json'),
-          join(runtimeDirectory, 'data', 'city.json'),
-          join(runtimeDirectory, '..', 'data', 'city.json'),
-          join(process.cwd(), 'data', 'city-optimized.json'),
-          join(process.cwd(), 'data', 'city.json'),
-          join(
-            process.cwd(),
-            'node_modules',
-            '@tansuasici/country-state-city',
-            'data',
-            'city-optimized.json'
-          ),
-          join(
-            process.cwd(),
-            'node_modules',
-            '@tansuasici/country-state-city',
-            'data',
-            'city.json'
-          ),
-          join(
-            process.cwd(),
-            'node_modules',
-            '@tansuasici/country-state-city',
-            'dist',
-            'data',
-            'city.json'
-          ),
-        ];
+    if (this.cities) return this.cities;
 
-        for (const path of paths) {
-          try {
-            const data = readFileSync(path, 'utf-8');
-            const parsedData = JSON.parse(data);
+    const cities: City[] = readData<any[]>('city-optimized.json').map((city) => ({
+      id: city.i,
+      name: city.n,
+      stateId: city.s,
+      stateCode: '',
+      stateName: '',
+      countryId: city.c,
+      countryCode: '',
+      countryName: '',
+      latitude: String(city.la),
+      longitude: String(city.lo),
+      wikiDataId: city.w || '',
+    })) as City[];
 
-            // Detect format: optimized (short keys) vs full (standard keys)
-            if (parsedData.length > 0 && 'i' in parsedData[0]) {
-              // Optimized format - convert back to full format
-              this.cities = parsedData.map((city: any) => ({
-                id: city.i,
-                name: city.n,
-                stateId: city.s,
-                stateCode: '',
-                stateName: '',
-                countryId: city.c,
-                countryCode: '',
-                countryName: '',
-                latitude: String(city.la),
-                longitude: String(city.lo),
-                wikiDataId: city.w || '',
-              })) as City[];
-            } else {
-              // Full format - use directly
-              this.cities = parsedData;
-            }
+    // Fill in missing data from states and countries
+    const statesById = new Map(this.loadStates().map((state) => [state.id, state]));
+    const countriesById = new Map(this.loadCountries().map((country) => [country.id, country]));
 
-            // Fill in missing data from states and countries
-            const states = this.loadStates();
-            const countries = this.loadCountries();
-            const statesById = new Map(states.map((state) => [state.id, state]));
-            const countriesById = new Map(countries.map((country) => [country.id, country]));
+    cities.forEach((city) => {
+      const state = statesById.get(city.stateId);
+      const country = countriesById.get(city.countryId);
 
-            if (this.cities) {
-              this.cities.forEach((city) => {
-                const state = statesById.get(city.stateId);
-                const country = countriesById.get(city.countryId);
-
-                if (state) {
-                  city.stateCode = state.stateCode || city.stateCode || '';
-                  city.stateName = state.name || city.stateName || '';
-                }
-
-                if (!city.entityType) {
-                  Object.assign(city, deriveCityEntityClassification(city, state));
-                }
-
-                if (country) {
-                  city.countryCode = country.iso2 || city.countryCode || '';
-                  city.countryName = country.name || city.countryName || '';
-                }
-              });
-            }
-
-            break;
-          } catch (e) {
-            // Try next path
-          }
-        }
-
-        if (!this.cities) {
-          console.error('Failed to load cities data');
-          this.cities = [];
-        }
-      } catch (error) {
-        console.error('Error loading cities:', error);
-        this.cities = [];
+      if (state) {
+        city.stateCode = state.stateCode || city.stateCode || '';
+        city.stateName = state.name || city.stateName || '';
       }
-    }
+
+      if (!city.entityType) {
+        Object.assign(city, deriveCityEntityClassification(city, state));
+      }
+
+      if (country) {
+        city.countryCode = country.iso2 || city.countryCode || '';
+        city.countryName = country.name || city.countryName || '';
+      }
+    });
+
+    this.cities = cities;
     return this.cities;
   }
 
   private static loadDistricts(): District[] {
-    if (!this.districts) {
-      const paths = [
-        join(runtimeDirectory, 'data', 'admin', 'districts', 'tr.json'),
-        join(runtimeDirectory, '..', 'data', 'admin', 'districts', 'tr.json'),
-        join(process.cwd(), 'data', 'admin', 'districts', 'tr.json'),
-        join(
-          process.cwd(),
-          'node_modules',
-          '@tansuasici/country-state-city',
-          'data',
-          'admin',
-          'districts',
-          'tr.json'
-        ),
-      ];
-      for (const candidate of paths) {
-        try {
-          const parsed = JSON.parse(readFileSync(candidate, 'utf-8'));
-          this.districts = parsed.districts;
-          break;
-        } catch {
-          // Try the next package/runtime location.
-        }
-      }
-      if (!this.districts) this.districts = [];
-    }
+    this.districts ||= readData<{ districts: District[] }>(
+      'admin',
+      'districts',
+      'tr.json'
+    ).districts;
     return this.districts;
   }
 
   private static loadCoverageReport(): CoverageReport {
-    if (!this.coverageReport) {
-      const paths = [
-        join(runtimeDirectory, 'data', 'coverage-report.json'),
-        join(runtimeDirectory, '..', 'data', 'coverage-report.json'),
-        join(process.cwd(), 'data', 'coverage-report.json'),
-        join(
-          process.cwd(),
-          'node_modules',
-          '@tansuasici/country-state-city',
-          'data',
-          'coverage-report.json'
-        ),
-      ];
-      for (const candidate of paths) {
-        try {
-          this.coverageReport = JSON.parse(readFileSync(candidate, 'utf-8'));
-          break;
-        } catch {
-          // Try the next package/runtime location.
-        }
-      }
-    }
-    if (!this.coverageReport) throw new Error('Failed to load coverage report');
+    this.coverageReport ||= readData<CoverageReport>('coverage-report.json');
     return this.coverageReport;
   }
 
@@ -452,6 +280,13 @@ export class CountryStateCity {
     return country ? resolveCountryTranslation(country, locale) : undefined;
   }
 
+  /** Every country name in one locale, keyed by ISO 3166-1 alpha-2 code. */
+  static getCountryTranslations(
+    locale: CountryTranslationLocale | CountryTranslationAlias
+  ): Record<string, string> {
+    return resolveCountryTranslations(this.loadCountries(), locale);
+  }
+
   // ============ STATE METHODS ============
 
   static getAllStates(format?: DataFormat, options?: FormatOptions): State[] | string {
@@ -517,11 +352,9 @@ export class CountryStateCity {
   }
 
   static searchStates(query: string, countryId?: number): State[] {
-    const searchTerm = query.trim().toLowerCase();
+    const searchTerm = foldCase(query.trim());
     if (!searchTerm) return [];
-    let results = this.loadStates().filter((state) =>
-      state.name.toLowerCase().includes(searchTerm)
-    );
+    let results = this.loadStates().filter((state) => foldCase(state.name).includes(searchTerm));
 
     if (countryId) {
       results = results.filter((state) => state.countryId === countryId);
@@ -593,9 +426,9 @@ export class CountryStateCity {
   }
 
   static searchCities(query: string, stateId?: number, countryId?: number): City[] {
-    const searchTerm = query.trim().toLowerCase();
+    const searchTerm = foldCase(query.trim());
     if (!searchTerm) return [];
-    let results = this.loadCities().filter((city) => city.name.toLowerCase().includes(searchTerm));
+    let results = this.loadCities().filter((city) => foldCase(city.name).includes(searchTerm));
 
     if (stateId) {
       results = results.filter((city) => city.stateId === stateId);

@@ -18,7 +18,10 @@ import {
 } from './types';
 import { DataFormatter } from './formatters';
 import { deriveCityEntityClassification } from './entity-levels';
-import { getCountryTranslation as resolveCountryTranslation } from './translations';
+import {
+  getCountryTranslation as resolveCountryTranslation,
+  getCountryTranslations as resolveCountryTranslations,
+} from './translations';
 import { getTimezoneOffset as observeTimezoneOffset } from './timezones';
 import { CenterReverseGeocoder } from './reverse-geocoding';
 import {
@@ -48,6 +51,9 @@ export * from './timezones';
 export * from './reverse-geocoding';
 export * from './search';
 export { DataFormatter } from './formatters';
+
+/** Case folding that also lets `istanbul` match `İstanbul`. */
+const foldCase = (value: string) => value.replace(/İ/g, 'i').toLowerCase();
 
 export class CountryStateCity {
   private static countries: Country[] = countriesData as Country[];
@@ -222,6 +228,13 @@ export class CountryStateCity {
     return country ? resolveCountryTranslation(country, locale) : undefined;
   }
 
+  /** Every country name in one locale, keyed by ISO 3166-1 alpha-2 code. */
+  static getCountryTranslations(
+    locale: CountryTranslationLocale | CountryTranslationAlias
+  ): Record<string, string> {
+    return resolveCountryTranslations(this.countries, locale);
+  }
+
   // ============ STATE METHODS ============
 
   static getAllStates(format?: DataFormat, options?: FormatOptions): State[] | string {
@@ -286,8 +299,8 @@ export class CountryStateCity {
   }
 
   static searchStates(query: string, countryId?: number): State[] {
-    const searchTerm = query.toLowerCase();
-    let results = this.states.filter((state) => state.name.toLowerCase().includes(searchTerm));
+    const searchTerm = foldCase(query);
+    let results = this.states.filter((state) => foldCase(state.name).includes(searchTerm));
 
     if (countryId) {
       results = results.filter((state) => state.countryId === countryId);
@@ -359,8 +372,8 @@ export class CountryStateCity {
   }
 
   static searchCities(query: string, stateId?: number, countryId?: number): City[] {
-    const searchTerm = query.toLowerCase();
-    let results = this.loadCities().filter((city) => city.name.toLowerCase().includes(searchTerm));
+    const searchTerm = foldCase(query);
+    let results = this.loadCities().filter((city) => foldCase(city.name).includes(searchTerm));
 
     if (stateId) {
       results = results.filter((city) => city.stateId === stateId);

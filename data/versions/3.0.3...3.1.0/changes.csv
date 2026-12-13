@@ -1,0 +1,3 @@
+publicId,entityType,id,name,countryCode,stateCode,changeTypes,breakingIdentity,changedFields
+csc:country:2,country,2,Åland Islands,AX,,renamed,false,name
+csc:state:2170,state,2170,İstanbul,TR,34,renamed,false,name

@@ -28,7 +28,7 @@ describe('multilingual location search', () => {
 
     expect(result).toMatchObject({
       canonicalId: 'csc:state:2170',
-      name: 'Istanbul',
+      name: 'İstanbul',
       countryCode: 'TR',
       stateCode: '34',
       matchReason: 'alias-exact',

@@ -158,6 +158,7 @@ CountryStateCity.searchCountries(query: string);
 CountryStateCity.getCountriesByRegion(region: string);
 CountryStateCity.getCountriesBySubregion(subregion: string);
 CountryStateCity.getCountryTranslation(countryCode, locale);
+CountryStateCity.getCountryTranslations(locale);
 CountryStateCity.getCoverageReport();
 CountryStateCity.getCountryCoverage(countryCode: string);
 ```

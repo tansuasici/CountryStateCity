@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "dataVersion": "sha256:8ff03b8ed9ac866b82eae98b482d8ab76a57b2233e8d0d7ff2f8421eddb81dcd",
-  "packageVersion": "3.0.3",
-  "generatedAt": "2026-10-20T11:38:39.383Z",
+  "dataVersion": "sha256:d59e4c004e44d69de09b327282ed81787d295b732c41d85d7d81c619ca0cbb71",
+  "packageVersion": "3.1.0",
+  "generatedAt": "2026-12-13T16:59:07.337Z",
   "counts": {
     "countries": 250,
     "states": 4963,
@@ -16,13 +16,6 @@
       "countryName": "Afghanistan",
       "states": 33,
       "cities": 92
-    },
-    {
-      "countryId": 2,
-      "countryCode": "AX",
-      "countryName": "Aland Islands",
-      "states": 0,
-      "cities": 0
     },
     {
       "countryId": 3,
@@ -1759,6 +1752,13 @@
       "countryName": "Zimbabwe",
       "states": 10,
       "cities": 109
+    },
+    {
+      "countryId": 2,
+      "countryCode": "AX",
+      "countryName": "Åland Islands",
+      "states": 0,
+      "cities": 0
     }
   ],
   "coverageSummary": {
@@ -1786,7 +1786,7 @@
     }
   },
   "digestAlgorithm": "sha256(file-path + NUL + file-sha256 + LF)",
-  "digest": "8ff03b8ed9ac866b82eae98b482d8ab76a57b2233e8d0d7ff2f8421eddb81dcd",
+  "digest": "d59e4c004e44d69de09b327282ed81787d295b732c41d85d7d81c619ca0cbb71",
   "files": [
     {
       "file": "countrystatecity-npm/data/cities/ad.json",
@@ -2760,18 +2760,18 @@
     },
     {
       "file": "countrystatecity-npm/data/country.json",
-      "bytes": 484281,
-      "sha256": "e1ab2b5c06e6784eecc888fd8e30fb3d652e60965797fa4a878a642b8ccc0dc4"
+      "bytes": 484232,
+      "sha256": "3f28cb565a0abd968c199c42da6d807f34e7b9efe4877d76ff3155b32a467d72"
     },
     {
       "file": "countrystatecity-npm/data/state.json",
-      "bytes": 4472959,
-      "sha256": "e9925c9b99bdac72d67e814255e737e7572433f680b182e3b4381ca161e3e222"
+      "bytes": 4472960,
+      "sha256": "4d45eaf6b47eec1d7984bc879ea1c2a7ca012cff670eb52bd55029d998a43ce7"
     },
     {
       "file": "data/admin/districts/tr.json",
-      "bytes": 711842,
-      "sha256": "f900eb963d689b246d56c14bf512f6516f83bfd46b3fe80238e1fcada88471ce"
+      "bytes": 711881,
+      "sha256": "63b21e7b473fc68f80f199df44cd9226543c72506cfe1dd78d7ac11e108abe23"
     },
     {
       "file": "data/city-optimized.json",
@@ -2780,8 +2780,8 @@
     },
     {
       "file": "data/city.json",
-      "bytes": 89312096,
-      "sha256": "69360689b92d03542f9333eb8a7a46f5ebe76ee54f7a8f305b4d1a2e6ec7d4dc"
+      "bytes": 89312135,
+      "sha256": "3bfd922b903e71b7b2892fb897a0543ad5506eda2a729f5422d898d5ad998168"
     },
     {
       "file": "data/country-metadata-policy.json",
@@ -2790,8 +2790,8 @@
     },
     {
       "file": "data/country.json",
-      "bytes": 484281,
-      "sha256": "e1ab2b5c06e6784eecc888fd8e30fb3d652e60965797fa4a878a642b8ccc0dc4"
+      "bytes": 484232,
+      "sha256": "3f28cb565a0abd968c199c42da6d807f34e7b9efe4877d76ff3155b32a467d72"
     },
     {
       "file": "data/coverage-policy.json",
@@ -2800,13 +2800,13 @@
     },
     {
       "file": "data/coverage-report.json",
-      "bytes": 552468,
-      "sha256": "ea73da7cb94f8ff819b559c0e9a3d628961e3f700deddc0f3c6539ecd201fad8"
+      "bytes": 552471,
+      "sha256": "20443a3c39acedb6a1f63177793245e14c25046d9b3a9efd224bd1472a8b14b6"
     },
     {
       "file": "data/distribution-manifest.json",
       "bytes": 38030,
-      "sha256": "140db80e82a5e04498235335aacb348b27d715dd5a494698527ade5ec1b7253a"
+      "sha256": "a7a2c73e8332a58a86bfc8ea19582dd65b70864ac0c45bb8507c1fe9031ed546"
     },
     {
       "file": "data/entity-level-policy.json",
@@ -2825,8 +2825,8 @@
     },
     {
       "file": "data/geography/state-coordinate-policy.json",
-      "bytes": 2481660,
-      "sha256": "3836a2ec9e9a52352750fc8cd2f6c0dedd6e4aac05ad6e837ba1036f3146c9c9"
+      "bytes": 2481661,
+      "sha256": "d2ef91afcc9b24e7a3306917829f4b60a6490dfc4363a358196e5ed937952dc5"
     },
     {
       "file": "data/identity-policy.json",
@@ -2890,8 +2890,8 @@
     },
     {
       "file": "data/state.json",
-      "bytes": 4472959,
-      "sha256": "e9925c9b99bdac72d67e814255e737e7572433f680b182e3b4381ca161e3e222"
+      "bytes": 4472960,
+      "sha256": "4d45eaf6b47eec1d7984bc879ea1c2a7ca012cff670eb52bd55029d998a43ce7"
     },
     {
       "file": "data/timezone-policy.json",

@@ -1397,6 +1397,70 @@
       "reason": "Normalize name capitalization",
       "sourceUrl": "https://github.com/dr5hn/countries-states-cities-database",
       "license": "ODbL-1.0"
+    },
+    {
+      "entity": "country",
+      "id": 244,
+      "operation": "merge",
+      "changes": {
+        "translations": {
+          "de": "Westsahara",
+          "en": "Western Sahara",
+          "es": "Sahara Occidental",
+          "fa": "صحرای غربی",
+          "fr": "Sahara Occidental",
+          "hr": "Zapadna Sahara",
+          "it": "Sahara Occidentale",
+          "ja": "西サハラ",
+          "ko": "서사하라",
+          "nl": "Westelijke Sahara",
+          "pt": "Saara Ocidental",
+          "pt-BR": "Saara Ocidental",
+          "tr": "Batı Sahra",
+          "zh-CN": "西撒哈拉"
+        }
+      },
+      "reason": "Use the territory name (Western Sahara) instead of the SADR state name in Turkish and Persian",
+      "sourceUrl": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "license": "UN-M49"
+    },
+    {
+      "entity": "country",
+      "id": 2,
+      "operation": "merge",
+      "changes": {
+        "name": "Åland Islands",
+        "translations": {
+          "de": "Åland",
+          "en": "Åland Islands",
+          "es": "Alandia",
+          "fa": "جزایر الند",
+          "fr": "Åland",
+          "hr": "Ålandski otoci",
+          "it": "Isole Aland",
+          "ja": "オーランド諸島",
+          "ko": "올란드 제도",
+          "nl": "Ålandeilanden",
+          "pt": "Ilhas de Aland",
+          "pt-BR": "Ilhas de Aland",
+          "tr": "Åland Adaları",
+          "zh-CN": "奥兰群岛"
+        }
+      },
+      "reason": "Restore the official ISO 3166 spelling of Åland",
+      "sourceUrl": "https://www.iso.org/obp/ui/#iso:code:3166:AX",
+      "license": "ISO-3166-reference"
+    },
+    {
+      "entity": "state",
+      "id": 2170,
+      "operation": "merge",
+      "changes": {
+        "name": "İstanbul"
+      },
+      "reason": "Use the official Turkish spelling, matching the subdivision display metadata",
+      "sourceUrl": "https://www.icisleri.gov.tr",
+      "license": "ISO-3166-reference"
     }
   ]
 }

@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "packageVersion": "3.0.3",
-  "dataVersion": "sha256:b71c7df3d55a2f0cfbee51a651cb69612c18ea96b38e87bd6c578aa6a0a0e4ac",
+  "packageVersion": "3.1.0",
+  "dataVersion": "sha256:412b48e55d79339cb8f86208a1e78ed7b01bd2ce8a77a8a3e9dd6a1362887eb8",
   "canonicalSource": {
     "files": [
       {
         "file": "data/city.json",
-        "bytes": 89312096,
-        "sha256": "69360689b92d03542f9333eb8a7a46f5ebe76ee54f7a8f305b4d1a2e6ec7d4dc"
+        "bytes": 89312135,
+        "sha256": "3bfd922b903e71b7b2892fb897a0543ad5506eda2a729f5422d898d5ad998168"
       },
       {
         "file": "data/country.json",
-        "bytes": 484281,
-        "sha256": "e1ab2b5c06e6784eecc888fd8e30fb3d652e60965797fa4a878a642b8ccc0dc4"
+        "bytes": 484232,
+        "sha256": "3f28cb565a0abd968c199c42da6d807f34e7b9efe4877d76ff3155b32a467d72"
       },
       {
         "file": "data/state.json",
-        "bytes": 4472959,
-        "sha256": "e9925c9b99bdac72d67e814255e737e7572433f680b182e3b4381ca161e3e222"
+        "bytes": 4472960,
+        "sha256": "4d45eaf6b47eec1d7984bc879ea1c2a7ca012cff670eb52bd55029d998a43ce7"
       }
     ],
-    "digest": "b71c7df3d55a2f0cfbee51a651cb69612c18ea96b38e87bd6c578aa6a0a0e4ac",
+    "digest": "412b48e55d79339cb8f86208a1e78ed7b01bd2ce8a77a8a3e9dd6a1362887eb8",
     "upstreamRelease": "v3.2-export.7",
     "upstreamRevision": "624a208c3928937d1262ab1646d0b8fc9cacceee"
   },
   "generatedArtifacts": {
     "count": 197,
-    "digest": "084d4d3c3eb42824adcb530c1f45c65cedcdc98d18f2ff20ce5587ef90c275db",
+    "digest": "6605305de15a8f211e7162794686be434e7020a45f43be2eb477a0f3baf7e9c2",
     "files": [
       {
         "file": "countrystatecity-npm/data/cities/ad.json",
@@ -1000,13 +1000,13 @@
       },
       {
         "file": "countrystatecity-npm/data/country.json",
-        "bytes": 484281,
-        "sha256": "e1ab2b5c06e6784eecc888fd8e30fb3d652e60965797fa4a878a642b8ccc0dc4"
+        "bytes": 484232,
+        "sha256": "3f28cb565a0abd968c199c42da6d807f34e7b9efe4877d76ff3155b32a467d72"
       },
       {
         "file": "countrystatecity-npm/data/state.json",
-        "bytes": 4472959,
-        "sha256": "e9925c9b99bdac72d67e814255e737e7572433f680b182e3b4381ca161e3e222"
+        "bytes": 4472960,
+        "sha256": "4d45eaf6b47eec1d7984bc879ea1c2a7ca012cff670eb52bd55029d998a43ce7"
       },
       {
         "file": "data/city-optimized.json",

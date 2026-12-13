@@ -99,11 +99,13 @@ export const searchCountries = (query: string): Country[] => {
 };
 
 export const searchStates = (query: string, countryId?: number): State[] => {
-  const searchTerm = query.toLocaleLowerCase();
+  // `İ` folds to `i` so that a plain `istanbul` still matches `İstanbul`.
+  const fold = (value: string) => value.replace(/İ/g, 'i').toLocaleLowerCase();
+  const searchTerm = fold(query);
   return states.filter(
     (state) =>
       (!countryId || state.countryId === countryId) &&
-      [state.name, state.stateCode].some((value) => value.toLocaleLowerCase().includes(searchTerm))
+      [state.name, state.stateCode].some((value) => fold(value).includes(searchTerm))
   );
 };
 

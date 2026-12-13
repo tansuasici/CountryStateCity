@@ -2,7 +2,7 @@
 
 Status: **PASS**
 
-Data version: `sha256:8ff03b8ed9ac866b82eae98b482d8ab76a57b2233e8d0d7ff2f8421eddb81dcd`
+Data version: `sha256:d59e4c004e44d69de09b327282ed81787d295b732c41d85d7d81c619ca0cbb71`
 
 Records: 250 countries, 4963 states, 147737 cities, 922 districts.
 
@@ -37,7 +37,7 @@ Records: 250 countries, 4963 states, 147737 cities, 922 districts.
 | Country | States | Cities | Coverage gaps | State coordinate exceptions | Low-confidence QIDs |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | AF — Afghanistan | 33 | 92 | 0 | 0 | 0 |
-| AX — Aland Islands | 0 | 0 | 2 | 0 | 0 |
+| AX — Åland Islands | 0 | 0 | 2 | 0 | 0 |
 | AL — Albania | 47 | 130 | 0 | 1 | 0 |
 | DZ — Algeria | 58 | 293 | 0 | 0 | 0 |
 | AS — American Samoa | 0 | 0 | 2 | 0 | 0 |
