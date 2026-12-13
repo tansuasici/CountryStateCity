@@ -31,17 +31,35 @@ try {
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
-import { CountryStateCity as rootApi } from '@tansuasici/country-state-city';
+import { CountryStateCity as rootApi, decodeCities } from '@tansuasici/country-state-city';
 import { CountryStateCity as nodeApi } from '@tansuasici/country-state-city/node';
 import { CountryStateCity as browserApi } from '@tansuasici/country-state-city/browser';
-import compactCities from '@tansuasici/country-state-city/data/cities.optimized.json' with { type: 'json' };
+import cityColumns from '@tansuasici/country-state-city/data/cities.columnar.json' with { type: 'json' };
 
 for (const api of [rootApi, nodeApi, browserApi]) {
   assert.deepEqual(api.getStats(), { countries: 250, states: 4963, cities: 147737, districts: 973 });
   assert.equal(api.getCityById(107863)?.name, 'Kadıköy');
 }
-assert.equal(compactCities.length, 147737);
-assert.deepEqual(Object.keys(compactCities[0]).slice(0, 4), ['i', 'n', 's', 'c']);
+for (const api of [rootApi, browserApi]) {
+  const kadikoy = api.getCityById(107863);
+  assert.equal(typeof kadikoy.latitude, 'number');
+  assert.equal(typeof kadikoy.longitude, 'number');
+}
+const decodedCities = decodeCities(cityColumns);
+assert.equal(decodedCities.length, 147737);
+assert.deepEqual(Object.keys(decodedCities[0]), [
+  'id',
+  'name',
+  'stateId',
+  'countryId',
+  'latitude',
+  'longitude',
+  'wikiDataId',
+]);
+await assert.rejects(
+  import('@tansuasici/country-state-city/data/cities.optimized.json', { with: { type: 'json' } }),
+  { code: 'ERR_PACKAGE_PATH_NOT_EXPORTED' }
+);
 const boundaryManifest = (await import(
   '@tansuasici/country-state-city/data/boundaries/manifest.json',
   { with: { type: 'json' } }
@@ -59,7 +77,11 @@ const mcpPath = fileURLToPath(import.meta.resolve('@tansuasici/country-state-cit
 console.log(JSON.stringify({ mcpPath }));
 `
   );
-  const entrypoints = run('node', [path.join(temporaryRoot, 'entrypoints.mjs')], unrelatedDirectory);
+  const entrypoints = run(
+    'node',
+    [path.join(temporaryRoot, 'entrypoints.mjs')],
+    unrelatedDirectory
+  );
   const { mcpPath } = JSON.parse(entrypoints.stdout.trim().split('\n').at(-1));
   assert((await readFile(mcpPath, 'utf8')).startsWith('#!/usr/bin/env node'));
   run('node', ['--check', mcpPath], temporaryRoot);
@@ -76,7 +98,7 @@ console.log(JSON.stringify({ mcpPath }));
   const mcp = run('node', [mcpPath], unrelatedDirectory, `${JSON.stringify(initialize)}\n`);
   assert(JSON.parse(mcp.stdout.trim().split('\n')[0]).result.serverInfo, 'MCP did not initialize');
   console.log(
-    'Packed entrypoints passed: root ESM, Node ESM/CJS, browser ESM, compact JSON, lazy boundary assets, and MCP.'
+    'Packed entrypoints passed: root ESM, Node ESM/CJS, browser ESM, city columns, lazy boundary assets, and MCP.'
   );
 } finally {
   await rm(temporaryRoot, { recursive: true, force: true });

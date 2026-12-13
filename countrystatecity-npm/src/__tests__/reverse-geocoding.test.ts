@@ -3,6 +3,7 @@ import path from 'node:path';
 
 import { describe, expect, it } from 'vitest';
 
+import { decodeCities } from '../city-columns';
 import CountryStateCity from '../index';
 import {
   distanceKilometers,
@@ -65,12 +66,12 @@ describe('reverse geocoding', () => {
   });
 
   it('stays inside the KD-tree build and warm query performance budgets', () => {
-    const compact = JSON.parse(
-      readFileSync(path.join(root, 'data/city-optimized.json'), 'utf8')
-    ).map((record: { i: number; la: number; lo: number }) => ({
-      id: record.i,
-      latitude: record.la,
-      longitude: record.lo,
+    const compact = decodeCities(
+      JSON.parse(readFileSync(path.join(root, 'data/cities.columnar.json'), 'utf8'))
+    ).map((record) => ({
+      id: record.id,
+      latitude: record.latitude,
+      longitude: record.longitude,
     }));
     const buildStarted = performance.now();
     const index = new NearestCenterIndex(compact, 'city');

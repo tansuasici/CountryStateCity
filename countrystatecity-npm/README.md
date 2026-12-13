@@ -197,12 +197,13 @@ Use public package exports instead of repository-relative paths:
 ```typescript
 import countries from '@tansuasici/country-state-city/data/countries.json' with { type: 'json' };
 import states from '@tansuasici/country-state-city/data/states.json' with { type: 'json' };
-import compactCities from '@tansuasici/country-state-city/data/cities.optimized.json' with { type: 'json' };
+import { decodeCities } from '@tansuasici/country-state-city';
+import cityColumns from '@tansuasici/country-state-city/data/cities.columnar.json' with { type: 'json' };
 import turkeyDistricts from '@tansuasici/country-state-city/data/districts/tr.json' with { type: 'json' };
 import qualityReport from '@tansuasici/country-state-city/data/quality-report.json' with { type: 'json' };
 ```
 
-Compact city keys are `i` (ID), `n` (name), `s` (state ID), `c` (country ID), `la`/`lo` (coordinates), and optional `w` (Wikidata QID). Use the class API for complete `City` objects.
+The city file stores each field as one column. Decode it with `decodeCities(cityColumns)`, which returns rows of `id`, `name`, `stateId`, `countryId`, `latitude`, `longitude` (numbers) and `wikiDataId` (`null` when missing). Use the class API when full `City` objects are preferred.
 
 Boundary geometry is opt-in. The package contains a boundary manifest and a lightweight Türkiye overview topology; larger regional and detailed profiles remain separate downloads.
 
@@ -248,7 +249,7 @@ The package includes a stdio MCP server for compatible AI clients:
 
 ## Migrating to v3
 
-- `data/cities.json` was removed. Use the class API or `data/cities.optimized.json`.
+- `data/cities.json` was removed. Use the class API or `data/cities.columnar.json` (v4; v3 shipped `data/cities.optimized.json`).
 - Country and state coordinates can be `null` when a trustworthy value is unavailable.
 - Country translations use typed locale keys and can contain `null` values.
 - State and city records include explicit entity, administrative level, parent, lifecycle, validity, confidence, and source fields.

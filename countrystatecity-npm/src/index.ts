@@ -19,7 +19,7 @@ import {
   NearestCenterResult,
 } from './types';
 import { DataFormatter } from './formatters';
-import { deriveCityEntityClassification } from './entity-levels';
+import { buildCities, buildCountries, buildDistricts, buildStates } from './records';
 import {
   getCountryTranslation as resolveCountryTranslation,
   getCountryTranslations as resolveCountryTranslations,
@@ -73,6 +73,13 @@ export * from './timezones';
 export * from './reverse-geocoding';
 export * from './search';
 export { DataFormatter } from './formatters';
+export {
+  decodeCities,
+  CITY_COLUMNS_FORMAT,
+  CITY_COLUMNS_FORMAT_VERSION,
+  type CityColumns,
+  type CityRow,
+} from './city-columns';
 
 /** Case folding that also lets `istanbul` match `İstanbul`. */
 const foldCase = (value: string) => value.replace(/İ/g, 'i').toLowerCase();
@@ -146,65 +153,28 @@ export class CountryStateCity {
 
   // Lazy loading to prevent memory issues during build
   private static loadCountries(): Country[] {
-    this.countries ||= readData<Country[]>('country.json');
+    this.countries ||= buildCountries(readData<unknown[]>('country.json'));
     return this.countries;
   }
 
   private static loadStates(): State[] {
-    this.states ||= readData<State[]>('state.json');
+    this.states ||= buildStates(readData<unknown[]>('state.json'));
     return this.states;
   }
 
   private static loadCities(): City[] {
-    if (this.cities) return this.cities;
-
-    const cities: City[] = readData<any[]>('city-optimized.json').map((city) => ({
-      id: city.i,
-      name: city.n,
-      stateId: city.s,
-      stateCode: '',
-      stateName: '',
-      countryId: city.c,
-      countryCode: '',
-      countryName: '',
-      latitude: String(city.la),
-      longitude: String(city.lo),
-      wikiDataId: city.w || '',
-    })) as City[];
-
-    // Fill in missing data from states and countries
-    const statesById = new Map(this.loadStates().map((state) => [state.id, state]));
-    const countriesById = new Map(this.loadCountries().map((country) => [country.id, country]));
-
-    cities.forEach((city) => {
-      const state = statesById.get(city.stateId);
-      const country = countriesById.get(city.countryId);
-
-      if (state) {
-        city.stateCode = state.stateCode || city.stateCode || '';
-        city.stateName = state.name || city.stateName || '';
-      }
-
-      if (!city.entityType) {
-        Object.assign(city, deriveCityEntityClassification(city, state));
-      }
-
-      if (country) {
-        city.countryCode = country.iso2 || city.countryCode || '';
-        city.countryName = country.name || city.countryName || '';
-      }
-    });
-
-    this.cities = cities;
+    this.cities ||= buildCities(
+      readData<unknown>('cities.columnar.json'),
+      this.loadStates(),
+      this.loadCountries()
+    );
     return this.cities;
   }
 
   private static loadDistricts(): District[] {
-    this.districts ||= readData<{ districts: District[] }>(
-      'admin',
-      'districts',
-      'tr.json'
-    ).districts;
+    this.districts ||= buildDistricts(
+      readData<{ districts: unknown[] }>('admin', 'districts', 'tr.json').districts
+    );
     return this.districts;
   }
 

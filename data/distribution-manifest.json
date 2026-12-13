@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "packageVersion": "3.2.0",
+  "packageVersion": "4.0.0",
   "dataVersion": "sha256:412b48e55d79339cb8f86208a1e78ed7b01bd2ce8a77a8a3e9dd6a1362887eb8",
   "canonicalSource": {
     "files": [
@@ -26,7 +26,7 @@
   },
   "generatedArtifacts": {
     "count": 197,
-    "digest": "6605305de15a8f211e7162794686be434e7020a45f43be2eb477a0f3baf7e9c2",
+    "digest": "df37bd7071257e0c746cbdcc17d02cc39891181d183e9c37412710ee50d69794",
     "files": [
       {
         "file": "countrystatecity-npm/data/cities/ad.json",
@@ -1009,9 +1009,9 @@
         "sha256": "4d45eaf6b47eec1d7984bc879ea1c2a7ca012cff670eb52bd55029d998a43ce7"
       },
       {
-        "file": "data/city-optimized.json",
-        "bytes": 12002372,
-        "sha256": "195c7cf1de71fd6d9dd18471477deff67881131ceb816aa447f49bea6199a10d"
+        "file": "data/cities.columnar.json",
+        "bytes": 4751709,
+        "sha256": "2632fa205111ff75b4e4b94dab66c1c1dad3c77460a93869d611da02dbf5cb13"
       }
     ]
   },

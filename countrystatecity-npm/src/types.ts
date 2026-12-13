@@ -37,8 +37,8 @@ export interface Country {
   translations: Record<CountryTranslationLocale, string | null>;
   translationMissingLocales: CountryTranslationLocale[];
   translationSource: string;
-  latitude: string | null;
-  longitude: string | null;
+  latitude: number | null;
+  longitude: number | null;
   emoji: string;
   emojiU: string;
   codeAuthority: string;
@@ -106,8 +106,8 @@ export interface State extends GeographicEntityClassification {
   typeStatus: 'available' | 'unknown';
   typeReasonCode: 'source-type-missing' | null;
   typeSource: string;
-  latitude: string | null;
-  longitude: string | null;
+  latitude: number | null;
+  longitude: number | null;
   coordinateType:
     'point-on-surface' | 'source-point-unspecified' | 'child-place-median' | 'unavailable';
   coordinateSource: string;
@@ -125,8 +125,8 @@ export interface City extends GeographicEntityClassification {
   countryId: number;
   countryCode: string;
   countryName: string;
-  latitude: string;
-  longitude: string;
+  latitude: number;
+  longitude: number;
   wikiDataId: string;
 }
 
@@ -224,8 +224,8 @@ export interface District {
   stateId: number;
   stateCode: string;
   stateName: string;
-  latitude: string;
-  longitude: string;
+  latitude: number;
+  longitude: number;
   coordinateStatus: DistrictCoordinateStatus;
   coordinateSource: string;
   coordinateValidation: string;

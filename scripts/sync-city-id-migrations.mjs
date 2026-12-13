@@ -2,6 +2,8 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
+import { buildCityColumns } from './lib/data-artifacts.mjs';
+
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dataDir = path.join(root, 'data');
 const npmDataDir = path.join(root, 'countrystatecity-npm/data');
@@ -25,7 +27,10 @@ const compactCities = cities.map((city) => ({
 }));
 const compactJson = JSON.stringify(compactCities);
 await Promise.all([
-  writeFile(path.join(dataDir, 'city-optimized.json'), compactJson),
+  writeFile(
+    path.join(dataDir, 'cities.columnar.json'),
+    JSON.stringify(buildCityColumns(compactCities))
+  ),
   writeFile(path.join(npmDataDir, 'city.json'), compactJson),
 ]);
 

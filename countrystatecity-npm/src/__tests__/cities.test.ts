@@ -73,11 +73,19 @@ describe('City Methods', () => {
       expect(city!.countryName.length).toBeGreaterThan(0);
     });
 
-    it('latitude and longitude should be strings', () => {
+    it('latitude and longitude should be numbers', () => {
       const city = CountryStateCity.getCityById(allCities[0].id);
       expect(city).toBeDefined();
-      expect(typeof city!.latitude).toBe('string');
-      expect(typeof city!.longitude).toBe('string');
+      expect(typeof city!.latitude).toBe('number');
+      expect(typeof city!.longitude).toBe('number');
+    });
+
+    it('keeps the four-decimal coordinate of the source row', () => {
+      expect(CountryStateCity.getCityById(52)).toMatchObject({
+        name: 'Ashkāsham',
+        latitude: 36.6833,
+        longitude: 71.5333,
+      });
     });
 
     it('decompressed fields should match corresponding country and state data', () => {
@@ -116,8 +124,8 @@ describe('City Methods', () => {
       expect(city!.name.length).toBeGreaterThan(0);
       expect(city!.stateId).toBeGreaterThan(0);
       expect(city!.countryId).toBeGreaterThan(0);
-      expect(city!.latitude.length).toBeGreaterThan(0);
-      expect(city!.longitude.length).toBeGreaterThan(0);
+      expect(Number.isFinite(city!.latitude)).toBe(true);
+      expect(Number.isFinite(city!.longitude)).toBe(true);
     });
 
     it('should return undefined for a non-existent id', () => {

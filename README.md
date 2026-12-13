@@ -244,11 +244,12 @@ Use package exports instead of repository-relative paths:
 ```typescript
 import countries from '@tansuasici/country-state-city/data/countries.json' with { type: 'json' };
 import states from '@tansuasici/country-state-city/data/states.json' with { type: 'json' };
-import compactCities from '@tansuasici/country-state-city/data/cities.optimized.json' with { type: 'json' };
+import { decodeCities } from '@tansuasici/country-state-city';
+import cityColumns from '@tansuasici/country-state-city/data/cities.columnar.json' with { type: 'json' };
 import turkeyDistricts from '@tansuasici/country-state-city/data/districts/tr.json' with { type: 'json' };
 ```
 
-The compact city keys are `i` (ID), `n` (name), `s` (state ID), `c` (country ID), `la`/`lo` (coordinates), and optional `w` (Wikidata QID). Use the class API when full `City` objects are preferred.
+The city file stores each field as one column. Decode it with `decodeCities(cityColumns)`, which returns rows of `id`, `name`, `stateId`, `countryId`, `latitude`, `longitude` (numbers) and `wikiDataId` (`null` when missing). Use the class API when full `City` objects are preferred.
 
 ### TypeScript
 
@@ -268,7 +269,7 @@ import type {
 
 Version 3 keeps the familiar country/state/city methods while tightening the data contract and adding canonical administrative, search, district, timezone, and spatial APIs.
 
-- `@tansuasici/country-state-city/data/cities.json` was removed. Use the class API or `data/cities.optimized.json`.
+- `@tansuasici/country-state-city/data/cities.json` was removed. Use the class API or `data/cities.columnar.json` (v4; v3 shipped `data/cities.optimized.json`).
 - Country and state coordinates can be `null` when no trustworthy value is available.
 - Country translations are normalized to typed locale keys and values can be `null` when a translation is unavailable.
 - State and city records now include explicit entity classification, administrative level, lifecycle, parent, and source fields.

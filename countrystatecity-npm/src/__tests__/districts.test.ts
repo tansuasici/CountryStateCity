@@ -58,8 +58,8 @@ describe('Türkiye district layer', () => {
     expect(districts.some((item) => item.coordinateStatus === 'review-required')).toBe(false);
     expect(saricam).toMatchObject({
       name: 'Sarıçam',
-      latitude: '37.01974120',
-      longitude: '35.39899190',
+      latitude: 37.0197412,
+      longitude: 35.3989919,
       coordinateStatus: 'corrected',
       coordinateSource: 'openstreetmap',
     });

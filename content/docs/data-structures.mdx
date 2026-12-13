@@ -30,8 +30,8 @@ interface Country {
   translations: Record<CountryTranslationLocale, string | null>;
   translationMissingLocales: CountryTranslationLocale[];
   translationSource: string;
-  latitude: string | null; // "39.00000000" or null
-  longitude: string | null; // "35.00000000" or null
+  latitude: number | null; // 39 or null
+  longitude: number | null; // 35 or null
   emoji: string; // "🇹🇷"
   emojiU: string; // "U+1F1F9 U+1F1F7"
   codeAuthority: string; // "ISO 3166/MA"
@@ -68,8 +68,8 @@ interface Country {
   "region": "Asia",
   "subregion": "Western Asia",
   "emoji": "🇹🇷",
-  "latitude": "39.00000000",
-  "longitude": "35.00000000",
+  "latitude": 39,
+  "longitude": 35,
   "codeAuthority": "ISO 3166/MA",
   "codeStatus": "officially-assigned",
   "metadataVerifiedAt": "2026-08-08"
@@ -110,8 +110,8 @@ interface State extends GeographicEntityClassification {
   typeStatus: 'available' | 'unknown';
   typeReasonCode: 'source-type-missing' | null;
   typeSource: string;
-  latitude: string | null; // "41.01384310" or null with an exception
-  longitude: string | null; // "28.94966760" or null with an exception
+  latitude: number | null; // 41.0138431 or null with an exception
+  longitude: number | null; // 28.9496676 or null with an exception
   coordinateType:
     'point-on-surface' | 'source-point-unspecified' | 'child-place-median' | 'unavailable';
   coordinateSource: string;
@@ -137,8 +137,8 @@ interface City extends GeographicEntityClassification {
   countryId: number;
   countryCode: string; // "TR", "US"
   countryName: string; // "Türkiye", "United States"
-  latitude: string; // "40.98109600"
-  longitude: string; // "29.06514473"
+  latitude: number; // 40.9811 (stored to 4 decimal places)
+  longitude: number; // 29.0651
   wikiDataId: string; // empty when no supplemental QID is published
 }
 ```
@@ -166,8 +166,8 @@ interface District {
   stateCode: string;
   stateName: string;
   isCentralDistrict?: boolean; // the Merkez district of a non-metropolitan province
-  latitude: string;
-  longitude: string;
+  latitude: number;
+  longitude: number;
   coordinateStatus: 'source' | 'corroborated' | 'corrected' | 'review-required';
   coordinateSource: string;
   coordinateValidation: string;
@@ -227,18 +227,25 @@ interface Timezone {
 
 `zoneName` is authoritative. The stored offset is only the observation at `observedAt` and can differ at another instant because of daylight-saving or rule changes. Calculate runtime values with `CountryStateCity.getTimezoneOffset('America/New_York', new Date())`; see `data/timezone-policy.json`.
 
-## Optimized City Format
+## Coordinates
 
-The internal city data uses a compressed format for smaller file sizes:
+Since 4.0 every coordinate the package returns is a number, or `null` where a country or state has
+no trustworthy point. The raw `data/countries.json`, `data/states.json` and `data/districts/tr.json`
+exports still store coordinates as text, exactly as the source publishes them.
 
-| Compressed | Full Field   |
-| ---------- | ------------ |
-| `i`        | `id`         |
-| `n`        | `name`       |
-| `s`        | `stateId`    |
-| `c`        | `countryId`  |
-| `la`       | `latitude`   |
-| `lo`       | `longitude`  |
-| `w`        | `wikiDataId` |
+## City data file
 
-> The current canonical city JSON is approximately 89 MB and its compact package asset is approximately 12 MB. The library reconstructs full `City` objects lazily at runtime.
+The package ships cities in `data/cities.columnar.json`, which stores each field as one column:
+
+| Column       | Encoding                                              |
+| ------------ | ----------------------------------------------------- |
+| `id`         | difference from the previous id                       |
+| `name`       | all names joined with a line feed                     |
+| `stateId`    | value, run length pairs                               |
+| `countryId`  | value, run length pairs                               |
+| `latitude`   | difference from the previous value, multiplied by 1e4 |
+| `longitude`  | difference from the previous value, multiplied by 1e4 |
+| `wikiDataId` | number after `Q`, `0` when missing                    |
+
+`decodeCities(file)` turns it back into rows. The canonical city JSON is approximately 89 MB; the
+column file is approximately 4.8 MB. The library builds full `City` objects lazily at runtime.
