@@ -17,7 +17,6 @@ interface BoundaryFile {
 export interface BoundaryProfile extends BoundaryFile {
   zoom: [number, number];
   toleranceMeters: number;
-  npmExport?: string;
 }
 
 export interface BoundaryDownload extends BoundaryFile {

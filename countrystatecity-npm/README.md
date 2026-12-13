@@ -202,23 +202,21 @@ import states from '@tansuasici/country-state-city/data/states.json' with { type
 import { decodeCities } from '@tansuasici/country-state-city';
 import cityColumns from '@tansuasici/country-state-city/data/cities.columnar.json' with { type: 'json' };
 import turkeyDistricts from '@tansuasici/country-state-city/data/districts/tr.json' with { type: 'json' };
-import qualityReport from '@tansuasici/country-state-city/data/quality-report.json' with { type: 'json' };
 ```
 
 The city file stores each field as one column. Decode it with `decodeCities(cityColumns)`, which returns rows of `id`, `name`, `stateId`, `countryId`, `latitude`, `longitude` (numbers) and `wikiDataId` (`null` when missing). Use the class API when full `City` objects are preferred.
 
-Boundary geometry is opt-in. The package contains a boundary manifest and a lightweight Türkiye overview topology; larger regional and detailed profiles remain separate downloads.
+Policies, quality reports, provenance, and ID migrations are not in the package since 4.0. The website publishes each release's copy under `https://countrystatecity.tansuasici.com/data/reference/<version>/`, using the same paths the old package exports had (for example `quality-report.json` or `migrations/city-id-migrations.json`).
+
+Boundary geometry is opt-in and served by the website: a versioned manifest lists the Türkiye overview, regional, and detailed profiles plus admin-1/admin-2 GeoJSON downloads.
 
 ```typescript
-const { default: manifest } = await import(
-  '@tansuasici/country-state-city/data/boundaries/manifest.json',
-  { with: { type: 'json' } }
-);
-
-const { default: turkeyOverview } = await import(
-  '@tansuasici/country-state-city/data/boundaries/tr/overview.json',
-  { with: { type: 'json' } }
-);
+// Optional Türkiye boundary overview — served by the website, not shipped in the package
+const site = 'https://countrystatecity.tansuasici.com';
+const manifest = await (await fetch(`${site}/data/boundaries/manifest.json`)).json();
+const turkeyOverview = await (
+  await fetch(new URL(manifest.countries.TR.profiles.overview.url, site))
+).json();
 ```
 
 ## Stable IDs and migrations

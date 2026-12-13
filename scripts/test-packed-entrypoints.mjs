@@ -4,7 +4,12 @@ import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 
+import { REMOVED_PACKAGE_EXPORTS } from './lib/reference-data.mjs';
+
 const root = path.resolve(import.meta.dirname, '..');
+const removedSpecifiers = JSON.stringify(
+  REMOVED_PACKAGE_EXPORTS.map((entry) => `@tansuasici/country-state-city/${entry.slice(2)}`)
+);
 const temporaryRoot = await mkdtemp(path.join(tmpdir(), 'csc-packed-entrypoints-'));
 // The package must find its data no matter which directory the process was started from.
 const unrelatedDirectory = await mkdtemp(path.join(tmpdir(), 'csc-unrelated-cwd-'));
@@ -60,17 +65,15 @@ await assert.rejects(
   import('@tansuasici/country-state-city/data/cities.optimized.json', { with: { type: 'json' } }),
   { code: 'ERR_PACKAGE_PATH_NOT_EXPORTED' }
 );
-const boundaryManifest = (await import(
-  '@tansuasici/country-state-city/data/boundaries/manifest.json',
-  { with: { type: 'json' } }
-)).default;
-const turkeyOverview = (await import(
-  '@tansuasici/country-state-city/data/boundaries/tr/overview.json',
-  { with: { type: 'json' } }
-)).default;
-assert.deepEqual(boundaryManifest.countries.TR.administrativeLevels, [1, 2]);
-assert.equal(turkeyOverview.objects.provinces.geometries.length, 81);
-assert.equal(turkeyOverview.objects.districts.geometries.length, 973);
+// Reference files moved to the website in 4.0; their old exports must fail loudly.
+for (const specifier of ${removedSpecifiers}) {
+  await assert.rejects(import(specifier, { with: { type: 'json' } }), {
+    code: 'ERR_PACKAGE_PATH_NOT_EXPORTED',
+  });
+}
+for (const kept of ['districts/tr.json', 'coverage-report.json', 'production-manifest.json']) {
+  await import('@tansuasici/country-state-city/data/' + kept, { with: { type: 'json' } });
+}
 const require = createRequire(import.meta.url);
 assert.equal(require('@tansuasici/country-state-city').CountryStateCity.getAllCountries().length, 250);
 const mcpPath = fileURLToPath(import.meta.resolve('@tansuasici/country-state-city/mcp'));
@@ -133,7 +136,7 @@ export { decode, cities, latitude };
   const mcp = run('node', [mcpPath], unrelatedDirectory, `${JSON.stringify(initialize)}\n`);
   assert(JSON.parse(mcp.stdout.trim().split('\n')[0]).result.serverInfo, 'MCP did not initialize');
   console.log(
-    'Packed entrypoints passed: root ESM, Node ESM/CJS, browser ESM, city columns, published types, lazy boundary assets, and MCP.'
+    'Packed entrypoints passed: root ESM, Node ESM/CJS, browser ESM, city columns, published types, removed reference exports, and MCP.'
   );
 } finally {
   await rm(temporaryRoot, { recursive: true, force: true });

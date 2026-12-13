@@ -5,9 +5,9 @@
   "measuredAt": "2026-08-08T00:00:00.000Z",
   "passed": true,
   "measurement": {
-    "packedBytes": 2962577,
-    "unpackedBytes": 16601380,
-    "files": 64,
+    "packedBytes": 2470999,
+    "unpackedBytes": 12101821,
+    "files": 29,
     "browserEntrypointBytes": 40272
   },
   "budgets": {
@@ -18,9 +18,9 @@
   },
   "reductionBaseline": {
     "previousUnpackedBytes": 165785789,
-    "currentUnpackedBytes": 16601380,
-    "bytesRemoved": 149184409,
-    "reductionPercent": 89.99
+    "currentUnpackedBytes": 12101821,
+    "bytesRemoved": 153683968,
+    "reductionPercent": 92.7
   },
   "largestFiles": [
     {
@@ -30,14 +30,6 @@
     {
       "file": "data/state.json",
       "bytes": 4472960
-    },
-    {
-      "file": "data/geography/state-coordinate-policy.json",
-      "bytes": 2481661
-    },
-    {
-      "file": "data/boundaries/tr/turkey-admin-z0-4.json",
-      "bytes": 1001878
     },
     {
       "file": "data/admin/districts/tr.json",
@@ -56,14 +48,6 @@
       "bytes": 484232
     },
     {
-      "file": "data/location-display.json",
-      "bytes": 416828
-    },
-    {
-      "file": "data/migrations/tr-city-to-district.json",
-      "bytes": 350779
-    },
-    {
       "file": "data/production-manifest.json",
       "bytes": 74225
     },
@@ -76,12 +60,28 @@
       "bytes": 65875
     },
     {
-      "file": "data/quality-report.json",
-      "bytes": 63558
+      "file": "countrystatecity-npm/dist/index.browser.js",
+      "bytes": 40272
     },
     {
-      "file": "data/entity-level-report.json",
-      "bytes": 48609
+      "file": "data/README.md",
+      "bytes": 19426
+    },
+    {
+      "file": "README.md",
+      "bytes": 15091
+    },
+    {
+      "file": "package.json",
+      "bytes": 12144
+    },
+    {
+      "file": "countrystatecity-mcp/dist/THIRD_PARTY_LICENSES.txt",
+      "bytes": 11441
+    },
+    {
+      "file": "countrystatecity-npm/README.md",
+      "bytes": 11357
     }
   ],
   "violations": [],

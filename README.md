@@ -65,11 +65,12 @@ const results = await CountryStateCity.searchLocations('İstanbull', {
   entityTypes: ['state'],
 });
 
-// Optional Türkiye boundary asset — not loaded with the core API
-const { default: turkeyOverview } = await import(
-  '@tansuasici/country-state-city/data/boundaries/tr/overview.json',
-  { with: { type: 'json' } }
-);
+// Optional Türkiye boundary overview — served by the website, not shipped in the package
+const site = 'https://countrystatecity.tansuasici.com';
+const manifest = await (await fetch(`${site}/data/boundaries/manifest.json`)).json();
+const turkeyOverview = await (
+  await fetch(new URL(manifest.countries.TR.profiles.overview.url, site))
+).json();
 
 // Different formats
 const csv = CountryStateCity.getAllCountries('csv');
@@ -136,15 +137,14 @@ Add to your `claude_desktop_config.json`:
 
 **6 Resources** — `://countries`, `://countries/{iso2}`, `://countries/{iso2}/states`, `://states/{id}/cities`, `://stats`, `://snapshot`
 
-The exact production identity policy and version-pair migration index are published as package exports:
+The coverage report ships with the package. Policies, quality reports, provenance, and ID migrations are published by the website for each release under `/data/reference/<version>/` (listed in its `index.json`):
 
 ```javascript
-import identityPolicy from '@tansuasici/country-state-city/data/identity-policy.json';
-import migrationIndex from '@tansuasici/country-state-city/data/migrations/index.json';
-import coveragePolicy from '@tansuasici/country-state-city/data/coverage-policy.json';
-import coverageReport from '@tansuasici/country-state-city/data/coverage-report.json';
-import stateCoordinatePolicy from '@tansuasici/country-state-city/data/geography/state-coordinate-policy.json';
-import schemaNormalizationPolicy from '@tansuasici/country-state-city/data/schema-normalization-policy.json';
+import coverageReport from '@tansuasici/country-state-city/data/coverage-report.json' with { type: 'json' };
+
+const reference = 'https://countrystatecity.tansuasici.com/data/reference/4.0.0';
+const identityPolicy = await (await fetch(`${reference}/identity-policy.json`)).json();
+const migrationIndex = await (await fetch(`${reference}/migrations/index.json`)).json();
 ```
 
 ## API Reference

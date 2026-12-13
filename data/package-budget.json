@@ -17,13 +17,21 @@
     "countrystatecity-mcp/dist/index.js",
     "data/country.json",
     "data/state.json",
-    "data/cities.columnar.json"
+    "data/cities.columnar.json",
+    "data/admin/districts/tr.json",
+    "data/coverage-report.json",
+    "data/production-manifest.json",
+    "data/search/alias-policy.json"
   ],
   "forbiddenFiles": [
     "data/city-optimized.json",
     "data/city.json",
     "data/identity/wikidata-qid-verification.json",
-    "countrystatecity-npm/dist/data/city.json"
+    "countrystatecity-npm/dist/data/city.json",
+    "data/boundaries/tr/turkey-admin-z0-4.json",
+    "data/provenance.json",
+    "data/quality-report.json",
+    "data/migrations/city-id-migrations.json"
   ],
   "singleCopyDatasets": {
     "cities": ["data/cities.columnar.json"],
