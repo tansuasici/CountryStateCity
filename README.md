@@ -52,15 +52,15 @@ import { CountryStateCity, toPublicId } from '@tansuasici/country-state-city';
 const countries = CountryStateCity.getAllCountries();
 const turkey = CountryStateCity.getCountryByIso2('TR');
 const states = CountryStateCity.getStatesByCountryId(225);
-const cities = CountryStateCity.getCitiesByStateId(2170);
+const cities = await CountryStateCity.getCitiesByStateId(2170);
 const districts = CountryStateCity.getDistrictsByCountryCode('TR');
-const currentAdmin1 = CountryStateCity.getAdministrativeAreas({ level: 1 });
-const settlements = CountryStateCity.getSettlements({ countryCode: 'TR' });
+const currentAdmin1 = await CountryStateCity.getAdministrativeAreas({ level: 1 });
+const settlements = await CountryStateCity.getSettlements({ countryCode: 'TR' });
 const stableCityId = toPublicId('city', cities[0].id);
 const stableDistrictId = toPublicId('district', districts[0].id);
 
 // Search
-const results = CountryStateCity.searchLocations('İstanbull', {
+const results = await CountryStateCity.searchLocations('İstanbull', {
   countryCode: 'TR',
   entityTypes: ['state'],
 });
@@ -74,8 +74,10 @@ const { default: turkeyOverview } = await import(
 // Different formats
 const csv = CountryStateCity.getAllCountries('csv');
 const xml = CountryStateCity.getStatesByCountryId(231, 'xml');
-const yaml = CountryStateCity.getCitiesByStateId(1416, 'yaml');
+const yaml = await CountryStateCity.getCitiesByStateId(1416, 'yaml');
 ```
+
+City methods (`getAllCities`, `getCityById`, `getCitiesBy*`, `searchCities`, `getAdministrativeAreas`, `getSettlements`, `searchLocations`, `nearestCenters*`, `exportData`) are async since 4.0. The city file loads once, on the first such call, so country- and state-only code never downloads it.
 
 ### Country flags in browser UIs
 
@@ -99,13 +101,13 @@ REST supports search, pagination, field selection, ETag caching, and per-key rat
 Offline nearest-centre lookup uses a lazy 3D KD-tree, handles the antimeridian, and returns distance, confidence, and the immutable data version:
 
 ```typescript
-const nearest = CountryStateCity.nearestCenters(
+const nearest = await CountryStateCity.nearestCenters(
   { latitude: 40.9811, longitude: 29.0651 },
   { entityTypes: ['country', 'state', 'city'], countryCode: 'TR' }
 );
 
 // Ranked multilingual/alias search with canonical identity and match reason
-const matches = CountryStateCity.searchLocations('München', {
+const matches = await CountryStateCity.searchLocations('München', {
   countryCode: 'DE',
   entityTypes: ['city'],
 });
@@ -176,11 +178,11 @@ CountryStateCity.searchStates(query: string, countryId?: number);
 ### City Methods
 
 ```typescript
-CountryStateCity.getAllCities(format?: 'json' | 'csv' | 'xml' | 'yaml');
-CountryStateCity.getCityById(id: number);
-CountryStateCity.getCitiesByStateId(stateId: number, format?: string);
-CountryStateCity.getCitiesByCountryId(countryId: number, format?: string);
-CountryStateCity.searchCities(query: string, stateId?: number, countryId?: number);
+await CountryStateCity.getAllCities(format?: 'json' | 'csv' | 'xml' | 'yaml');
+await CountryStateCity.getCityById(id: number);
+await CountryStateCity.getCitiesByStateId(stateId: number, format?: string);
+await CountryStateCity.getCitiesByCountryId(countryId: number, format?: string);
+await CountryStateCity.searchCities(query: string, stateId?: number, countryId?: number);
 ```
 
 ### Canonical Entity Methods
@@ -188,13 +190,13 @@ CountryStateCity.searchCities(query: string, stateId?: number, countryId?: numbe
 The legacy state/city methods retain the imported collections. For comparable administrative levels and a clean settlement layer, use:
 
 ```typescript
-CountryStateCity.getAdministrativeAreas({
+await CountryStateCity.getAdministrativeAreas({
   countryCode?: string,
   level?: number, // defaults to 1
   lifecycleStatus?: 'current' | 'historical' | 'review-required' | 'all',
   sourceLayer?: 'state' | 'city' | 'all', // defaults to state
 });
-CountryStateCity.getSettlements({
+await CountryStateCity.getSettlements({
   countryCode?: string,
   stateId?: number,
   lifecycleStatus?: 'current' | 'historical' | 'review-required' | 'all',
@@ -229,10 +231,10 @@ CountryStateCity.getAllSubregions();
 CountryStateCity.getAllTimezones();
 CountryStateCity.getTimezoneOffset(zoneName, at?);
 CountryStateCity.getAllCurrencies();
-CountryStateCity.searchLocations(query, options?);
-CountryStateCity.nearestCenters(point, options?);
-CountryStateCity.nearestCentersBatch(points, options?);
-CountryStateCity.exportData(dataType, format, options?);
+await CountryStateCity.searchLocations(query, options?);
+await CountryStateCity.nearestCenters(point, options?);
+await CountryStateCity.nearestCentersBatch(points, options?);
+await CountryStateCity.exportData(dataType, format, options?);
 ```
 
 `nearestCenters()` compares a coordinate with representative centre points. It does **not** prove that a point is inside an administrative area. For containment, supply compatible GeoJSON to `PolygonLookupIndex` or `locatePointInPolygons()`. Versioned polygon coverage currently includes Türkiye admin-1/admin-2 only.

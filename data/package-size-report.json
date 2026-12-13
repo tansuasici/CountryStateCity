@@ -5,10 +5,10 @@
   "measuredAt": "2026-08-08T00:00:00.000Z",
   "passed": true,
   "measurement": {
-    "packedBytes": 2958151,
-    "unpackedBytes": 16586718,
+    "packedBytes": 2961961,
+    "unpackedBytes": 16599608,
     "files": 63,
-    "browserEntrypointBytes": 38275
+    "browserEntrypointBytes": 40272
   },
   "budgets": {
     "maximumPackedBytes": 4000000,
@@ -18,9 +18,9 @@
   },
   "reductionBaseline": {
     "previousUnpackedBytes": 165785789,
-    "currentUnpackedBytes": 16586718,
-    "bytesRemoved": 149199071,
-    "reductionPercent": 90
+    "currentUnpackedBytes": 16599608,
+    "bytesRemoved": 149186181,
+    "reductionPercent": 89.99
   },
   "largestFiles": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "file": "countrystatecity-mcp/dist/index.js",
-      "bytes": 737021
+      "bytes": 737795
     },
     {
       "file": "data/coverage-report.json",
@@ -68,16 +68,16 @@
       "bytes": 74225
     },
     {
-      "file": "data/quality-report.json",
-      "bytes": 63558
-    },
-    {
       "file": "countrystatecity-npm/dist/index.node.cjs",
-      "bytes": 63157
+      "bytes": 67627
     },
     {
       "file": "countrystatecity-npm/dist/index.node.mjs",
-      "bytes": 61404
+      "bytes": 65874
+    },
+    {
+      "file": "data/quality-report.json",
+      "bytes": 63558
     },
     {
       "file": "data/entity-level-report.json",

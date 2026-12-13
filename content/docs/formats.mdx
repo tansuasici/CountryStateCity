@@ -96,10 +96,10 @@ You can combine formats with data filtering:
 const turkeyStatesCSV = CountryStateCity.getStatesByCountryId(225, 'csv');
 
 // Get Istanbul's cities as XML
-const istanbulCitiesXML = CountryStateCity.getCitiesByStateId(2170, 'xml');
+const istanbulCitiesXML = await CountryStateCity.getCitiesByStateId(2170, 'xml');
 
 // Export with options
-const yamlData = CountryStateCity.exportData('cities', 'yaml', {
+const yamlData = await CountryStateCity.exportData('cities', 'yaml', {
   stateId: 2170,
 });
 ```

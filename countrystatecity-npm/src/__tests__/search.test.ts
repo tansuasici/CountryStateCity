@@ -7,21 +7,22 @@ import { CountryStateCity } from '../index';
 import type { LocationSearchOptions } from '../search';
 
 describe('multilingual location search', () => {
-  it('ranks every multilingual and ambiguous golden query at position one', () => {
-    const ranks = goldenQueries.queries.map((golden) => {
-      const results = CountryStateCity.searchLocations(
+  it('ranks every multilingual and ambiguous golden query at position one', async () => {
+    const ranks: number[] = [];
+    for (const golden of goldenQueries.queries) {
+      const results = await CountryStateCity.searchLocations(
         golden.query,
         golden.options as LocationSearchOptions
       );
-      return results.findIndex((result) => result.canonicalId === golden.expectedPublicId) + 1;
-    });
+      ranks.push(results.findIndex((result) => result.canonicalId === golden.expectedPublicId) + 1);
+    }
 
     expect(ranks.every((rank) => rank === 1)).toBe(true);
     expect(ranks.reduce((sum, rank) => sum + 1 / rank, 0) / ranks.length).toBe(1);
   });
 
-  it('returns canonical identity, parent context, and auditable alias reason', () => {
-    const [result] = CountryStateCity.searchLocations('Constantinople', {
+  it('returns canonical identity, parent context, and auditable alias reason', async () => {
+    const [result] = await CountryStateCity.searchLocations('Constantinople', {
       countryCode: 'TR',
       entityTypes: ['state'],
     });
@@ -40,13 +41,13 @@ describe('multilingual location search', () => {
     expect(result.matchedAliasSource?.id).toBe('wikidata:Q406');
   });
 
-  it('uses parent context to disambiguate identical place names', () => {
-    const all = CountryStateCity.searchLocations('Springfield', {
+  it('uses parent context to disambiguate identical place names', async () => {
+    const all = await CountryStateCity.searchLocations('Springfield', {
       countryCode: 'US',
       entityTypes: ['city'],
       limit: 100,
     });
-    const illinois = CountryStateCity.searchLocations('Springfield', {
+    const illinois = await CountryStateCity.searchLocations('Springfield', {
       countryCode: 'US',
       stateCode: 'IL',
       entityTypes: ['city'],
@@ -58,16 +59,17 @@ describe('multilingual location search', () => {
     expect(illinois[0].stateName).toBe('Illinois');
   });
 
-  it('rejects short/noisy false positives and stays within the warm-query latency guardrail', () => {
+  it('rejects short/noisy false positives and stays within the warm-query latency guardrail', async () => {
     for (const query of ['zzzzzzzz', 'istanbulxxxxxxxx', 'qzxwvu', 'qz']) {
-      expect(CountryStateCity.searchLocations(query, { entityTypes: ['state'] })).toEqual([]);
+      expect(await CountryStateCity.searchLocations(query, { entityTypes: ['state'] })).toEqual([]);
     }
 
-    const durations = goldenQueries.queries.map((golden) => {
+    const durations: number[] = [];
+    for (const golden of goldenQueries.queries) {
       const started = performance.now();
-      CountryStateCity.searchLocations(golden.query, golden.options as LocationSearchOptions);
-      return performance.now() - started;
-    });
+      await CountryStateCity.searchLocations(golden.query, golden.options as LocationSearchOptions);
+      durations.push(performance.now() - started);
+    }
     const p95 = durations.sort((a, b) => a - b)[Math.floor(durations.length * 0.95)];
     expect(p95).toBeLessThan(50);
   });

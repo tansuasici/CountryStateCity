@@ -69,3 +69,21 @@ export function buildCities(columns: unknown, states: State[], countries: Countr
     return Object.assign(city, deriveCityEntityClassification(city, state));
   });
 }
+
+export const NEAREST_DEFAULT_TYPES = ['country', 'state', 'city'] as const;
+export const SEARCH_DEFAULT_TYPES = ['country', 'state', 'city', 'district'] as const;
+
+/** Whether a query over these entity types reads city records. */
+export function needsCities(
+  entityTypes: readonly string[] | undefined,
+  defaults: readonly string[]
+): boolean {
+  return (entityTypes ?? defaults).includes('city');
+}
+
+export interface DatasetCounts {
+  countries: number;
+  states: number;
+  cities: number;
+  districts: number;
+}

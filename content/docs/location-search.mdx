@@ -6,7 +6,7 @@ description: Search canonical names, translations, historical names, translitera
 The ranked search API normalizes Unicode, accents, punctuation, and common Latin variants without changing canonical data. It returns the stable ID, parent context, matched name, language, alias type, source, validity dates, score, and match reason.
 
 ```typescript
-const [match] = CountryStateCity.searchLocations('München', {
+const [match] = await CountryStateCity.searchLocations('München', {
   countryCode: 'DE',
   entityTypes: ['city'],
 });
@@ -22,7 +22,7 @@ match.matchedLanguageTag; // de
 Identical names are not silently collapsed. Add country and subdivision context when the intended entity is known.
 
 ```typescript
-CountryStateCity.searchLocations('Springfield', {
+await CountryStateCity.searchLocations('Springfield', {
   countryCode: 'US',
   stateCode: 'IL',
   entityTypes: ['city'],

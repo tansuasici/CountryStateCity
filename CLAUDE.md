@@ -130,11 +130,11 @@ npm run test             # Run tests with Vitest
 
 ### NPM Package API
 
-The `CountryStateCity` class uses static methods with lazy loading:
+The `CountryStateCity` class uses static methods with lazy loading. Since 4.0 every method that reads cities (`getAllCities`, `getCityById`, `getCitiesBy*`, `searchCities`, `getAdministrativeAreas`, `getSettlements`, `searchLocations`, `nearestCenters*`, `exportData`) is async in both entries; the browser entry loads `cities.columnar.json` with a dynamic `import()` on first use. `getStats()` reads counts from `production-manifest.json` and stays sync.
 
 - `getAllCountries(format?)`, `getCountryById(id)`, `getCountryByIso2(code)`
 - `getAllStates(format?)`, `getStatesByCountryId(id, format?)`
-- `getAllCities(format?)`, `getCitiesByStateId(id, format?)`
+- `await getAllCities(format?)`, `await getCitiesByStateId(id, format?)`
 - `searchCountries(query)`, `searchStates(query, countryId?)`
 - `exportData(type, format, options)` for bulk export
 - Supports `json`, `csv`, `xml`, `yaml` output formats

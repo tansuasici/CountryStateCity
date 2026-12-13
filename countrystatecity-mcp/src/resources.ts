@@ -86,7 +86,7 @@ export function registerResources(server: McpServer) {
     { description: 'Cities for a state' },
     async (uri, params) => {
       const stateId = Number(params.id);
-      const cities = CountryStateCity.getCitiesByStateId(stateId) as any[];
+      const cities = (await CountryStateCity.getCitiesByStateId(stateId)) as any[];
       const limited = cities.slice(0, 500);
 
       return {

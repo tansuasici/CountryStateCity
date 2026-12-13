@@ -41,19 +41,19 @@ always describe the real administrative role. Use the semantic fields when compa
 | `entityLevelSource` | Versioned classification policy |
 
 ```typescript
-const currentRegions = CountryStateCity.getAdministrativeAreas({
+const currentRegions = await CountryStateCity.getAdministrativeAreas({
   countryCode: 'FR',
   level: 1,
 });
 
-const departments = CountryStateCity.getAdministrativeAreas({
+const departments = await CountryStateCity.getAdministrativeAreas({
   countryCode: 'FR',
   level: 2,
   lifecycleStatus: 'all',
   sourceLayer: 'all',
 });
 
-const settlements = CountryStateCity.getSettlements({ countryCode: 'FR' });
+const settlements = await CountryStateCity.getSettlements({ countryCode: 'FR' });
 ```
 
 <Callout type="info">

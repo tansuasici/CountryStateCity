@@ -72,7 +72,7 @@ const states = CountryStateCity.getStatesByCountryId(225);
 console.log(states.length); // 81
 
 // Get cities
-const cities = CountryStateCity.getCitiesByStateId(2170); // Istanbul
+const cities = await CountryStateCity.getCitiesByStateId(2170); // Istanbul
 console.log(cities[0].name); // City name
 ```
 

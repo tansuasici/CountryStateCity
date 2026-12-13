@@ -19,16 +19,16 @@ const benchmark = JSON.parse(
 );
 
 describe('reverse geocoding', () => {
-  it('uses great-circle distance across the antimeridian', () => {
+  it('uses great-circle distance across the antimeridian', async () => {
     expect(
       distanceKilometers({ latitude: 0, longitude: 179.9 }, { latitude: 0, longitude: -179.9 })
     ).toBeCloseTo(22.239, 2);
   });
 
-  it('meets labeled nearest-city precision and recall gates', () => {
+  it('meets labeled nearest-city precision and recall gates', async () => {
     let truePositive = 0;
     for (const testCase of benchmark.nearestCityCases) {
-      const result = CountryStateCity.nearestCenters(
+      const result = await CountryStateCity.nearestCenters(
         { latitude: testCase.latitude, longitude: testCase.longitude },
         { entityTypes: ['city'] }
       );
@@ -47,8 +47,8 @@ describe('reverse geocoding', () => {
     expect(recall).toBe(1);
   }, 15_000);
 
-  it('supports bounded offline batch lookup', () => {
-    const results = CountryStateCity.nearestCentersBatch(
+  it('supports bounded offline batch lookup', async () => {
+    const results = await CountryStateCity.nearestCentersBatch(
       [
         { latitude: 40.981096, longitude: 29.06514473 },
         { latitude: 35.6895, longitude: 139.69171 },
@@ -58,14 +58,14 @@ describe('reverse geocoding', () => {
     expect(results.map((result) => (result.results[0].entity as { id: number }).id)).toEqual([
       107863, 64500,
     ]);
-    expect(() =>
+    await expect(
       CountryStateCity.nearestCentersBatch(
         Array.from({ length: 10_001 }, () => ({ latitude: 0, longitude: 0 }))
       )
-    ).toThrow(/10,000/);
+    ).rejects.toThrow(/10,000/);
   });
 
-  it('stays inside the KD-tree build and warm query performance budgets', () => {
+  it('stays inside the KD-tree build and warm query performance budgets', async () => {
     const compact = decodeCities(
       JSON.parse(readFileSync(path.join(root, 'data/cities.columnar.json'), 'utf8'))
     ).map((record) => ({
@@ -87,7 +87,7 @@ describe('reverse geocoding', () => {
     expect(durations[Math.floor(durations.length * 0.95)]).toBeLessThan(10);
   });
 
-  it('handles polygon holes, boundaries, and overlaps without inventing jurisdiction', () => {
+  it('handles polygon holes, boundaries, and overlaps without inventing jurisdiction', async () => {
     const collection: GeoJsonFeatureCollection<{ name: string }> = {
       type: 'FeatureCollection',
       features: [
@@ -145,7 +145,7 @@ describe('reverse geocoding', () => {
     });
   });
 
-  it('matches labeled Türkiye admin-1 and admin-2 polygons', () => {
+  it('matches labeled Türkiye admin-1 and admin-2 polygons', async () => {
     const provinces = new PolygonLookupIndex(
       JSON.parse(
         readFileSync(path.join(root, 'data/boundaries/tr/turkey-provinces.geojson'), 'utf8')

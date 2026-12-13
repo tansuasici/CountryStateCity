@@ -1,6 +1,6 @@
 ---
 title: API reference
-description: Complete v3 reference for CountryStateCity collection, canonical-entity, search, spatial, timezone, coverage, and export APIs.
+description: Complete v4 reference for CountryStateCity collection, canonical-entity, search, spatial, timezone, coverage, and export APIs.
 ---
 
 import { Callout } from 'fumadocs-ui/components/callout';
@@ -15,6 +15,14 @@ import {
 
 Collection methods return typed objects when `format` is omitted and a serialized `string` for
 `json`, `csv`, `xml`, or `yaml`. Methods that accept `options` pass `FormatOptions` to the formatter.
+
+<Callout title="City data loads on first use (4.0)">
+  Methods that read cities return a `Promise`: `getAllCities`, `getCityById`,
+  `getCitiesByStateId`, `getCitiesByCountryId`, `searchCities`, `getAdministrativeAreas`,
+  `getSettlements`, `searchLocations`, `nearestCenters`, `nearestCentersBatch`, and `exportData`.
+  The city file is fetched and decoded once, on the first of these calls; code that only uses
+  countries, states, or districts never downloads it. `getStats()` stays synchronous.
+</Callout>
 
 ## Countries
 
@@ -55,16 +63,16 @@ CountryStateCity.getStatesByCountryId(countryId, format?, options?);
 CountryStateCity.getStatesByCountryCode(countryCode, format?, options?);
 CountryStateCity.searchStates(query, countryId?);
 
-CountryStateCity.getAllCities(format?, options?);
-CountryStateCity.getCityById(id);
-CountryStateCity.getCitiesByStateId(stateId, format?, options?);
-CountryStateCity.getCitiesByCountryId(countryId, format?, options?);
-CountryStateCity.searchCities(query, stateId?, countryId?);
+await CountryStateCity.getAllCities(format?, options?);
+await CountryStateCity.getCityById(id);
+await CountryStateCity.getCitiesByStateId(stateId, format?, options?);
+await CountryStateCity.getCitiesByCountryId(countryId, format?, options?);
+await CountryStateCity.searchCities(query, stateId?, countryId?);
 ```
 
 ```typescript
 const provinces = CountryStateCity.getStatesByCountryCode('TR');
-const istanbulPlaces = CountryStateCity.getCitiesByStateId(2170);
+const istanbulPlaces = await CountryStateCity.getCitiesByStateId(2170);
 ```
 
 <Callout type="warn">
@@ -78,14 +86,14 @@ The imported state/city collections remain available for compatibility. Use thes
 semantic entity layer matters:
 
 ```typescript
-CountryStateCity.getAdministrativeAreas({
+await CountryStateCity.getAdministrativeAreas({
   countryCode?: string,
   level?: number, // defaults to 1
   lifecycleStatus?: 'current' | 'historical' | 'review-required' | 'all',
   sourceLayer?: 'state' | 'city' | 'all', // defaults to state
 });
 
-CountryStateCity.getSettlements({
+await CountryStateCity.getSettlements({
   countryCode?: string,
   stateId?: number,
   lifecycleStatus?: 'current' | 'historical' | 'review-required' | 'all',
@@ -123,7 +131,7 @@ authoritative national district code.
 ## Ranked location search
 
 ```typescript
-CountryStateCity.searchLocations(query, {
+await CountryStateCity.searchLocations(query, {
   countryCode?,
   stateCode?,
   stateId?,
@@ -134,7 +142,7 @@ CountryStateCity.searchLocations(query, {
 ```
 
 ```typescript
-const matches = CountryStateCity.searchLocations('İstanbull', {
+const matches = await CountryStateCity.searchLocations('İstanbull', {
   countryCode: 'TR',
   entityTypes: ['state', 'city', 'district'],
   typoTolerance: true,
@@ -148,12 +156,12 @@ language, source, and validity metadata. See [Multilingual location search](/doc
 ## Nearest centres
 
 ```typescript
-CountryStateCity.nearestCenters(point, options?);
-CountryStateCity.nearestCentersBatch(points, options?);
+await CountryStateCity.nearestCenters(point, options?);
+await CountryStateCity.nearestCentersBatch(points, options?);
 ```
 
 ```typescript
-const nearest = CountryStateCity.nearestCenters(
+const nearest = await CountryStateCity.nearestCenters(
   { latitude: 40.9811, longitude: 29.0651 },
   {
     countryCode: 'TR',
@@ -163,7 +171,7 @@ const nearest = CountryStateCity.nearestCenters(
   }
 );
 
-const batch = CountryStateCity.nearestCentersBatch([
+const batch = await CountryStateCity.nearestCentersBatch([
   { latitude: 40.9811, longitude: 29.0651 },
   { latitude: 39.9334, longitude: 32.8597 },
 ]);
@@ -221,7 +229,7 @@ CountryStateCity.getCountryCoverage(countryCode);
 ## Generic export
 
 ```typescript
-CountryStateCity.exportData(
+await CountryStateCity.exportData(
   dataType, // 'countries' | 'states' | 'cities' | 'districts'
   format, // 'json' | 'csv' | 'xml' | 'yaml'
   options?
@@ -229,8 +237,8 @@ CountryStateCity.exportData(
 ```
 
 ```typescript
-const countriesCsv = CountryStateCity.exportData('countries', 'csv');
-const statesXml = CountryStateCity.exportData('states', 'xml');
-const citiesYaml = CountryStateCity.exportData('cities', 'yaml');
-const districtsJson = CountryStateCity.exportData('districts', 'json');
+const countriesCsv = await CountryStateCity.exportData('countries', 'csv');
+const statesXml = await CountryStateCity.exportData('states', 'xml');
+const citiesYaml = await CountryStateCity.exportData('cities', 'yaml');
+const districtsJson = await CountryStateCity.exportData('districts', 'json');
 ```

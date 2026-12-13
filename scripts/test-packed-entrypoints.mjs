@@ -38,10 +38,10 @@ import cityColumns from '@tansuasici/country-state-city/data/cities.columnar.jso
 
 for (const api of [rootApi, nodeApi, browserApi]) {
   assert.deepEqual(api.getStats(), { countries: 250, states: 4963, cities: 147737, districts: 973 });
-  assert.equal(api.getCityById(107863)?.name, 'Kadıköy');
+  assert.equal((await api.getCityById(107863))?.name, 'Kadıköy');
 }
 for (const api of [rootApi, browserApi]) {
-  const kadikoy = api.getCityById(107863);
+  const kadikoy = await api.getCityById(107863);
   assert.equal(typeof kadikoy.latitude, 'number');
   assert.equal(typeof kadikoy.longitude, 'number');
 }

@@ -43,7 +43,7 @@ import { CountryStateCity, toPublicId } from '@tansuasici/country-state-city';
 
 const turkey = CountryStateCity.getCountryByIso2('TR');
 const provinces = CountryStateCity.getStatesByCountryId(225);
-const istanbulPlaces = CountryStateCity.getCitiesByStateId(2170);
+const istanbulPlaces = await CountryStateCity.getCitiesByStateId(2170);
 const districts = CountryStateCity.getDistrictsByStateId(2170);
 
 const stableCountryId = turkey ? toPublicId('country', turkey.id) : null;
@@ -99,23 +99,25 @@ CountryStateCity.getStatesByCountryId(countryId, format?, options?);
 CountryStateCity.getStatesByCountryCode(countryCode, format?, options?);
 CountryStateCity.searchStates(query, countryId?);
 
-CountryStateCity.getAllCities(format?, options?);
-CountryStateCity.getCityById(id);
-CountryStateCity.getCitiesByStateId(stateId, format?, options?);
-CountryStateCity.getCitiesByCountryId(countryId, format?, options?);
-CountryStateCity.searchCities(query, stateId?, countryId?);
+await CountryStateCity.getAllCities(format?, options?);
+await CountryStateCity.getCityById(id);
+await CountryStateCity.getCitiesByStateId(stateId, format?, options?);
+await CountryStateCity.getCitiesByCountryId(countryId, format?, options?);
+await CountryStateCity.searchCities(query, stateId?, countryId?);
 ```
+
+City methods (`getAllCities`, `getCityById`, `getCitiesBy*`, `searchCities`, `getAdministrativeAreas`, `getSettlements`, `searchLocations`, `nearestCenters*`, `exportData`) are async since 4.0. The city file loads once, on the first such call, so country- and state-only code never downloads it.
 
 The legacy state/city collections retain imported rows for compatibility. Use the canonical methods when comparable administrative and settlement layers are required:
 
 ```typescript
-const admin1 = CountryStateCity.getAdministrativeAreas({
+const admin1 = await CountryStateCity.getAdministrativeAreas({
   countryCode: 'TR',
   level: 1,
   lifecycleStatus: 'current',
 });
 
-const settlements = CountryStateCity.getSettlements({
+const settlements = await CountryStateCity.getSettlements({
   countryCode: 'TR',
   lifecycleStatus: 'current',
 });
@@ -143,7 +145,7 @@ CountryStateCity does not invent official codes that its validation source does 
 `searchLocations()` searches countries, states, cities, and districts together. Results include a stable canonical ID, score, match reason, and matched alias metadata.
 
 ```typescript
-const matches = CountryStateCity.searchLocations('İstanbull', {
+const matches = await CountryStateCity.searchLocations('İstanbull', {
   countryCode: 'TR',
   entityTypes: ['state', 'city', 'district'],
   typoTolerance: true,
@@ -156,7 +158,7 @@ const matches = CountryStateCity.searchLocations('İstanbull', {
 Nearest-centre lookup uses lazy 3D spatial indexes, handles the antimeridian, and returns distance, confidence, and the immutable data version:
 
 ```typescript
-const nearest = CountryStateCity.nearestCenters(
+const nearest = await CountryStateCity.nearestCenters(
   { latitude: 40.9811, longitude: 29.0651 },
   {
     countryCode: 'TR',
@@ -166,7 +168,7 @@ const nearest = CountryStateCity.nearestCenters(
   }
 );
 
-const batch = CountryStateCity.nearestCentersBatch([
+const batch = await CountryStateCity.nearestCentersBatch([
   { latitude: 40.9811, longitude: 29.0651 },
   { latitude: 39.9334, longitude: 32.8597 },
 ]);

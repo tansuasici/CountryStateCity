@@ -228,9 +228,9 @@ export function registerTools(server: McpServer) {
         let cities;
 
         if (stateId != null) {
-          cities = CountryStateCity.getCitiesByStateId(stateId) as any[];
+          cities = (await CountryStateCity.getCitiesByStateId(stateId)) as any[];
         } else if (countryId != null) {
-          cities = CountryStateCity.getCitiesByCountryId(countryId) as any[];
+          cities = (await CountryStateCity.getCitiesByCountryId(countryId)) as any[];
         } else {
           return {
             content: [
@@ -288,7 +288,7 @@ export function registerTools(server: McpServer) {
     async ({ query, stateId, countryId, limit }) => {
       try {
         const maxResults = limit ?? 100;
-        const results = CountryStateCity.searchCities(query, stateId, countryId);
+        const results = await CountryStateCity.searchCities(query, stateId, countryId);
         const total = results.length;
         const limited = results.slice(0, maxResults);
 
