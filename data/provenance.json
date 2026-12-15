@@ -103,6 +103,30 @@
       ]
     },
     {
+      "id": "geonames-countryinfo-2026-12-15",
+      "name": "GeoNames countryInfo.txt",
+      "url": "https://www.geonames.org/",
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "verificationBaseline": {
+        "revision": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04",
+        "verifiedAt": "2026-12-15",
+        "url": "https://download.geonames.org/export/dump/countryInfo.txt",
+        "note": "SHA-256 of the downloaded countryInfo.txt (Last-Modified 2026-12-15); the parsed rows are pinned in data/sources/geonames-countryinfo-2026-12-15.json."
+      },
+      "productionFiles": [
+        "data/country.json",
+        "data/sources/geonames-countryinfo-2026-12-15.json"
+      ],
+      "transformations": [
+        "Copy geonameId, continent code, area, population, postal code format and pattern, languages and land neighbours for the 250 CountryStateCity countries",
+        "Store an area of 0 or blank as null; keep population 0 for countries without a permanent population",
+        "Leave names, capitals, currencies, phone codes and top-level domains to the country metadata policy"
+      ]
+    },
+    {
       "id": "openstreetmap",
       "name": "OpenStreetMap",
       "url": "https://www.openstreetmap.org/",
@@ -221,7 +245,9 @@
         "url": "https://naturalearth.s3.amazonaws.com/5.1.1/10m_cultural/ne_10m_admin_0_countries.zip",
         "note": "Pinned 1:10m default de-facto worldview used as the reproducible country-placement QA reference."
       },
-      "productionFiles": ["data/geography/city-coordinate-policy.json"],
+      "productionFiles": [
+        "data/geography/city-coordinate-policy.json"
+      ],
       "transformations": [
         "Classify every city point against the pinned country reference and retain worldview, dependency, territorial-claim, and scale exceptions as metadata rather than silently changing parents"
       ]

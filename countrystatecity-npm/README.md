@@ -84,6 +84,7 @@ CountryStateCity.getCountryById(id);
 CountryStateCity.getCountryByIso2(iso2);
 CountryStateCity.getCountryByIso3(iso3);
 CountryStateCity.searchCountries(query);
+CountryStateCity.getNeighbouringCountries(code); // land neighbours (4.1)
 CountryStateCity.getCountriesByRegion(region);
 CountryStateCity.getCountriesBySubregion(subregion);
 CountryStateCity.getCountryTranslation(countryCode, locale);

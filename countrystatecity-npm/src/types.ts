@@ -15,6 +15,8 @@ export type CountryTranslationLocale =
   | 'zh-CN';
 export type CountryTranslationAlias = 'br' | 'cn' | 'kr';
 
+export type ContinentCode = 'AF' | 'AN' | 'AS' | 'EU' | 'NA' | 'OC' | 'SA';
+
 export interface Country {
   id: number;
   name: string;
@@ -45,6 +47,22 @@ export interface Country {
   codeStatus: 'officially-assigned' | 'user-assigned';
   metadataSource: string;
   metadataVerifiedAt: string;
+  /** GeoNames feature id of the country (GeoNames countryInfo, CC BY 4.0). */
+  geonameId: number;
+  /** GeoNames continent code: AF, AN, AS, EU, NA, OC or SA. */
+  continentCode: ContinentCode;
+  /** Area in square kilometres; `null` when the source gives none. */
+  area: number | null;
+  /** GeoNames population figure, without a reference year; 0 means no permanent population. */
+  population: number | null;
+  /** Postal code pattern, `#` for a digit and `@` for a letter (for example `#####`). */
+  postalCodeFormat: string | null;
+  /** Regular expression for a whole postal code; `null` when the country has none. */
+  postalCodeRegex: string | null;
+  /** Language tags, most spoken first (for example `['tr-TR', 'ku']`). */
+  languages: string[];
+  /** ISO 3166-1 alpha-2 codes of countries that share a land border. */
+  neighbours: string[];
 }
 
 export type EntityType = 'administrative-area' | 'settlement';

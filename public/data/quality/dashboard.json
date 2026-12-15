@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-08-08T00:00:00.000Z",
-  "dataVersion": "sha256:3bf36e62d2a2b3150c672395d19c77bcf2c7d185913be8e06af208f79104bdd4",
-  "packageVersion": "4.0.0",
+  "dataVersion": "sha256:acc81ed61338f97a8ca4fcfa87f763d94bde258a9f14b11ff2410f072469a9fe",
+  "packageVersion": "4.1.0",
   "release": {
     "sourceRelease": "v3.2-export.7",
     "sourceRevision": "624a208c3928937d1262ab1646d0b8fc9cacceee",
@@ -106,8 +106,8 @@
   ],
   "trend": [
     {
-      "packageVersion": "4.0.0",
-      "dataVersion": "sha256:3bf36e62d2a2b3150c672395d19c77bcf2c7d185913be8e06af208f79104bdd4",
+      "packageVersion": "4.1.0",
+      "dataVersion": "sha256:acc81ed61338f97a8ca4fcfa87f763d94bde258a9f14b11ff2410f072469a9fe",
       "generatedAt": "2026-08-08T00:00:00.000Z",
       "gatePassed": true,
       "unresolvedBlockingFindings": 0,
@@ -106162,7 +106162,7 @@
       "excepted": 0,
       "unresolved": 0,
       "generatedFiles": 197,
-      "dataVersion": "sha256:412b48e55d79339cb8f86208a1e78ed7b01bd2ce8a77a8a3e9dd6a1362887eb8"
+      "dataVersion": "sha256:b0bf9cecf31514f36fd31c978891a0fefcf9dc57124f670d41226d226bb85bd4"
     },
     {
       "id": "exception-governance",

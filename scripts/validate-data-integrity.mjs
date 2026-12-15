@@ -5,6 +5,10 @@ import { buildProductionManifest } from './lib/data-manifest.mjs';
 import { buildCoverageReport } from './lib/coverage.mjs';
 import { auditParentFields, totalParentFieldMismatches } from './lib/parent-fields.mjs';
 import { validateCountryMetadataPolicy } from './lib/country-metadata.mjs';
+import {
+  GEONAMES_COUNTRY_SNAPSHOT,
+  validateGeonamesCountryFields,
+} from './lib/country-geonames.mjs';
 import { validateEntityLevelPolicy } from './lib/entity-levels.mjs';
 import { validateStateCoordinatePolicy } from './lib/state-coordinates.mjs';
 import { validateSchemaNormalization } from './lib/schema-normalization.mjs';
@@ -100,6 +104,10 @@ validateTurkeyDistrictLayer(districtLayer, districtMigration, countries, states,
 validateCoverage(coveragePolicy, recordedCoverageReport, countries, states, cities);
 validateWikidataQids(wikidataQidPolicy, wikidataQidReport, cities);
 validateCountryMetadataPolicy(countries, countryMetadataPolicy);
+validateGeonamesCountryFields(
+  countries,
+  JSON.parse(await readFile(path.join(root, GEONAMES_COUNTRY_SNAPSHOT), 'utf8'))
+);
 validateStateCoordinatePolicy(states, stateCoordinatePolicy);
 validateSchemaNormalization(countries, states, schemaNormalizationPolicy);
 validateTimezonePolicy(countries, timezonePolicy);

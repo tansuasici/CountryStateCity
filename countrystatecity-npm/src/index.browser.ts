@@ -182,6 +182,15 @@ export class CountryStateCity {
     return this.countries.find((country) => country.iso3.toLowerCase() === iso3.toLowerCase());
   }
 
+  /** Countries that share a land border with the given country (GeoNames `neighbours`). */
+  static getNeighbouringCountries(code: string): Country[] {
+    const country = this.getCountryByIso2(code) ?? this.getCountryByIso3(code);
+    if (!country) return [];
+    return country.neighbours
+      .map((neighbour) => this.getCountryByIso2(neighbour))
+      .filter((neighbour): neighbour is Country => neighbour !== undefined);
+  }
+
   static searchCountries(query: string): Country[] {
     const searchTerm = query.toLowerCase();
     return this.countries.filter(

@@ -32,6 +32,7 @@ CountryStateCity.getCountryById(id);
 CountryStateCity.getCountryByIso2(iso2);
 CountryStateCity.getCountryByIso3(iso3);
 CountryStateCity.searchCountries(query);
+CountryStateCity.getNeighbouringCountries(code);
 CountryStateCity.getCountriesByRegion(region);
 CountryStateCity.getCountriesBySubregion(subregion);
 CountryStateCity.getCountryTranslation(countryCode, locale);
@@ -39,6 +40,8 @@ CountryStateCity.getCountryTranslations(locale);
 ```
 
 `getCountryById`, `getCountryByIso2`, and `getCountryByIso3` return `Country | undefined`.
+`getNeighbouringCountries` (4.1) takes an ISO2 or ISO3 code and returns the countries that share
+a land border with it, or `[]` for islands and unknown codes.
 `getCountryTranslation` accepts the canonical locale keys plus the migration aliases `br`, `cn`,
 and `kr`, and returns `string | null | undefined`.
 `getCountryTranslations` returns every country name in one locale as a

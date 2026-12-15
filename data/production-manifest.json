@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "dataVersion": "sha256:3bf36e62d2a2b3150c672395d19c77bcf2c7d185913be8e06af208f79104bdd4",
-  "packageVersion": "4.0.0",
-  "generatedAt": "2026-12-13T21:17:00.473Z",
+  "dataVersion": "sha256:acc81ed61338f97a8ca4fcfa87f763d94bde258a9f14b11ff2410f072469a9fe",
+  "packageVersion": "4.1.0",
+  "generatedAt": "2026-12-15T23:44:59.983Z",
   "counts": {
     "countries": 250,
     "states": 4963,
@@ -1786,7 +1786,7 @@
     }
   },
   "digestAlgorithm": "sha256(file-path + NUL + file-sha256 + LF)",
-  "digest": "3bf36e62d2a2b3150c672395d19c77bcf2c7d185913be8e06af208f79104bdd4",
+  "digest": "acc81ed61338f97a8ca4fcfa87f763d94bde258a9f14b11ff2410f072469a9fe",
   "files": [
     {
       "file": "countrystatecity-npm/data/cities/ad.json",
@@ -2760,8 +2760,8 @@
     },
     {
       "file": "countrystatecity-npm/data/country.json",
-      "bytes": 484232,
-      "sha256": "3f28cb565a0abd968c199c42da6d807f34e7b9efe4877d76ff3155b32a467d72"
+      "bytes": 556900,
+      "sha256": "5400e2426dc0f34656989a1544a361f97f413ba4a9d21830a5ca117b47d7acee"
     },
     {
       "file": "countrystatecity-npm/data/state.json",
@@ -2790,8 +2790,8 @@
     },
     {
       "file": "data/country.json",
-      "bytes": 484232,
-      "sha256": "3f28cb565a0abd968c199c42da6d807f34e7b9efe4877d76ff3155b32a467d72"
+      "bytes": 556900,
+      "sha256": "5400e2426dc0f34656989a1544a361f97f413ba4a9d21830a5ca117b47d7acee"
     },
     {
       "file": "data/coverage-policy.json",
@@ -2806,7 +2806,7 @@
     {
       "file": "data/distribution-manifest.json",
       "bytes": 38030,
-      "sha256": "11aa178fd7bc0fa01a8f3310d1526d1da24b48f19022d10b40a095d304d08424"
+      "sha256": "3a60aa81ba0edc9a03b98464fd3243400615ae7b284c8dcb4635386a03f44df2"
     },
     {
       "file": "data/entity-level-policy.json",
@@ -2865,8 +2865,8 @@
     },
     {
       "file": "data/provenance.json",
-      "bytes": 16319,
-      "sha256": "ed3cf6977bf7403a53c9a6dc903224e9ae08f8ae8cc174dd3caa1506691bfaff"
+      "bytes": 17549,
+      "sha256": "1d15b133490a6cc053b8b4b2753274763f4138f08341c65a61f599d13e487f03"
     },
     {
       "file": "data/quality-exceptions.json",

@@ -4,6 +4,13 @@
   <link>https://countrystatecity.tansuasici.com/docs/version-diffs</link>
   <description>Versioned country, subdivision, place, and district data changes.</description>
     <item>
+      <title>CountryStateCity 4.1.0 data changes</title>
+      <link>https://countrystatecity.tansuasici.com/docs/version-diffs</link>
+      <guid isPermaLink="false">sha256:acc81ed61338f97a8ca4fcfa87f763d94bde258a9f14b11ff2410f072469a9fe</guid>
+      <pubDate>Sat, 08 Aug 2026 00:00:00 GMT</pubDate>
+      <description>0 machine-readable changes from 4.0.0 to 4.1.0.</description>
+    </item>
+    <item>
       <title>CountryStateCity 4.0.0 data changes</title>
       <link>https://countrystatecity.tansuasici.com/docs/version-diffs</link>
       <guid isPermaLink="false">sha256:3bf36e62d2a2b3150c672395d19c77bcf2c7d185913be8e06af208f79104bdd4</guid>
