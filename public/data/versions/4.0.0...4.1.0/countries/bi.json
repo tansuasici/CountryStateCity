@@ -1,0 +1,1 @@
+{"releaseId":"4.0.0...4.1.0","countryCode":"BI","changes":[{"publicId":"csc:country:36","entityType":"country","id":36,"name":"Burundi","countryCode":"BI","stateCode":null,"changeTypes":["metadata-changed"],"changedFields":[{"field":"capital","before":"Bujumbura","after":"Gitega"}],"breakingIdentity":false,"migration":null}]}

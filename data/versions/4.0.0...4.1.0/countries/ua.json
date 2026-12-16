@@ -1,0 +1,1 @@
+{"releaseId":"4.0.0...4.1.0","countryCode":"UA","changes":[{"publicId":"csc:country:230","entityType":"country","id":230,"name":"Ukraine","countryCode":"UA","stateCode":null,"changeTypes":["metadata-changed"],"changedFields":[{"field":"capital","before":"Kiev","after":"Kyiv"}],"breakingIdentity":false,"migration":null}]}

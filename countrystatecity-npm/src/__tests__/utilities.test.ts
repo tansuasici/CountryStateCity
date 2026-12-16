@@ -202,7 +202,7 @@ describe('Utility Methods', () => {
       const currencies = CountryStateCity.getAllCurrencies();
       const usd = currencies.find((c) => c.code === 'USD');
       expect(usd).toBeDefined();
-      expect(usd!.name).toContain('Dollar');
+      expect(usd!.name).toMatch(/dollar/i);
       expect(usd!.symbol).toBe('$');
     });
 

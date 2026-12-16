@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "policyVersion": "quality-gate:v1",
   "generatedAt": "2026-08-08T00:00:00.000Z",
-  "dataVersion": "sha256:acc81ed61338f97a8ca4fcfa87f763d94bde258a9f14b11ff2410f072469a9fe",
+  "dataVersion": "sha256:592a1fbc8f9df996465bd5dc2ca572772a177ea24fcfec4b9b7812e258c33144",
   "gate": {
     "passed": true,
     "blockingSeverities": [
@@ -188,7 +188,7 @@
       "unresolved": 0,
       "sample": [],
       "generatedFiles": 197,
-      "dataVersion": "sha256:b0bf9cecf31514f36fd31c978891a0fefcf9dc57124f670d41226d226bb85bd4"
+      "dataVersion": "sha256:a257ef1d51d4c98cd0444a4df0b201f1adde3465085776bc5a99c06bd3ec6249"
     },
     {
       "id": "exception-governance",

@@ -1,0 +1,1 @@
+{"releaseId":"4.0.0...4.1.0","countryCode":"MN","changes":[{"publicId":"csc:country:146","entityType":"country","id":146,"name":"Mongolia","countryCode":"MN","stateCode":null,"changeTypes":["metadata-changed"],"changedFields":[{"field":"capital","before":"Ulan Bator","after":"Ulaanbaatar"}],"breakingIdentity":false,"migration":null}]}

@@ -2,7 +2,7 @@
 
 Status: **PASS**
 
-Data version: `sha256:acc81ed61338f97a8ca4fcfa87f763d94bde258a9f14b11ff2410f072469a9fe`
+Data version: `sha256:592a1fbc8f9df996465bd5dc2ca572772a177ea24fcfec4b9b7812e258c33144`
 
 Records: 250 countries, 4963 states, 147737 cities, 973 districts.
 

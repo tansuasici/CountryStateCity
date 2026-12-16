@@ -5,8 +5,8 @@
   "measuredAt": "2026-08-08T00:00:00.000Z",
   "passed": true,
   "measurement": {
-    "packedBytes": 2303578,
-    "unpackedBytes": 11430135,
+    "packedBytes": 2303554,
+    "unpackedBytes": 11430121,
     "files": 26,
     "browserEntrypointBytes": 40539
   },
@@ -18,8 +18,8 @@
   },
   "reductionBaseline": {
     "previousUnpackedBytes": 165785789,
-    "currentUnpackedBytes": 11430135,
-    "bytesRemoved": 154355654,
+    "currentUnpackedBytes": 11430121,
+    "bytesRemoved": 154355668,
     "reductionPercent": 93.11
   },
   "largestFiles": [
@@ -37,7 +37,7 @@
     },
     {
       "file": "data/country.json",
-      "bytes": 556900
+      "bytes": 556886
     },
     {
       "file": "data/coverage-report.json",

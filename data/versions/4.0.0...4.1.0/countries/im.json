@@ -1,0 +1,1 @@
+{"releaseId":"4.0.0...4.1.0","countryCode":"IM","changes":[{"publicId":"csc:country:136","entityType":"country","id":136,"name":"Isle of Man","countryCode":"IM","stateCode":null,"changeTypes":["metadata-changed"],"changedFields":[{"field":"capital","before":"Douglas, Isle of Man","after":"Douglas"}],"breakingIdentity":false,"migration":null}]}

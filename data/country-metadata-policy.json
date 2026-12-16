@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "verifiedAt": "2026-08-08",
+  "verifiedAt": "2026-12-16",
   "defaultCode": {
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned"
@@ -30,7 +30,9 @@
     },
     "MK": {
       "name": "North Macedonia",
-      "aliases": ["Macedonia"],
+      "aliases": [
+        "Macedonia"
+      ],
       "effectiveFrom": "2019-02-14",
       "sourceId": "un-m49"
     },
@@ -43,19 +45,148 @@
     },
     "TL": {
       "name": "Timor-Leste",
-      "aliases": ["East Timor"],
+      "aliases": [
+        "East Timor"
+      ],
       "sourceId": "un-m49"
     },
     "TR": {
       "name": "Türkiye",
-      "aliases": ["Turkey"],
+      "aliases": [
+        "Turkey"
+      ],
       "effectiveFrom": "2022-06-01",
       "sourceId": "un-m49"
     },
     "CI": {
       "name": "Côte d'Ivoire",
-      "aliases": ["Cote D'Ivoire (Ivory Coast)", "Ivory Coast"],
+      "aliases": [
+        "Cote D'Ivoire (Ivory Coast)",
+        "Ivory Coast"
+      ],
       "sourceId": "un-m49"
+    },
+    "CW": {
+      "currency": "XCG",
+      "currencyName": "Caribbean guilder",
+      "currencySymbol": "Cg",
+      "aliases": [
+        "ANG",
+        "Netherlands Antillean guilder"
+      ],
+      "effectiveFrom": "2025-03-31",
+      "sourceId": "iso-4217-list-one-2026-09-17"
+    },
+    "SX": {
+      "currency": "XCG",
+      "currencyName": "Caribbean guilder",
+      "currencySymbol": "Cg",
+      "aliases": [
+        "ANG",
+        "Netherlands Antillean guilder"
+      ],
+      "effectiveFrom": "2025-03-31",
+      "sourceId": "iso-4217-list-one-2026-09-17"
+    },
+    "SL": {
+      "currency": "SLE",
+      "currencyName": "Sierra Leonean leone",
+      "currencySymbol": "Le",
+      "aliases": [
+        "SLL"
+      ],
+      "effectiveFrom": "2022-07-01",
+      "sourceId": "iso-4217-list-one-2026-09-17"
+    },
+    "ZW": {
+      "currency": "ZWG",
+      "currencyName": "Zimbabwe Gold",
+      "currencySymbol": "ZiG",
+      "aliases": [
+        "ZWL",
+        "Zimbabwe Dollar"
+      ],
+      "effectiveFrom": "2024-04-05",
+      "sourceId": "iso-4217-list-one-2026-09-17"
+    },
+    "EH": {
+      "currencyName": "Moroccan dirham",
+      "currencySymbol": "DH",
+      "sourceId": "iso-4217-list-one-2026-09-17"
+    },
+    "BV": {
+      "currencyName": "Norwegian krone",
+      "sourceId": "iso-4217-list-one-2026-09-17"
+    },
+    "SJ": {
+      "currencyName": "Norwegian krone",
+      "sourceId": "iso-4217-list-one-2026-09-17"
+    },
+    "CK": {
+      "currencyName": "New Zealand dollar",
+      "aliases": [
+        "Cook Islands dollar"
+      ],
+      "sourceId": "iso-4217-list-one-2026-09-17"
+    },
+    "AS": {
+      "currencyName": "United States dollar",
+      "sourceId": "iso-4217-list-one-2026-09-17"
+    },
+    "GU": {
+      "currencyName": "United States dollar",
+      "sourceId": "iso-4217-list-one-2026-09-17"
+    },
+    "CG": {
+      "currencySymbol": "FCFA",
+      "sourceId": "iso-4217-list-one-2026-09-17"
+    },
+    "AI": {
+      "currencyName": "Eastern Caribbean dollar",
+      "sourceId": "iso-4217-list-one-2026-09-17"
+    },
+    "UA": {
+      "capital": "Kyiv",
+      "aliases": [
+        "Kiev"
+      ],
+      "sourceId": "wikidata-capital-p36"
+    },
+    "MN": {
+      "capital": "Ulaanbaatar",
+      "aliases": [
+        "Ulan Bator"
+      ],
+      "sourceId": "wikidata-capital-p36"
+    },
+    "LY": {
+      "capital": "Tripoli",
+      "aliases": [
+        "Tripolis"
+      ],
+      "sourceId": "wikidata-capital-p36"
+    },
+    "SG": {
+      "capital": "Singapore",
+      "aliases": [
+        "Singapur"
+      ],
+      "sourceId": "wikidata-capital-p36"
+    },
+    "IM": {
+      "capital": "Douglas",
+      "aliases": [
+        "Douglas, Isle of Man"
+      ],
+      "sourceId": "wikidata-capital-p36"
+    },
+    "BI": {
+      "capital": "Gitega",
+      "aliases": [
+        "Bujumbura"
+      ],
+      "effectiveFrom": "2019-01-16",
+      "sourceId": "wikidata-capital-p36"
     }
   },
   "sources": {
@@ -78,6 +209,16 @@
     "iso-4217-amendment-165": {
       "url": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/amendments/dl_currency_iso_amendment_165.pdf",
       "license": "ISO 4217 Maintenance Agency publication"
+    },
+    "iso-4217-list-one-2026-09-17": {
+      "url": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+      "license": "ISO 4217 Maintenance Agency publication",
+      "note": "Current currency list published 2026-09-17; list-three records ANG withdrawn 2025-03, SLL 2023-12, ZWL 2024-09. Names keep this project's lower-case English style."
+    },
+    "wikidata-capital-p36": {
+      "url": "https://www.wikidata.org/wiki/Property:P36",
+      "license": "CC0 1.0",
+      "note": "Capital (P36) of each country item as of 2026-12-16; GeoNames countryInfo gives the same names. Burundi's parliament made Gitega the political capital on 2019-01-16; Bujumbura stays the economic capital."
     }
   }
 }
