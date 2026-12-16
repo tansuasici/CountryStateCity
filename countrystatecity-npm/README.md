@@ -72,7 +72,7 @@ import { CountryStateCity } from '@tansuasici/country-state-city/node';
 const { CountryStateCity } = require('@tansuasici/country-state-city');
 ```
 
-The browser entry is approximately 35.5 kB before its separately cached data assets. The complete v3 package is approximately 3.81 MB packed and 23.29 MB unpacked. City data is reconstructed lazily from one compact asset rather than duplicated inside every runtime bundle.
+The package has no runtime dependencies (4.2): the YAML and XML formatters are bundled, so the browser entry is about 81 kB before its separately cached data assets. The package is about 2.4 MB packed and 11.7 MB unpacked. City data is reconstructed lazily from one compact asset rather than duplicated inside every runtime bundle.
 
 ## Core API
 
@@ -89,6 +89,25 @@ CountryStateCity.getCountriesByRegion(region);
 CountryStateCity.getCountriesBySubregion(subregion);
 CountryStateCity.getCountryTranslation(countryCode, locale);
 CountryStateCity.getCountryTranslations(locale);
+```
+
+### Lightweight countries entry (4.2)
+
+Country codes, names, translations and land neighbours without states, cities or formatters:
+one self-contained ES module (about 85 kB) with types, no JSON import attributes needed.
+
+```typescript
+import {
+  countries, // 250 rows: { iso2, iso3, name, neighbours, translations }, sorted by iso2
+  getCountry, // ISO2 or ISO3, any case
+  neighboursOf, // sorted ISO2 codes, [] for islands and unknown codes
+  getNeighbouringCountries,
+  areNeighbours,
+  COUNTRIES_LITE_ATTRIBUTION,
+} from '@tansuasici/country-state-city/countries-lite';
+
+neighboursOf('TR'); // ['AM', 'AZ', 'BG', 'GE', 'GR', 'IQ', 'IR', 'SY']
+getCountry('TUR')?.translations.tr; // 'Türkiye'
 ```
 
 ### States and cities

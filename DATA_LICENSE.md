@@ -10,7 +10,9 @@ The country, state, and city database in `data/`, its compact and sharded repres
 
 The Türkiye district layer also contains GeoNames ADM2 source identities and alternate names from [GeoNames](https://www.geonames.org/), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes made by this project include current-hierarchy filtering, legacy identity matching, suffix normalization, and reviewed aliases.
 
-Country `geonameId`, continent code, area, population, postal code format and pattern, languages, and land neighbours come from the GeoNames [countryInfo](https://download.geonames.org/export/dump/countryInfo.txt) file under CC BY 4.0, copied unchanged except that an area of 0 is stored as `null`.
+Country `geonameId`, continent code, area, population, postal code format and pattern, languages, and land neighbours come from the GeoNames [countryInfo](https://download.geonames.org/export/dump/countryInfo.txt) file under CC BY 4.0, copied unchanged except that an area of 0 is stored as `null` and neighbour codes are sorted.
+
+The `@tansuasici/country-state-city/countries-lite` entry contains country ISO codes, names and translations (ODbL v1.0, from the database above) and GeoNames land neighbours (CC BY 4.0). Its `COUNTRIES_LITE_ATTRIBUTION` export is a short source line for both; keep this notice with substantial copies of the data.
 
 The Lakshadweep coordinate correction uses the GeoNames ADM2 record under CC BY 4.0. The reviewed Juan Fernández, Tain, and Sarupathar coordinate corrections use [Wikidata](https://www.wikidata.org/) entity revisions under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 

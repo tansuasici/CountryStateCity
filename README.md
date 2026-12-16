@@ -166,6 +166,25 @@ CountryStateCity.getCoverageReport();
 CountryStateCity.getCountryCoverage(countryCode: string);
 ```
 
+### Lightweight countries entry (4.2)
+
+Country codes, names, translations and land neighbours without states, cities or formatters:
+one self-contained ES module (about 85 kB) with types, no JSON import attributes needed.
+
+```typescript
+import {
+  countries, // 250 rows: { iso2, iso3, name, neighbours, translations }, sorted by iso2
+  getCountry, // ISO2 or ISO3, any case
+  neighboursOf, // sorted ISO2 codes, [] for islands and unknown codes
+  getNeighbouringCountries,
+  areNeighbours,
+  COUNTRIES_LITE_ATTRIBUTION,
+} from '@tansuasici/country-state-city/countries-lite';
+
+neighboursOf('TR'); // ['AM', 'AZ', 'BG', 'GE', 'GR', 'IQ', 'IR', 'SY']
+getCountry('TUR')?.translations.tr; // 'Türkiye'
+```
+
 ### State Methods
 
 ```typescript

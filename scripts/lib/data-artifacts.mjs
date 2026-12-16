@@ -24,6 +24,7 @@ export function buildDistributionArtifacts(canonical, options = {}) {
   }
 
   artifacts.set('data/cities.columnar.json', JSON.stringify(buildCityColumns(compact)));
+  artifacts.set('data/countries-lite.json', prettyJson(buildCountriesLiteRows(countries)));
   artifacts.set('countrystatecity-npm/data/country.json', countryJson);
   artifacts.set('countrystatecity-npm/data/state.json', stateJson);
   artifacts.set('countrystatecity-npm/data/city.json', compactJson);
@@ -207,4 +208,17 @@ function compareText(a, b) {
 
 function assert(condition, message) {
   if (!condition) throw new Error(message);
+}
+
+/** Rows of the lightweight `/countries-lite` package entry: no states, cities or formatters. */
+export function buildCountriesLiteRows(countries) {
+  return countries
+    .map((country) => ({
+      iso2: country.iso2,
+      iso3: country.iso3,
+      name: country.name,
+      neighbours: country.neighbours,
+      translations: country.translations,
+    }))
+    .sort((a, b) => a.iso2.localeCompare(b.iso2));
 }

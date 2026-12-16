@@ -5,10 +5,31 @@ import json from '@rollup/plugin-json';
 import terser from '@rollup/plugin-terser';
 
 export default [
+  // Lightweight /countries-lite entry: country rows are inlined, so consumers need no JSON import
+  // attributes and never load states, cities or the formatters.
+  {
+    input: 'countrystatecity-npm/src/countries-lite.ts',
+    output: {
+      file: 'countrystatecity-npm/dist/countries-lite.js',
+      format: 'esm',
+      sourcemap: false,
+    },
+    plugins: [
+      json({ compact: true, preferConst: true }),
+      typescript({
+        tsconfig: './tsconfig.lib.json',
+        declaration: false,
+        declarationMap: false,
+        outputToFilesystem: true,
+      }),
+      terser({ mangle: false, format: { comments: false } }),
+    ],
+  },
+
   // Browser build
   {
     input: 'countrystatecity-npm/src/index.browser.ts',
-    external: (id) => id.startsWith('../../data/') || ['js-yaml', 'xml-js'].includes(id),
+    external: (id) => id.startsWith('../../data/'),
     output: {
       file: 'countrystatecity-npm/dist/index.browser.js',
       format: 'esm',
@@ -66,7 +87,7 @@ export default [
         outputToFilesystem: true,
       }),
     ],
-    external: ['fs', 'path', 'url', 'js-yaml', 'xml-js'],
+    external: ['fs', 'path', 'url'],
   },
 
   // Node build (ESM)
@@ -91,6 +112,6 @@ export default [
         outputToFilesystem: true,
       }),
     ],
-    external: ['fs', 'path', 'url', 'js-yaml', 'xml-js'],
+    external: ['fs', 'path', 'url'],
   },
 ];

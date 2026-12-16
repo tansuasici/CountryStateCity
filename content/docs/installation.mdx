@@ -43,6 +43,11 @@ The default entry resolves through conditional exports. Explicit browser and Nod
     "types": "./countrystatecity-npm/dist/index.d.ts",
     "import": "./countrystatecity-npm/dist/index.node.mjs",
     "require": "./countrystatecity-npm/dist/index.node.cjs"
+  },
+  "./countries-lite": {
+    "types": "./countrystatecity-npm/dist/countries-lite.d.ts",
+    "import": "./countrystatecity-npm/dist/countries-lite.js",
+    "default": "./countrystatecity-npm/dist/countries-lite.js"
   }
 }
 ```
@@ -52,6 +57,10 @@ The default entry resolves through conditional exports. Explicit browser and Nod
 | `index.browser.js` | ESM    | React, Next.js, Vite, Webpack |
 | `index.node.mjs`   | ESM    | Node.js with `import`         |
 | `index.node.cjs`   | CJS    | Node.js with `require`        |
+| `countries-lite.js` | ESM   | Country codes, names, translations and neighbours only |
+
+Since 4.2 the package has no runtime dependencies: the YAML and XML formatters are bundled into
+the entry points. See [Lightweight countries entry](/docs/api-reference#lightweight-countries-entry-42).
 
 ## Usage
 

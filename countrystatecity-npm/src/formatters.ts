@@ -1,5 +1,4 @@
-import * as yaml from 'js-yaml';
-import * as convert from 'xml-js';
+import { dump as dumpYaml } from 'js-yaml';
 import { Country, State, City, DataFormat, FormatOptions } from './types.js';
 
 export class DataFormatter {
@@ -53,41 +52,36 @@ export class DataFormatter {
     options: FormatOptions = {}
   ): string {
     const { pretty = true } = options;
+    // Writes the same markup xml-js produced in compact mode (2-space indent when pretty), so
+    // the output is unchanged without the runtime dependency.
+    const newline = pretty ? '\n' : '';
+    const itemIndent = pretty ? '  ' : '';
+    const fieldIndent = pretty ? '    ' : '';
 
-    const xmlObject = {
-      [rootName]: {
-        [itemName]: data.map((item) => {
-          const xmlItem: Record<string, any> = {};
+    const items = data.map((item) => {
+      const fields: string[] = [];
+      for (const key of Object.keys(item)) {
+        const value = item[key];
+        if (value === null || value === undefined) continue;
+        const text = escapeXmlText(
+          typeof value === 'object' ? JSON.stringify(value) : String(value)
+        );
+        fields.push(
+          `${newline}${fieldIndent}${text === '' ? `<${key}/>` : `<${key}>${text}</${key}>`}`
+        );
+      }
+      return fields.length === 0
+        ? `${newline}${itemIndent}<${itemName}/>`
+        : `${newline}${itemIndent}<${itemName}>${fields.join('')}${newline}${itemIndent}</${itemName}>`;
+    });
 
-          Object.keys(item).forEach((key) => {
-            const value = item[key];
-            if (value !== null && value !== undefined) {
-              if (typeof value === 'object') {
-                xmlItem[key] = JSON.stringify(value);
-              } else {
-                xmlItem[key] = value;
-              }
-            }
-          });
-
-          return xmlItem;
-        }),
-      },
-    };
-
-    const options2: convert.Options.JS2XML = {
-      compact: true,
-      ignoreComment: true,
-      spaces: pretty ? 2 : 0,
-    };
-
-    return convert.js2xml(xmlObject, options2);
+    return `<${rootName}>${items.join('')}${newline}</${rootName}>`;
   }
 
   static toYAML<T>(data: T[], options: FormatOptions = {}): string {
     const { pretty = true } = options;
 
-    return yaml.dump(data, {
+    return dumpYaml(data, {
       indent: pretty ? 2 : 1,
       lineWidth: -1,
       noRefs: true,
@@ -126,4 +120,8 @@ export class DataFormatter {
         throw new Error(`Unsupported format: ${format}`);
     }
   }
+}
+
+function escapeXmlText(text: string): string {
+  return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
