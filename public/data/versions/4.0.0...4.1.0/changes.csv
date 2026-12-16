@@ -1,0 +1,7 @@
+publicId,entityType,id,name,countryCode,stateCode,changeTypes,breakingIdentity,changedFields
+csc:country:36,country,36,Burundi,BI,,metadata-changed,false,capital
+csc:country:136,country,136,Isle of Man,IM,,metadata-changed,false,capital
+csc:country:124,country,124,Libya,LY,,metadata-changed,false,capital
+csc:country:146,country,146,Mongolia,MN,,metadata-changed,false,capital
+csc:country:199,country,199,Singapore,SG,,metadata-changed,false,capital
+csc:country:230,country,230,Ukraine,UA,,metadata-changed,false,capital

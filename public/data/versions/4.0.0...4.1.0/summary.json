@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "4.0.0...4.1.0",
+  "fromVersion": "4.0.0",
+  "toVersion": "4.1.0",
+  "fromDataVersion": "sha256:eed59df8224953da3db53ee02356698aaff164ef14eaf463ae149a4b6721a727",
+  "toDataVersion": "sha256:592a1fbc8f9df996465bd5dc2ca572772a177ea24fcfec4b9b7812e258c33144",
+  "generatedAt": "2026-08-08T00:00:00.000Z",
+  "totals": {
+    "total": 6,
+    "breakingIdentity": 0,
+    "changeTypes": {
+      "metadata-changed": 6
+    }
+  },
+  "entities": {
+    "country": {
+      "total": 6,
+      "breakingIdentity": 0,
+      "changeTypes": {
+        "metadata-changed": 6
+      }
+    },
+    "state": {
+      "total": 0,
+      "breakingIdentity": 0,
+      "changeTypes": {}
+    },
+    "city": {
+      "total": 0,
+      "breakingIdentity": 0,
+      "changeTypes": {}
+    },
+    "district": {
+      "total": 0,
+      "breakingIdentity": 0,
+      "changeTypes": {}
+    }
+  },
+  "countries": [
+    {
+      "countryCode": "BI",
+      "total": 1,
+      "breakingIdentity": 0,
+      "changeTypes": {
+        "metadata-changed": 1
+      }
+    },
+    {
+      "countryCode": "IM",
+      "total": 1,
+      "breakingIdentity": 0,
+      "changeTypes": {
+        "metadata-changed": 1
+      }
+    },
+    {
+      "countryCode": "LY",
+      "total": 1,
+      "breakingIdentity": 0,
+      "changeTypes": {
+        "metadata-changed": 1
+      }
+    },
+    {
+      "countryCode": "MN",
+      "total": 1,
+      "breakingIdentity": 0,
+      "changeTypes": {
+        "metadata-changed": 1
+      }
+    },
+    {
+      "countryCode": "SG",
+      "total": 1,
+      "breakingIdentity": 0,
+      "changeTypes": {
+        "metadata-changed": 1
+      }
+    },
+    {
+      "countryCode": "UA",
+      "total": 1,
+      "breakingIdentity": 0,
+      "changeTypes": {
+        "metadata-changed": 1
+      }
+    }
+  ],
+  "schemaChanges": [
+    {
+      "entityType": "country",
+      "addedFields": [
+        "area",
+        "continentCode",
+        "geonameId",
+        "languages",
+        "neighbours",
+        "population",
+        "postalCodeFormat",
+        "postalCodeRegex"
+      ],
+      "removedFields": []
+    },
+    {
+      "entityType": "state",
+      "addedFields": [],
+      "removedFields": []
+    },
+    {
+      "entityType": "city",
+      "addedFields": [],
+      "removedFields": []
+    },
+    {
+      "entityType": "district",
+      "addedFields": [],
+      "removedFields": []
+    }
+  ],
+  "identity": {
+    "breakingChanges": 0,
+    "migratedChanges": 0,
+    "policy": "Removed identities are breaking unless a versioned migration maps the old public id."
+  },
+  "downloads": {
+    "jsonByEntity": [
+      "changes/country.json",
+      "changes/state.json",
+      "changes/city.json",
+      "changes/district.json"
+    ],
+    "jsonByCountry": "countries/{iso2}.json",
+    "csv": "changes.csv"
+  }
+}

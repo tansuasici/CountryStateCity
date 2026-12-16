@@ -157,6 +157,7 @@ CountryStateCity.getCountryById(id: number);
 CountryStateCity.getCountryByIso2(iso2: string);
 CountryStateCity.getCountryByIso3(iso3: string);
 CountryStateCity.searchCountries(query: string);
+CountryStateCity.getNeighbouringCountries(code: string); // land neighbours (4.1)
 CountryStateCity.getCountriesByRegion(region: string);
 CountryStateCity.getCountriesBySubregion(subregion: string);
 CountryStateCity.getCountryTranslation(countryCode, locale);

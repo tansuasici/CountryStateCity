@@ -28,6 +28,10 @@ export const REFERENCE_DATA_FILES = [
   ['contributions/ledger.json', 'data/contributions/ledger.json'],
   ['contributions/metrics.json', 'data/contributions/metrics.json'],
   ['sources/natural-earth-admin1-5.1.1.json', 'data/sources/natural-earth-admin1-5.1.1.json'],
+  [
+    'sources/geonames-countryinfo-2026-12-15.json',
+    'data/sources/geonames-countryinfo-2026-12-15.json',
+  ],
   ['migrations/index.json', 'data/migrations/index.json'],
   ['provenance.json', 'data/provenance.json'],
   ['migrations/city-id-migrations.json', 'data/migrations/city-id-migrations.json'],

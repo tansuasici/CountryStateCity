@@ -50,9 +50,29 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1149361,
+    "continentCode": "AS",
+    "area": 647500,
+    "population": 43844111,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "fa-AF",
+      "ps",
+      "uz-AF",
+      "tk"
+    ],
+    "neighbours": [
+      "TM",
+      "CN",
+      "IR",
+      "TJ",
+      "PK",
+      "UZ"
+    ]
   },
   {
     "id": 2,
@@ -105,9 +125,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 661882,
+    "continentCode": "EU",
+    "area": 1580,
+    "population": 26711,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(?:FI)*(\\d{5})$",
+    "languages": [
+      "sv-AX"
+    ],
+    "neighbours": []
   },
   {
     "id": 3,
@@ -160,9 +190,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 783754,
+    "continentCode": "EU",
+    "area": 28748,
+    "population": 2349580,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "sq",
+      "el"
+    ],
+    "neighbours": [
+      "MK",
+      "GR",
+      "ME",
+      "RS",
+      "XK"
+    ]
   },
   {
     "id": 4,
@@ -215,9 +262,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2589581,
+    "continentCode": "AF",
+    "area": 2381740,
+    "population": 47435312,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "ar-DZ"
+    ],
+    "neighbours": [
+      "NE",
+      "EH",
+      "LY",
+      "MR",
+      "TN",
+      "MA",
+      "ML"
+    ]
   },
   {
     "id": 5,
@@ -228,7 +293,7 @@
     "phoneCode": "+1-684",
     "capital": "Pago Pago",
     "currency": "USD",
-    "currencyName": "US Dollar",
+    "currencyName": "United States dollar",
     "currencySymbol": "$",
     "tld": ".as",
     "native": "American Samoa",
@@ -270,9 +335,21 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 5880801,
+    "continentCode": "OC",
+    "area": 199,
+    "population": 46029,
+    "postalCodeFormat": "#####-####",
+    "postalCodeRegex": "96799",
+    "languages": [
+      "en-AS",
+      "sm",
+      "to"
+    ],
+    "neighbours": []
   },
   {
     "id": 6,
@@ -325,9 +402,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3041565,
+    "continentCode": "EU",
+    "area": 468,
+    "population": 82904,
+    "postalCodeFormat": "AD###",
+    "postalCodeRegex": "^(?:AD)*(\\d{3})$",
+    "languages": [
+      "ca"
+    ],
+    "neighbours": [
+      "ES",
+      "FR"
+    ]
   },
   {
     "id": 7,
@@ -380,9 +470,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3351879,
+    "continentCode": "AF",
+    "area": 1246700,
+    "population": 39040039,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "pt-AO"
+    ],
+    "neighbours": [
+      "CD",
+      "NA",
+      "ZM",
+      "CG"
+    ]
   },
   {
     "id": 8,
@@ -393,7 +498,7 @@
     "phoneCode": "+1-264",
     "capital": "The Valley",
     "currency": "XCD",
-    "currencyName": "East Caribbean dollar",
+    "currencyName": "Eastern Caribbean dollar",
     "currencySymbol": "$",
     "tld": ".ai",
     "native": "Anguilla",
@@ -435,9 +540,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3573511,
+    "continentCode": "NA",
+    "area": 102,
+    "population": 13254,
+    "postalCodeFormat": "AI-####",
+    "postalCodeRegex": "^(?:AI-)*(\\d{4})$",
+    "languages": [
+      "en-AI"
+    ],
+    "neighbours": []
   },
   {
     "id": 9,
@@ -589,9 +704,17 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 6697173,
+    "continentCode": "AN",
+    "area": 14000000,
+    "population": 0,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [],
+    "neighbours": []
   },
   {
     "id": 10,
@@ -644,9 +767,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3576396,
+    "continentCode": "NA",
+    "area": 443,
+    "population": 94209,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en-AG"
+    ],
+    "neighbours": []
   },
   {
     "id": 11,
@@ -820,9 +953,30 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3865483,
+    "continentCode": "SA",
+    "area": 2766890,
+    "population": 45851378,
+    "postalCodeFormat": "@####@@@",
+    "postalCodeRegex": "^[A-Z]?\\d{4}[A-Z]{0,3}$",
+    "languages": [
+      "es-AR",
+      "en",
+      "it",
+      "de",
+      "fr",
+      "gn"
+    ],
+    "neighbours": [
+      "CL",
+      "BO",
+      "UY",
+      "PY",
+      "BR"
+    ]
   },
   {
     "id": 12,
@@ -875,9 +1029,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 174982,
+    "continentCode": "AS",
+    "area": 29800,
+    "population": 3086700,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "hy"
+    ],
+    "neighbours": [
+      "GE",
+      "IR",
+      "AZ",
+      "TR"
+    ]
   },
   {
     "id": 13,
@@ -930,9 +1099,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3577279,
+    "continentCode": "NA",
+    "area": 180,
+    "population": 108785,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "nl-AW",
+      "pap",
+      "es",
+      "en"
+    ],
+    "neighbours": []
   },
   {
     "id": 14,
@@ -1117,9 +1299,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2077456,
+    "continentCode": "OC",
+    "area": 7686850,
+    "population": 27614411,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "en-AU"
+    ],
+    "neighbours": []
   },
   {
     "id": 15,
@@ -1172,9 +1364,31 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2782113,
+    "continentCode": "EU",
+    "area": 83858,
+    "population": 9208163,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "de-AT",
+      "hr",
+      "hu",
+      "sl"
+    ],
+    "neighbours": [
+      "CH",
+      "DE",
+      "HU",
+      "SK",
+      "CZ",
+      "IT",
+      "SI",
+      "LI"
+    ]
   },
   {
     "id": 16,
@@ -1227,9 +1441,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 587116,
+    "continentCode": "AS",
+    "area": 86600,
+    "population": 10246996,
+    "postalCodeFormat": "AZ ####",
+    "postalCodeRegex": "^(?:AZ )*(\\d{4})$",
+    "languages": [
+      "az",
+      "ru",
+      "hy"
+    ],
+    "neighbours": [
+      "GE",
+      "IR",
+      "AM",
+      "TR",
+      "RU"
+    ]
   },
   {
     "id": 17,
@@ -1282,9 +1514,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3572887,
+    "continentCode": "NA",
+    "area": 13940,
+    "population": 403033,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en-BS"
+    ],
+    "neighbours": []
   },
   {
     "id": 18,
@@ -1337,9 +1579,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 290291,
+    "continentCode": "AS",
+    "area": 800,
+    "population": 1600366,
+    "postalCodeFormat": "####|###",
+    "postalCodeRegex": "^(\\d{3}\\d?)$",
+    "languages": [
+      "ar-BH",
+      "en",
+      "fa",
+      "ur"
+    ],
+    "neighbours": []
   },
   {
     "id": 19,
@@ -1392,9 +1647,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1210997,
+    "continentCode": "AS",
+    "area": 144000,
+    "population": 175686899,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "bn-BD",
+      "en"
+    ],
+    "neighbours": [
+      "MM",
+      "IN"
+    ]
   },
   {
     "id": 20,
@@ -1447,9 +1716,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3374084,
+    "continentCode": "NA",
+    "area": 431,
+    "population": 282623,
+    "postalCodeFormat": "BB#####",
+    "postalCodeRegex": "^(?:BB)*(\\d{5})$",
+    "languages": [
+      "en-BB"
+    ],
+    "neighbours": []
   },
   {
     "id": 21,
@@ -1502,9 +1781,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 630336,
+    "continentCode": "EU",
+    "area": 207600,
+    "population": 9085991,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "be",
+      "ru"
+    ],
+    "neighbours": [
+      "PL",
+      "LT",
+      "UA",
+      "RU",
+      "LV"
+    ]
   },
   {
     "id": 22,
@@ -1557,9 +1853,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2802361,
+    "continentCode": "EU",
+    "area": 30510,
+    "population": 11941781,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "nl-BE",
+      "fr-BE",
+      "de-BE"
+    ],
+    "neighbours": [
+      "DE",
+      "NL",
+      "LU",
+      "FR"
+    ]
   },
   {
     "id": 23,
@@ -1612,9 +1925,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3582678,
+    "continentCode": "NA",
+    "area": 22966,
+    "population": 422924,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en-BZ",
+      "es"
+    ],
+    "neighbours": [
+      "GT",
+      "MX"
+    ]
   },
   {
     "id": 24,
@@ -1667,9 +1994,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2395170,
+    "continentCode": "AF",
+    "area": 112620,
+    "population": 14814460,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "fr-BJ"
+    ],
+    "neighbours": [
+      "NE",
+      "TG",
+      "BF",
+      "NG"
+    ]
   },
   {
     "id": 25,
@@ -1722,9 +2064,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3573345,
+    "continentCode": "NA",
+    "area": 53,
+    "population": 64555,
+    "postalCodeFormat": "@@ ##",
+    "postalCodeRegex": "^([A-Z]{2}\\d{2})$",
+    "languages": [
+      "en-BM",
+      "pt"
+    ],
+    "neighbours": []
   },
   {
     "id": 26,
@@ -1777,9 +2130,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1252634,
+    "continentCode": "AS",
+    "area": 38390,
+    "population": 796682,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "dz"
+    ],
+    "neighbours": [
+      "CN",
+      "IN"
+    ]
   },
   {
     "id": 27,
@@ -1832,9 +2198,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3923057,
+    "continentCode": "SA",
+    "area": 1098580,
+    "population": 12581843,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "es-BO",
+      "qu",
+      "ay"
+    ],
+    "neighbours": [
+      "PE",
+      "CL",
+      "PY",
+      "BR",
+      "AR"
+    ]
   },
   {
     "id": 155,
@@ -1887,14 +2271,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [
       "es",
       "hr",
       "ja",
       "nl"
     ],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 7626844,
+    "continentCode": "NA",
+    "area": 328,
+    "population": 18012,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "nl",
+      "pap",
+      "en"
+    ],
+    "neighbours": []
   },
   {
     "id": 28,
@@ -1947,9 +2343,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3277605,
+    "continentCode": "EU",
+    "area": 51129,
+    "population": 3140095,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "bs",
+      "hr-BA",
+      "sr-BA"
+    ],
+    "neighbours": [
+      "HR",
+      "ME",
+      "RS"
+    ]
   },
   {
     "id": 29,
@@ -2002,9 +2414,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 933860,
+    "continentCode": "AF",
+    "area": 600370,
+    "population": 2562122,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en-BW",
+      "tn-BW"
+    ],
+    "neighbours": [
+      "ZW",
+      "ZA",
+      "NA"
+    ]
   },
   {
     "id": 30,
@@ -2015,7 +2442,7 @@
     "phoneCode": "0055",
     "capital": "",
     "currency": "NOK",
-    "currencyName": "Norwegian Krone",
+    "currencyName": "Norwegian krone",
     "currencySymbol": "kr",
     "tld": ".bv",
     "native": "Bouvetøya",
@@ -2057,9 +2484,17 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3371123,
+    "continentCode": "AN",
+    "area": 49,
+    "population": 0,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [],
+    "neighbours": []
   },
   {
     "id": 31,
@@ -2277,9 +2712,33 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3469034,
+    "continentCode": "SA",
+    "area": 8511965,
+    "population": 212812405,
+    "postalCodeFormat": "#####-###",
+    "postalCodeRegex": "^\\d{5}-\\d{3}$",
+    "languages": [
+      "pt-BR",
+      "es",
+      "en",
+      "fr"
+    ],
+    "neighbours": [
+      "SR",
+      "PE",
+      "BO",
+      "UY",
+      "GY",
+      "PY",
+      "GF",
+      "VE",
+      "CO",
+      "AR"
+    ]
   },
   {
     "id": 32,
@@ -2332,9 +2791,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1282588,
+    "continentCode": "AS",
+    "area": 60,
+    "population": 4000,
+    "postalCodeFormat": "BBND 1ZZ",
+    "postalCodeRegex": "BBND 1ZZ",
+    "languages": [
+      "en-IO"
+    ],
+    "neighbours": []
   },
   {
     "id": 33,
@@ -2387,9 +2856,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1820814,
+    "continentCode": "AS",
+    "area": 5770,
+    "population": 466330,
+    "postalCodeFormat": "@@####",
+    "postalCodeRegex": "^([A-Z]{2}\\d{4})$",
+    "languages": [
+      "ms-BN",
+      "en-BN"
+    ],
+    "neighbours": [
+      "MY"
+    ]
   },
   {
     "id": 34,
@@ -2442,9 +2924,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 732800,
+    "continentCode": "EU",
+    "area": 110910,
+    "population": 6433302,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "bg",
+      "tr-BG",
+      "rom"
+    ],
+    "neighbours": [
+      "MK",
+      "GR",
+      "RO",
+      "TR",
+      "RS"
+    ]
   },
   {
     "id": 35,
@@ -2497,9 +2997,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2361809,
+    "continentCode": "AF",
+    "area": 274200,
+    "population": 24074580,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "fr-BF",
+      "mos"
+    ],
+    "neighbours": [
+      "NE",
+      "BJ",
+      "GH",
+      "CI",
+      "TG",
+      "ML"
+    ]
   },
   {
     "id": 36,
@@ -2508,7 +3026,7 @@
     "iso2": "BI",
     "numericCode": "108",
     "phoneCode": "257",
-    "capital": "Bujumbura",
+    "capital": "Gitega",
     "currency": "BIF",
     "currencyName": "Burundian franc",
     "currencySymbol": "FBu",
@@ -2552,9 +3070,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 433561,
+    "continentCode": "AF",
+    "area": 27830,
+    "population": 14390003,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "fr-BI",
+      "rn"
+    ],
+    "neighbours": [
+      "TZ",
+      "CD",
+      "RW"
+    ]
   },
   {
     "id": 37,
@@ -2607,9 +3140,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1831722,
+    "continentCode": "AS",
+    "area": 181040,
+    "population": 17847982,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "km",
+      "fr",
+      "en"
+    ],
+    "neighbours": [
+      "LA",
+      "TH",
+      "VN"
+    ]
   },
   {
     "id": 38,
@@ -2662,9 +3211,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2233387,
+    "continentCode": "AF",
+    "area": 475440,
+    "population": 29879337,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en-CM",
+      "fr-CM"
+    ],
+    "neighbours": [
+      "TD",
+      "CF",
+      "GA",
+      "GQ",
+      "CG",
+      "NG"
+    ]
   },
   {
     "id": 39,
@@ -3014,9 +3581,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 6251999,
+    "continentCode": "NA",
+    "area": 9984670,
+    "population": 41651653,
+    "postalCodeFormat": "@#@ #@#",
+    "postalCodeRegex": "^([ABCEGHJKLMNPRSTVXY]\\d[ABCEGHJKLMNPRSTVWXYZ]) ?(\\d[ABCEGHJKLMNPRSTVWXYZ]\\d)$",
+    "languages": [
+      "en-CA",
+      "fr-CA",
+      "iu"
+    ],
+    "neighbours": [
+      "US"
+    ]
   },
   {
     "id": 40,
@@ -3069,9 +3650,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3374766,
+    "continentCode": "AF",
+    "area": 4033,
+    "population": 527326,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "pt-CV"
+    ],
+    "neighbours": []
   },
   {
     "id": 41,
@@ -3124,9 +3715,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3580718,
+    "continentCode": "NA",
+    "area": 262,
+    "population": 75844,
+    "postalCodeFormat": "KY#-####",
+    "postalCodeRegex": "^KY\\d-\\d{4}$",
+    "languages": [
+      "en-KY"
+    ],
+    "neighbours": []
   },
   {
     "id": 42,
@@ -3179,9 +3780,29 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 239880,
+    "continentCode": "AF",
+    "area": 622984,
+    "population": 5513282,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "fr-CF",
+      "sg",
+      "ln",
+      "kg"
+    ],
+    "neighbours": [
+      "TD",
+      "SD",
+      "CD",
+      "SS",
+      "CM",
+      "CG"
+    ]
   },
   {
     "id": 43,
@@ -3234,9 +3855,28 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2434508,
+    "continentCode": "AF",
+    "area": 1284000,
+    "population": 21003705,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "fr-TD",
+      "ar-TD",
+      "sre"
+    ],
+    "neighbours": [
+      "NE",
+      "LY",
+      "CF",
+      "SD",
+      "CM",
+      "NG"
+    ]
   },
   {
     "id": 44,
@@ -3311,9 +3951,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3895114,
+    "continentCode": "SA",
+    "area": 756950,
+    "population": 19859921,
+    "postalCodeFormat": "#######",
+    "postalCodeRegex": "^(\\d{7})$",
+    "languages": [
+      "es-CL"
+    ],
+    "neighbours": [
+      "PE",
+      "BO",
+      "AR"
+    ]
   },
   {
     "id": 45,
@@ -3377,9 +4031,39 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1814991,
+    "continentCode": "AS",
+    "area": 9596960,
+    "population": 1406585000,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "zh-CN",
+      "yue",
+      "wuu",
+      "dta",
+      "ug",
+      "za"
+    ],
+    "neighbours": [
+      "LA",
+      "BT",
+      "TJ",
+      "KZ",
+      "MN",
+      "AF",
+      "NP",
+      "MM",
+      "KG",
+      "PK",
+      "KP",
+      "RU",
+      "VN",
+      "IN"
+    ]
   },
   {
     "id": 46,
@@ -3432,9 +4116,21 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2078138,
+    "continentCode": "OC",
+    "area": 135,
+    "population": 1500,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "en",
+      "zh",
+      "ms-CX"
+    ],
+    "neighbours": []
   },
   {
     "id": 47,
@@ -3487,9 +4183,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1547376,
+    "continentCode": "AS",
+    "area": 14,
+    "population": 628,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "ms-CC",
+      "en"
+    ],
+    "neighbours": []
   },
   {
     "id": 48,
@@ -3542,9 +4249,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3686110,
+    "continentCode": "SA",
+    "area": 1138910,
+    "population": 53425635,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "es-CO"
+    ],
+    "neighbours": [
+      "EC",
+      "PE",
+      "PA",
+      "BR",
+      "VE"
+    ]
   },
   {
     "id": 49,
@@ -3597,9 +4320,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 921929,
+    "continentCode": "AF",
+    "area": 2170,
+    "population": 882847,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "ar",
+      "fr-KM"
+    ],
+    "neighbours": []
   },
   {
     "id": 50,
@@ -3611,7 +4345,7 @@
     "capital": "Brazzaville",
     "currency": "XAF",
     "currencyName": "Central African CFA franc",
-    "currencySymbol": "FC",
+    "currencySymbol": "FCFA",
     "tld": ".cg",
     "native": "République du Congo",
     "region": "Africa",
@@ -3652,9 +4386,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2260494,
+    "continentCode": "AF",
+    "area": 342000,
+    "population": 6484437,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "fr-CG",
+      "kg",
+      "ln-CG"
+    ],
+    "neighbours": [
+      "CF",
+      "GA",
+      "CD",
+      "CM",
+      "AO"
+    ]
   },
   {
     "id": 52,
@@ -3665,7 +4417,7 @@
     "phoneCode": "682",
     "capital": "Avarua",
     "currency": "NZD",
-    "currencyName": "Cook Islands dollar",
+    "currencyName": "New Zealand dollar",
     "currencySymbol": "$",
     "tld": ".ck",
     "native": "Cook Islands",
@@ -3707,9 +4459,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1899402,
+    "continentCode": "OC",
+    "area": 240,
+    "population": 21388,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en-CK",
+      "mi"
+    ],
+    "neighbours": []
   },
   {
     "id": 53,
@@ -3762,9 +4525,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3624060,
+    "continentCode": "NA",
+    "area": 51100,
+    "population": 5152950,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "es-CR",
+      "en"
+    ],
+    "neighbours": [
+      "PA",
+      "NI"
+    ]
   },
   {
     "id": 54,
@@ -3817,9 +4594,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2287781,
+    "continentCode": "AF",
+    "area": 322460,
+    "population": 32711547,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "fr-CI"
+    ],
+    "neighbours": [
+      "LR",
+      "GH",
+      "GN",
+      "BF",
+      "ML"
+    ]
   },
   {
     "id": 55,
@@ -3872,9 +4665,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3202326,
+    "continentCode": "EU",
+    "area": 56542,
+    "population": 3876200,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(?:HR)*(\\d{5})$",
+    "languages": [
+      "hr-HR",
+      "sr"
+    ],
+    "neighbours": [
+      "HU",
+      "SI",
+      "BA",
+      "ME",
+      "RS"
+    ]
   },
   {
     "id": 56,
@@ -3927,9 +4737,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3562981,
+    "continentCode": "NA",
+    "area": 110860,
+    "population": 10937203,
+    "postalCodeFormat": "CP #####",
+    "postalCodeRegex": "^(?:CP)*(\\d{5})$",
+    "languages": [
+      "es-CU",
+      "pap"
+    ],
+    "neighbours": [
+      "US"
+    ]
   },
   {
     "id": 249,
@@ -3939,9 +4762,9 @@
     "numericCode": "531",
     "phoneCode": "599",
     "capital": "Willemstad",
-    "currency": "ANG",
-    "currencyName": "Netherlands Antillean guilder",
-    "currencySymbol": "ƒ",
+    "currency": "XCG",
+    "currencyName": "Caribbean guilder",
+    "currencySymbol": "Cg",
     "tld": ".cw",
     "native": "Curaçao",
     "region": "Americas",
@@ -3982,13 +4805,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [
       "es",
       "hr",
       "ja"
     ],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 7626836,
+    "continentCode": "NA",
+    "area": 444,
+    "population": 156263,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "nl",
+      "pap"
+    ],
+    "neighbours": []
   },
   {
     "id": 57,
@@ -4052,9 +4886,21 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 146669,
+    "continentCode": "EU",
+    "area": 9250,
+    "population": 1370754,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(?:CY-?)*(\\d{4})$",
+    "languages": [
+      "el-CY",
+      "tr-CY",
+      "en"
+    ],
+    "neighbours": []
   },
   {
     "id": 58,
@@ -4107,9 +4953,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3077311,
+    "continentCode": "EU",
+    "area": 78866,
+    "population": 10886878,
+    "postalCodeFormat": "### ##",
+    "postalCodeRegex": "^\\d{3}\\s?\\d{2}$",
+    "languages": [
+      "cs",
+      "sk"
+    ],
+    "neighbours": [
+      "PL",
+      "DE",
+      "SK",
+      "AT"
+    ]
   },
   {
     "id": 51,
@@ -4173,9 +5035,34 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 203312,
+    "continentCode": "AF",
+    "area": 2345410,
+    "population": 112832473,
+    "postalCodeFormat": "#######",
+    "postalCodeRegex": "^(\\d{7})$",
+    "languages": [
+      "fr-CD",
+      "ln",
+      "ktu",
+      "kg",
+      "sw",
+      "lua"
+    ],
+    "neighbours": [
+      "TZ",
+      "CF",
+      "SS",
+      "RW",
+      "ZM",
+      "BI",
+      "UG",
+      "CG",
+      "AO"
+    ]
   },
   {
     "id": 59,
@@ -4228,9 +5115,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2623032,
+    "continentCode": "EU",
+    "area": 43094,
+    "population": 6009169,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "da-DK",
+      "en",
+      "fo",
+      "de-DK"
+    ],
+    "neighbours": [
+      "DE"
+    ]
   },
   {
     "id": 60,
@@ -4283,9 +5185,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 223816,
+    "continentCode": "AF",
+    "area": 23000,
+    "population": 1184076,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "fr-DJ",
+      "ar",
+      "so-DJ",
+      "aa"
+    ],
+    "neighbours": [
+      "ER",
+      "ET",
+      "SO"
+    ]
   },
   {
     "id": 61,
@@ -4338,9 +5257,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3575830,
+    "continentCode": "NA",
+    "area": 754,
+    "population": 65871,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en-DM"
+    ],
+    "neighbours": []
   },
   {
     "id": 62,
@@ -4393,9 +5322,21 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3508796,
+    "continentCode": "NA",
+    "area": 48730,
+    "population": 11520487,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "es-DO"
+    ],
+    "neighbours": [
+      "HT"
+    ]
   },
   {
     "id": 63,
@@ -4448,9 +5389,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1966436,
+    "continentCode": "OC",
+    "area": 15007,
+    "population": 1418517,
+    "postalCodeFormat": "TL#####",
+    "postalCodeRegex": "^(?:TL)*(\\d{5})$",
+    "languages": [
+      "tet",
+      "pt-TL",
+      "id",
+      "en"
+    ],
+    "neighbours": [
+      "ID"
+    ]
   },
   {
     "id": 64,
@@ -4514,9 +5470,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3658394,
+    "continentCode": "SA",
+    "area": 256370,
+    "population": 18289896,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "es-EC"
+    ],
+    "neighbours": [
+      "PE",
+      "CO"
+    ]
   },
   {
     "id": 65,
@@ -4569,9 +5538,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 357994,
+    "continentCode": "AF",
+    "area": 1001450,
+    "population": 118365995,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "ar-EG",
+      "en",
+      "fr"
+    ],
+    "neighbours": [
+      "LY",
+      "SD",
+      "IL",
+      "PS"
+    ]
   },
   {
     "id": 66,
@@ -4624,9 +5610,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3585968,
+    "continentCode": "NA",
+    "area": 21040,
+    "population": 6365503,
+    "postalCodeFormat": "CP ####",
+    "postalCodeRegex": "^(?:CP)*(\\d{4})$",
+    "languages": [
+      "es-SV"
+    ],
+    "neighbours": [
+      "GT",
+      "HN"
+    ]
   },
   {
     "id": 67,
@@ -4679,9 +5678,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2309096,
+    "continentCode": "AF",
+    "area": 28051,
+    "population": 1938431,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "es-GQ",
+      "fr",
+      "pt"
+    ],
+    "neighbours": [
+      "GA",
+      "CM"
+    ]
   },
   {
     "id": 68,
@@ -4734,9 +5748,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 338010,
+    "continentCode": "AF",
+    "area": 121320,
+    "population": 3607003,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "aa-ER",
+      "ar",
+      "tig",
+      "kun",
+      "ti-ER"
+    ],
+    "neighbours": [
+      "ET",
+      "SD",
+      "DJ"
+    ]
   },
   {
     "id": 69,
@@ -4789,9 +5821,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 453733,
+    "continentCode": "EU",
+    "area": 45226,
+    "population": 1366475,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "et",
+      "ru"
+    ],
+    "neighbours": [
+      "RU",
+      "LV"
+    ]
   },
   {
     "id": 70,
@@ -4844,9 +5890,31 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 337996,
+    "continentCode": "AF",
+    "area": 1127127,
+    "population": 135472051,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "am",
+      "en-ET",
+      "om-ET",
+      "ti-ET",
+      "so-ET",
+      "sid"
+    ],
+    "neighbours": [
+      "ER",
+      "KE",
+      "SD",
+      "SS",
+      "SO",
+      "DJ"
+    ]
   },
   {
     "id": 71,
@@ -4899,9 +5967,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3474414,
+    "continentCode": "SA",
+    "area": 12173,
+    "population": 2638,
+    "postalCodeFormat": "FIQQ 1ZZ",
+    "postalCodeRegex": "FIQQ 1ZZ",
+    "languages": [
+      "en-FK"
+    ],
+    "neighbours": []
   },
   {
     "id": 72,
@@ -4954,9 +6032,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2622320,
+    "continentCode": "EU",
+    "area": 1399,
+    "population": 54900,
+    "postalCodeFormat": "###",
+    "postalCodeRegex": "^(?:FO)*(\\d{3})$",
+    "languages": [
+      "fo",
+      "da-FO"
+    ],
+    "neighbours": []
   },
   {
     "id": 73,
@@ -5009,9 +6098,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2205218,
+    "continentCode": "OC",
+    "area": 18270,
+    "population": 933154,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en-FJ",
+      "fj"
+    ],
+    "neighbours": []
   },
   {
     "id": 74,
@@ -5064,9 +6164,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 660013,
+    "continentCode": "EU",
+    "area": 337030,
+    "population": 5646436,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(?:FI)*(\\d{5})$",
+    "languages": [
+      "fi-FI",
+      "sv-FI",
+      "smn"
+    ],
+    "neighbours": [
+      "NO",
+      "RU",
+      "SE"
+    ]
   },
   {
     "id": 75,
@@ -5119,9 +6235,34 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3017382,
+    "continentCode": "EU",
+    "area": 547030,
+    "population": 68720337,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "fr-FR",
+      "frp",
+      "br",
+      "co",
+      "ca",
+      "eu",
+      "oc"
+    ],
+    "neighbours": [
+      "CH",
+      "DE",
+      "BE",
+      "LU",
+      "IT",
+      "AD",
+      "MC",
+      "ES"
+    ]
   },
   {
     "id": 76,
@@ -5174,9 +6315,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3381670,
+    "continentCode": "SA",
+    "area": 91000,
+    "population": 195506,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^((97|98)3\\d{2})$",
+    "languages": [
+      "fr-GF"
+    ],
+    "neighbours": [
+      "SR",
+      "BR"
+    ]
   },
   {
     "id": 77,
@@ -5251,9 +6405,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 4030656,
+    "continentCode": "OC",
+    "area": 4167,
+    "population": 282465,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^((97|98)7\\d{2})$",
+    "languages": [
+      "fr-PF",
+      "ty"
+    ],
+    "neighbours": []
   },
   {
     "id": 78,
@@ -5306,9 +6471,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1546748,
+    "continentCode": "AN",
+    "area": 7829,
+    "population": 140,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "fr"
+    ],
+    "neighbours": []
   },
   {
     "id": 79,
@@ -5361,9 +6536,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2400553,
+    "continentCode": "AF",
+    "area": 267667,
+    "population": 2593130,
+    "postalCodeFormat": "##",
+    "postalCodeRegex": "^(\\d{2})$",
+    "languages": [
+      "fr-GA"
+    ],
+    "neighbours": [
+      "CM",
+      "GQ",
+      "CG"
+    ]
   },
   {
     "id": 80,
@@ -5416,9 +6605,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2413451,
+    "continentCode": "AF",
+    "area": 11300,
+    "population": 2822093,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en-GM",
+      "mnk",
+      "wof",
+      "wo",
+      "ff"
+    ],
+    "neighbours": [
+      "SN"
+    ]
   },
   {
     "id": 81,
@@ -5471,9 +6676,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 614540,
+    "continentCode": "AS",
+    "area": 69700,
+    "population": 3935766,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "ka",
+      "ru",
+      "hy",
+      "az"
+    ],
+    "neighbours": [
+      "AM",
+      "AZ",
+      "TR",
+      "RU"
+    ]
   },
   {
     "id": 82,
@@ -5537,9 +6760,29 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2921044,
+    "continentCode": "EU",
+    "area": 357021,
+    "population": 83491249,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "de"
+    ],
+    "neighbours": [
+      "CH",
+      "PL",
+      "NL",
+      "DK",
+      "BE",
+      "CZ",
+      "LU",
+      "FR",
+      "AT"
+    ]
   },
   {
     "id": 83,
@@ -5592,9 +6835,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2300660,
+    "continentCode": "AF",
+    "area": 239460,
+    "population": 35064272,
+    "postalCodeFormat": "@@-###-####|@@-###",
+    "postalCodeRegex": "^([A-Z]{2}-\\d{3}(?:-\\d{4})?)$",
+    "languages": [
+      "en-GH",
+      "ak",
+      "ee",
+      "tw"
+    ],
+    "neighbours": [
+      "CI",
+      "TG",
+      "BF"
+    ]
   },
   {
     "id": 84,
@@ -5647,9 +6907,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2411586,
+    "continentCode": "EU",
+    "area": 6.5,
+    "population": 40126,
+    "postalCodeFormat": "GX11 1AA",
+    "postalCodeRegex": "GX11 1AA",
+    "languages": [
+      "en-GI",
+      "es",
+      "it",
+      "pt"
+    ],
+    "neighbours": [
+      "ES"
+    ]
   },
   {
     "id": 85,
@@ -5702,9 +6977,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 390903,
+    "continentCode": "EU",
+    "area": 131940,
+    "population": 10413962,
+    "postalCodeFormat": "### ##",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "el-GR",
+      "en",
+      "fr"
+    ],
+    "neighbours": [
+      "AL",
+      "MK",
+      "TR",
+      "BG"
+    ]
   },
   {
     "id": 86,
@@ -5790,9 +7082,21 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3425505,
+    "continentCode": "NA",
+    "area": 2166086,
+    "population": 56831,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "kl",
+      "da-GL",
+      "en"
+    ],
+    "neighbours": []
   },
   {
     "id": 87,
@@ -5845,9 +7149,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3580239,
+    "continentCode": "NA",
+    "area": 344,
+    "population": 117303,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en-GD"
+    ],
+    "neighbours": []
   },
   {
     "id": 88,
@@ -5900,9 +7214,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3579143,
+    "continentCode": "NA",
+    "area": 1780,
+    "population": 443000,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^((97|98)\\d{3})$",
+    "languages": [
+      "fr-GP"
+    ],
+    "neighbours": []
   },
   {
     "id": 89,
@@ -5913,7 +7237,7 @@
     "phoneCode": "+1-671",
     "capital": "Hagatna",
     "currency": "USD",
-    "currencyName": "US Dollar",
+    "currencyName": "United States dollar",
     "currencySymbol": "$",
     "tld": ".gu",
     "native": "Guam",
@@ -5955,9 +7279,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 4043988,
+    "continentCode": "OC",
+    "area": 549,
+    "population": 168999,
+    "postalCodeFormat": "969##",
+    "postalCodeRegex": "^(969\\d{2})$",
+    "languages": [
+      "en-GU",
+      "ch-GU"
+    ],
+    "neighbours": []
   },
   {
     "id": 90,
@@ -6010,9 +7345,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3595528,
+    "continentCode": "NA",
+    "area": 108890,
+    "population": 18687881,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "es-GT"
+    ],
+    "neighbours": [
+      "MX",
+      "HN",
+      "BZ",
+      "SV"
+    ]
   },
   {
     "id": 91,
@@ -6065,9 +7415,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3042362,
+    "continentCode": "EU",
+    "area": 78,
+    "population": 65228,
+    "postalCodeFormat": "@# #@@|@## #@@|@@# #@@|@@## #@@|@#@ #@@|@@#@ #@@|GIR0AA",
+    "postalCodeRegex": "^((?:(?:[A-PR-UWYZ][A-HK-Y]\\d[ABEHMNPRV-Y0-9]|[A-PR-UWYZ]\\d[A-HJKPS-UW0-9])\\s\\d[ABD-HJLNP-UW-Z]{2})|GIR\\s?0AA)$",
+    "languages": [
+      "en",
+      "nrf"
+    ],
+    "neighbours": []
   },
   {
     "id": 92,
@@ -6120,9 +7481,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2420477,
+    "continentCode": "AF",
+    "area": 245857,
+    "population": 15099727,
+    "postalCodeFormat": "###",
+    "postalCodeRegex": "^(\\d{3})$",
+    "languages": [
+      "fr-GN"
+    ],
+    "neighbours": [
+      "LR",
+      "SN",
+      "SL",
+      "CI",
+      "GW",
+      "ML"
+    ]
   },
   {
     "id": 93,
@@ -6175,9 +7553,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2372248,
+    "continentCode": "AF",
+    "area": 36120,
+    "population": 2249515,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "pt-GW",
+      "pov"
+    ],
+    "neighbours": [
+      "SN",
+      "GN"
+    ]
   },
   {
     "id": 94,
@@ -6230,9 +7622,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3378535,
+    "continentCode": "SA",
+    "area": 214970,
+    "population": 835986,
+    "postalCodeFormat": "#######",
+    "postalCodeRegex": "^(\\d{7})$",
+    "languages": [
+      "en-GY"
+    ],
+    "neighbours": [
+      "SR",
+      "BR",
+      "VE"
+    ]
   },
   {
     "id": 95,
@@ -6285,9 +7691,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3723988,
+    "continentCode": "NA",
+    "area": 27750,
+    "population": 11906095,
+    "postalCodeFormat": "HT####",
+    "postalCodeRegex": "^(?:HT)*(\\d{4})$",
+    "languages": [
+      "ht",
+      "fr-HT"
+    ],
+    "neighbours": [
+      "DO"
+    ]
   },
   {
     "id": 96,
@@ -6340,9 +7759,17 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1547314,
+    "continentCode": "AN",
+    "area": 412,
+    "population": 0,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [],
+    "neighbours": []
   },
   {
     "id": 97,
@@ -6395,9 +7822,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3608932,
+    "continentCode": "NA",
+    "area": 112090,
+    "population": 11005850,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "es-HN",
+      "cab",
+      "miq"
+    ],
+    "neighbours": [
+      "GT",
+      "NI",
+      "SV"
+    ]
   },
   {
     "id": 98,
@@ -6450,9 +7893,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1819730,
+    "continentCode": "AS",
+    "area": 1092,
+    "population": 7498900,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "zh-HK",
+      "yue",
+      "zh",
+      "en"
+    ],
+    "neighbours": []
   },
   {
     "id": 99,
@@ -6505,9 +7961,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 719819,
+    "continentCode": "EU",
+    "area": 93030,
+    "population": 9514251,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "hu-HU"
+    ],
+    "neighbours": [
+      "SK",
+      "SI",
+      "RO",
+      "UA",
+      "HR",
+      "AT",
+      "RS"
+    ]
   },
   {
     "id": 100,
@@ -6560,9 +8034,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2629691,
+    "continentCode": "EU",
+    "area": 103000,
+    "population": 392404,
+    "postalCodeFormat": "###",
+    "postalCodeRegex": "^(\\d{3})$",
+    "languages": [
+      "is",
+      "en",
+      "de",
+      "da",
+      "sv",
+      "no"
+    ],
+    "neighbours": []
   },
   {
     "id": 101,
@@ -6615,9 +8104,51 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1269750,
+    "continentCode": "AS",
+    "area": 3287590,
+    "population": 1463865525,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "en-IN",
+      "hi",
+      "bn",
+      "te",
+      "mr",
+      "ta",
+      "ur",
+      "gu",
+      "kn",
+      "ml",
+      "or",
+      "pa",
+      "as",
+      "bh",
+      "sat",
+      "ks",
+      "ne",
+      "sd",
+      "kok",
+      "doi",
+      "mni",
+      "sit",
+      "sa",
+      "fr",
+      "lus",
+      "inc"
+    ],
+    "neighbours": [
+      "CN",
+      "NP",
+      "MM",
+      "BT",
+      "PK",
+      "BD"
+    ]
   },
   {
     "id": 102,
@@ -6703,9 +8234,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1643084,
+    "continentCode": "AS",
+    "area": 1919440,
+    "population": 285721236,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "id",
+      "en",
+      "nl",
+      "jv"
+    ],
+    "neighbours": [
+      "PG",
+      "TL",
+      "MY"
+    ]
   },
   {
     "id": 103,
@@ -6758,11 +8306,30 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [
       "it"
     ],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 130758,
+    "continentCode": "AS",
+    "area": 1648000,
+    "population": 92417681,
+    "postalCodeFormat": "##########",
+    "postalCodeRegex": "^(\\d{10})$",
+    "languages": [
+      "fa-IR",
+      "ku"
+    ],
+    "neighbours": [
+      "TM",
+      "AF",
+      "IQ",
+      "AM",
+      "PK",
+      "AZ",
+      "TR"
+    ]
   },
   {
     "id": 104,
@@ -6815,9 +8382,28 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 99237,
+    "continentCode": "AS",
+    "area": 437072,
+    "population": 47020774,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "ar-IQ",
+      "ku",
+      "hy"
+    ],
+    "neighbours": [
+      "SY",
+      "SA",
+      "IR",
+      "JO",
+      "TR",
+      "KW"
+    ]
   },
   {
     "id": 105,
@@ -6870,9 +8456,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2963597,
+    "continentCode": "EU",
+    "area": 70280,
+    "population": 5484367,
+    "postalCodeFormat": "@@@ @@@@",
+    "postalCodeRegex": "^(D6W|[AC-FHKNPRTV-Y][0-9]{2})\\s?([AC-FHKNPRTV-Y0-9]{4})",
+    "languages": [
+      "en-IE",
+      "ga-IE"
+    ],
+    "neighbours": [
+      "GB"
+    ]
   },
   {
     "id": 106,
@@ -6925,9 +8524,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 294640,
+    "continentCode": "AS",
+    "area": 20770,
+    "population": 10122800,
+    "postalCodeFormat": "#######",
+    "postalCodeRegex": "^(\\d{7}|\\d{5})$",
+    "languages": [
+      "he",
+      "ar-IL",
+      "en-IL"
+    ],
+    "neighbours": [
+      "SY",
+      "JO",
+      "LB",
+      "EG",
+      "PS"
+    ]
   },
   {
     "id": 107,
@@ -6980,9 +8597,32 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3175395,
+    "continentCode": "EU",
+    "area": 301230,
+    "population": 58915656,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "it-IT",
+      "de-IT",
+      "fr-IT",
+      "sc",
+      "ca",
+      "co",
+      "sl"
+    ],
+    "neighbours": [
+      "CH",
+      "VA",
+      "SI",
+      "SM",
+      "FR",
+      "AT"
+    ]
   },
   {
     "id": 108,
@@ -7035,9 +8675,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3489940,
+    "continentCode": "NA",
+    "area": 10991,
+    "population": 2837077,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en-JM"
+    ],
+    "neighbours": []
   },
   {
     "id": 109,
@@ -7090,9 +8740,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1861060,
+    "continentCode": "AS",
+    "area": 377835,
+    "population": 123366734,
+    "postalCodeFormat": "###-####",
+    "postalCodeRegex": "^\\d{3}-\\d{4}$",
+    "languages": [
+      "ja"
+    ],
+    "neighbours": []
   },
   {
     "id": 110,
@@ -7145,9 +8805,21 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3042142,
+    "continentCode": "EU",
+    "area": 116,
+    "population": 90812,
+    "postalCodeFormat": "@# #@@|@## #@@|@@# #@@|@@## #@@|@#@ #@@|@@#@ #@@|GIR0AA",
+    "postalCodeRegex": "^((?:(?:[A-PR-UWYZ][A-HK-Y]\\d[ABEHMNPRV-Y0-9]|[A-PR-UWYZ]\\d[A-HJKPS-UW0-9])\\s\\d[ABD-HJLNP-UW-Z]{2})|GIR\\s?0AA)$",
+    "languages": [
+      "en",
+      "fr",
+      "nrf"
+    ],
+    "neighbours": []
   },
   {
     "id": 111,
@@ -7200,9 +8872,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 248816,
+    "continentCode": "AS",
+    "area": 92300,
+    "population": 11520684,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "ar-JO",
+      "en"
+    ],
+    "neighbours": [
+      "SY",
+      "SA",
+      "IQ",
+      "IL",
+      "PS"
+    ]
   },
   {
     "id": 112,
@@ -7321,9 +9010,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1522867,
+    "continentCode": "AS",
+    "area": 2717300,
+    "population": 20843754,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "kk",
+      "ru"
+    ],
+    "neighbours": [
+      "TM",
+      "CN",
+      "KG",
+      "UZ",
+      "RU"
+    ]
   },
   {
     "id": 113,
@@ -7376,9 +9082,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 192950,
+    "continentCode": "AF",
+    "area": 582650,
+    "population": 57532493,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "en-KE",
+      "sw-KE"
+    ],
+    "neighbours": [
+      "ET",
+      "TZ",
+      "SS",
+      "SO",
+      "UG"
+    ]
   },
   {
     "id": 114,
@@ -7453,9 +9176,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 4030945,
+    "continentCode": "OC",
+    "area": 811,
+    "population": 136488,
+    "postalCodeFormat": "@@####",
+    "postalCodeRegex": "^([A-Z]{2}\\d{4})$",
+    "languages": [
+      "en-KI",
+      "gil"
+    ],
+    "neighbours": []
   },
   {
     "id": 248,
@@ -7508,7 +9242,7 @@
     "codeAuthority": "CountryStateCity user-assigned",
     "codeStatus": "user-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [
       "de",
       "es",
@@ -7521,7 +9255,23 @@
       "pt",
       "pt-BR"
     ],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 831053,
+    "continentCode": "EU",
+    "area": 10908,
+    "population": 1576876,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "sq",
+      "sr"
+    ],
+    "neighbours": [
+      "RS",
+      "AL",
+      "MK",
+      "ME"
+    ]
   },
   {
     "id": 117,
@@ -7574,9 +9324,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 285570,
+    "continentCode": "AS",
+    "area": 17820,
+    "population": 4865298,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "ar-KW",
+      "en"
+    ],
+    "neighbours": [
+      "SA",
+      "IQ"
+    ]
   },
   {
     "id": 118,
@@ -7629,9 +9393,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1527747,
+    "continentCode": "AS",
+    "area": 198500,
+    "population": 7343064,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "ky",
+      "uz",
+      "ru"
+    ],
+    "neighbours": [
+      "CN",
+      "TJ",
+      "UZ",
+      "KZ"
+    ]
   },
   {
     "id": 119,
@@ -7684,9 +9465,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1655842,
+    "continentCode": "AS",
+    "area": 236800,
+    "population": 7873046,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "lo",
+      "fr",
+      "en"
+    ],
+    "neighbours": [
+      "CN",
+      "MM",
+      "KH",
+      "TH",
+      "VN"
+    ]
   },
   {
     "id": 120,
@@ -7739,9 +9538,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 458258,
+    "continentCode": "EU",
+    "area": 64589,
+    "population": 1847785,
+    "postalCodeFormat": "LV-####",
+    "postalCodeRegex": "^(?:LV)*(\\d{4})$",
+    "languages": [
+      "lv",
+      "ru",
+      "lt"
+    ],
+    "neighbours": [
+      "LT",
+      "EE",
+      "BY",
+      "RU"
+    ]
   },
   {
     "id": 121,
@@ -7794,9 +9610,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 272103,
+    "continentCode": "AS",
+    "area": 10400,
+    "population": 5849421,
+    "postalCodeFormat": "#### ####|####",
+    "postalCodeRegex": "^(\\d{4}(\\d{4})?)$",
+    "languages": [
+      "ar-LB",
+      "fr-LB",
+      "en",
+      "hy"
+    ],
+    "neighbours": [
+      "SY",
+      "IL"
+    ]
   },
   {
     "id": 122,
@@ -7849,9 +9681,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 932692,
+    "continentCode": "AF",
+    "area": 30355,
+    "population": 2363325,
+    "postalCodeFormat": "###",
+    "postalCodeRegex": "^(\\d{3})$",
+    "languages": [
+      "en-LS",
+      "st",
+      "zu",
+      "xh"
+    ],
+    "neighbours": [
+      "ZA"
+    ]
   },
   {
     "id": 123,
@@ -7904,9 +9751,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2275384,
+    "continentCode": "AF",
+    "area": 111370,
+    "population": 5731206,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "en-LR"
+    ],
+    "neighbours": [
+      "SL",
+      "CI",
+      "GN"
+    ]
   },
   {
     "id": 124,
@@ -7915,7 +9776,7 @@
     "iso2": "LY",
     "numericCode": "434",
     "phoneCode": "218",
-    "capital": "Tripolis",
+    "capital": "Tripoli",
     "currency": "LYD",
     "currencyName": "Libyan dinar",
     "currencySymbol": "د.ل",
@@ -7959,9 +9820,28 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2215636,
+    "continentCode": "AF",
+    "area": 1759540,
+    "population": 7458555,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "ar-LY",
+      "it",
+      "en"
+    ],
+    "neighbours": [
+      "TD",
+      "NE",
+      "DZ",
+      "SD",
+      "TN",
+      "EG"
+    ]
   },
   {
     "id": 125,
@@ -8014,9 +9894,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3042058,
+    "continentCode": "EU",
+    "area": 160,
+    "population": 41024,
+    "postalCodeFormat": "94##",
+    "postalCodeRegex": "^((94\\d{2}))$",
+    "languages": [
+      "de-LI"
+    ],
+    "neighbours": [
+      "CH",
+      "AT"
+    ]
   },
   {
     "id": 126,
@@ -8069,9 +9962,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 597427,
+    "continentCode": "EU",
+    "area": 65200,
+    "population": 2888774,
+    "postalCodeFormat": "LT-#####",
+    "postalCodeRegex": "^(?:LT)*(\\d{5})$",
+    "languages": [
+      "lt",
+      "ru",
+      "pl"
+    ],
+    "neighbours": [
+      "PL",
+      "BY",
+      "RU",
+      "LV"
+    ]
   },
   {
     "id": 127,
@@ -8124,9 +10034,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2960313,
+    "continentCode": "EU",
+    "area": 2586,
+    "population": 686970,
+    "postalCodeFormat": "L-####",
+    "postalCodeRegex": "^(?:L-)?\\d{4}$",
+    "languages": [
+      "lb",
+      "de-LU",
+      "fr-LU"
+    ],
+    "neighbours": [
+      "DE",
+      "BE",
+      "FR"
+    ]
   },
   {
     "id": 128,
@@ -8179,9 +10105,21 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1821275,
+    "continentCode": "AS",
+    "area": 33,
+    "population": 685900,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "zh",
+      "zh-MO",
+      "pt"
+    ],
+    "neighbours": []
   },
   {
     "id": 129,
@@ -8234,9 +10172,29 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 718075,
+    "continentCode": "EU",
+    "area": 25333,
+    "population": 1820909,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "mk",
+      "sq",
+      "tr",
+      "rmm",
+      "sr"
+    ],
+    "neighbours": [
+      "AL",
+      "GR",
+      "BG",
+      "RS",
+      "XK"
+    ]
   },
   {
     "id": 130,
@@ -8289,9 +10247,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1062947,
+    "continentCode": "AF",
+    "area": 587040,
+    "population": 32740678,
+    "postalCodeFormat": "###",
+    "postalCodeRegex": "^(\\d{3})$",
+    "languages": [
+      "fr-MG",
+      "mg"
+    ],
+    "neighbours": []
   },
   {
     "id": 131,
@@ -8344,9 +10313,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 927384,
+    "continentCode": "AF",
+    "area": 118480,
+    "population": 22216120,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "ny",
+      "yao",
+      "tum",
+      "swk"
+    ],
+    "neighbours": [
+      "TZ",
+      "MZ",
+      "ZM"
+    ]
   },
   {
     "id": 132,
@@ -8410,9 +10396,30 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1733045,
+    "continentCode": "AS",
+    "area": 329750,
+    "population": 35977838,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "ms-MY",
+      "en",
+      "zh",
+      "ta",
+      "te",
+      "ml",
+      "pa",
+      "th"
+    ],
+    "neighbours": [
+      "BN",
+      "TH",
+      "ID"
+    ]
   },
   {
     "id": 133,
@@ -8465,9 +10472,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1282028,
+    "continentCode": "AS",
+    "area": 300,
+    "population": 529676,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "dv",
+      "en"
+    ],
+    "neighbours": []
   },
   {
     "id": 134,
@@ -8520,9 +10538,28 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2453866,
+    "continentCode": "AF",
+    "area": 1240000,
+    "population": 25198821,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "fr-ML",
+      "bm"
+    ],
+    "neighbours": [
+      "SN",
+      "NE",
+      "DZ",
+      "CI",
+      "GN",
+      "MR",
+      "BF"
+    ]
   },
   {
     "id": 135,
@@ -8575,9 +10612,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2562770,
+    "continentCode": "EU",
+    "area": 316,
+    "population": 579704,
+    "postalCodeFormat": "@@@ ####",
+    "postalCodeRegex": "^[A-Z]{3}\\s?\\d{4}$",
+    "languages": [
+      "mt",
+      "en-MT"
+    ],
+    "neighbours": []
   },
   {
     "id": 136,
@@ -8586,7 +10634,7 @@
     "iso2": "IM",
     "numericCode": "833",
     "phoneCode": "+44-1624",
-    "capital": "Douglas, Isle of Man",
+    "capital": "Douglas",
     "currency": "GBP",
     "currencyName": "British pound",
     "currencySymbol": "£",
@@ -8630,9 +10678,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3042225,
+    "continentCode": "EU",
+    "area": 572,
+    "population": 84118,
+    "postalCodeFormat": "@# #@@|@## #@@|@@# #@@|@@## #@@|@#@ #@@|@@#@ #@@|GIR0AA",
+    "postalCodeRegex": "^((?:(?:[A-PR-UWYZ][A-HK-Y]\\d[ABEHMNPRV-Y0-9]|[A-PR-UWYZ]\\d[A-HJKPS-UW0-9])\\s\\d[ABD-HJLNP-UW-Z]{2})|GIR\\s?0AA)$",
+    "languages": [
+      "en",
+      "gv"
+    ],
+    "neighbours": []
   },
   {
     "id": 137,
@@ -8696,9 +10755,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2080185,
+    "continentCode": "OC",
+    "area": 181.3,
+    "population": 36282,
+    "postalCodeFormat": "#####-####",
+    "postalCodeRegex": "^969\\d{2}(-\\d{4})$",
+    "languages": [
+      "mh",
+      "en-MH"
+    ],
+    "neighbours": []
   },
   {
     "id": 138,
@@ -8751,9 +10821,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3570311,
+    "continentCode": "NA",
+    "area": 1100,
+    "population": 432900,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "fr-MQ"
+    ],
+    "neighbours": []
   },
   {
     "id": 139,
@@ -8806,9 +10886,29 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2378080,
+    "continentCode": "AF",
+    "area": 1030700,
+    "population": 5315065,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "ar-MR",
+      "fuc",
+      "snk",
+      "fr",
+      "mey",
+      "wo"
+    ],
+    "neighbours": [
+      "SN",
+      "DZ",
+      "EH",
+      "ML"
+    ]
   },
   {
     "id": 140,
@@ -8861,9 +10961,21 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 934292,
+    "continentCode": "AF",
+    "area": 2040,
+    "population": 1243741,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "en-MU",
+      "bho",
+      "fr"
+    ],
+    "neighbours": []
   },
   {
     "id": 141,
@@ -8916,9 +11028,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1024031,
+    "continentCode": "AF",
+    "area": 374,
+    "population": 279471,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "fr-YT"
+    ],
+    "neighbours": []
   },
   {
     "id": 142,
@@ -9081,9 +11203,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3996063,
+    "continentCode": "NA",
+    "area": 1972550,
+    "population": 131946900,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "es-MX"
+    ],
+    "neighbours": [
+      "GT",
+      "US",
+      "BZ"
+    ]
   },
   {
     "id": 143,
@@ -9158,9 +11294,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2081918,
+    "continentCode": "OC",
+    "area": 702,
+    "population": 113683,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "en-FM",
+      "chk",
+      "pon",
+      "yap",
+      "kos",
+      "uli",
+      "woe",
+      "nkr",
+      "kpg"
+    ],
+    "neighbours": []
   },
   {
     "id": 144,
@@ -9213,9 +11367,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 617790,
+    "continentCode": "EU",
+    "area": 33843,
+    "population": 2360527,
+    "postalCodeFormat": "MD-####",
+    "postalCodeRegex": "^MD-\\d{4}$",
+    "languages": [
+      "ro",
+      "ru",
+      "gag",
+      "tr"
+    ],
+    "neighbours": [
+      "RO",
+      "UA"
+    ]
   },
   {
     "id": 145,
@@ -9268,9 +11438,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2993457,
+    "continentCode": "EU",
+    "area": 1.95,
+    "population": 38341,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "fr-MC",
+      "en",
+      "it"
+    ],
+    "neighbours": [
+      "FR"
+    ]
   },
   {
     "id": 146,
@@ -9279,7 +11463,7 @@
     "iso2": "MN",
     "numericCode": "496",
     "phoneCode": "976",
-    "capital": "Ulan Bator",
+    "capital": "Ulaanbaatar",
     "currency": "MNT",
     "currencyName": "Mongolian tögrög",
     "currencySymbol": "₮",
@@ -9345,9 +11529,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2029969,
+    "continentCode": "AS",
+    "area": 1565000,
+    "population": 3568978,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "mn",
+      "ru"
+    ],
+    "neighbours": [
+      "CN",
+      "RU"
+    ]
   },
   {
     "id": 147,
@@ -9400,9 +11598,30 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3194884,
+    "continentCode": "EU",
+    "area": 14026,
+    "population": 623129,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "sr",
+      "hu",
+      "bs",
+      "sq",
+      "hr",
+      "rom"
+    ],
+    "neighbours": [
+      "AL",
+      "HR",
+      "BA",
+      "RS",
+      "XK"
+    ]
   },
   {
     "id": 148,
@@ -9455,9 +11674,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3578097,
+    "continentCode": "NA",
+    "area": 102,
+    "population": 9341,
+    "postalCodeFormat": "MSR####",
+    "postalCodeRegex": "^(?:MSR)*(\\d{4})$",
+    "languages": [
+      "en-MS"
+    ],
+    "neighbours": []
   },
   {
     "id": 149,
@@ -9510,9 +11739,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2542007,
+    "continentCode": "AF",
+    "area": 446550,
+    "population": 38430770,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "ar-MA",
+      "ber",
+      "fr"
+    ],
+    "neighbours": [
+      "DZ",
+      "EH",
+      "ES"
+    ]
   },
   {
     "id": 150,
@@ -9565,9 +11810,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1036973,
+    "continentCode": "AF",
+    "area": 801590,
+    "population": 35631653,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "pt-MZ",
+      "vmw"
+    ],
+    "neighbours": [
+      "ZW",
+      "TZ",
+      "SZ",
+      "ZA",
+      "ZM",
+      "MW"
+    ]
   },
   {
     "id": 151,
@@ -9620,9 +11883,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1327865,
+    "continentCode": "AS",
+    "area": 678500,
+    "population": 54850648,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "my"
+    ],
+    "neighbours": [
+      "CN",
+      "LA",
+      "TH",
+      "BD",
+      "IN"
+    ]
   },
   {
     "id": 152,
@@ -9675,9 +11954,28 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3355338,
+    "continentCode": "AF",
+    "area": 825418,
+    "population": 3092816,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "en-NA",
+      "af",
+      "de",
+      "hz",
+      "naq"
+    ],
+    "neighbours": [
+      "ZA",
+      "BW",
+      "ZM",
+      "AO"
+    ]
   },
   {
     "id": 153,
@@ -9730,9 +12028,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2110425,
+    "continentCode": "OC",
+    "area": 21,
+    "population": 12025,
+    "postalCodeFormat": "NRU68",
+    "postalCodeRegex": "NRU68",
+    "languages": [
+      "na",
+      "en-NR"
+    ],
+    "neighbours": []
   },
   {
     "id": 154,
@@ -9785,9 +12094,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1282988,
+    "continentCode": "AS",
+    "area": 140800,
+    "population": 29618118,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "ne",
+      "en"
+    ],
+    "neighbours": [
+      "CN",
+      "IN"
+    ]
   },
   {
     "id": 156,
@@ -9840,9 +12163,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2750405,
+    "continentCode": "EU",
+    "area": 41526,
+    "population": 18087633,
+    "postalCodeFormat": "#### @@",
+    "postalCodeRegex": "^(\\d{4}\\s?[a-zA-Z]{2})$",
+    "languages": [
+      "nl-NL",
+      "fy-NL"
+    ],
+    "neighbours": [
+      "DE",
+      "BE"
+    ]
   },
   {
     "id": 157,
@@ -9895,9 +12232,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2139685,
+    "continentCode": "OC",
+    "area": 19060,
+    "population": 295333,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "fr-NC"
+    ],
+    "neighbours": []
   },
   {
     "id": 158,
@@ -9961,9 +12308,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2186224,
+    "continentCode": "OC",
+    "area": 268680,
+    "population": 5324700,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "en-NZ",
+      "mi"
+    ],
+    "neighbours": []
   },
   {
     "id": 159,
@@ -10016,9 +12374,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3617476,
+    "continentCode": "NA",
+    "area": 129494,
+    "population": 7007502,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "es-NI",
+      "en"
+    ],
+    "neighbours": [
+      "CR",
+      "HN"
+    ]
   },
   {
     "id": 160,
@@ -10071,9 +12443,30 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2440476,
+    "continentCode": "AF",
+    "area": 1267000,
+    "population": 27917831,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "fr-NE",
+      "ha",
+      "kr",
+      "dje"
+    ],
+    "neighbours": [
+      "TD",
+      "BJ",
+      "DZ",
+      "LY",
+      "BF",
+      "NG",
+      "ML"
+    ]
   },
   {
     "id": 161,
@@ -10126,9 +12519,28 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2328926,
+    "continentCode": "AF",
+    "area": 923768,
+    "population": 237527782,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "en-NG",
+      "ha",
+      "yo",
+      "ig",
+      "ff"
+    ],
+    "neighbours": [
+      "TD",
+      "NE",
+      "BJ",
+      "CM"
+    ]
   },
   {
     "id": 162,
@@ -10181,9 +12593,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 4036232,
+    "continentCode": "OC",
+    "area": 260,
+    "population": 2166,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "niu",
+      "en-NU"
+    ],
+    "neighbours": []
   },
   {
     "id": 163,
@@ -10236,9 +12659,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2155115,
+    "continentCode": "OC",
+    "area": 34.6,
+    "population": 1828,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "en-NF"
+    ],
+    "neighbours": []
   },
   {
     "id": 115,
@@ -10291,9 +12724,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1873107,
+    "continentCode": "AS",
+    "area": 120540,
+    "population": 26571036,
+    "postalCodeFormat": "###-###",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "ko-KP"
+    ],
+    "neighbours": [
+      "CN",
+      "KR",
+      "RU"
+    ]
   },
   {
     "id": 164,
@@ -10346,9 +12793,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 4041468,
+    "continentCode": "OC",
+    "area": 477,
+    "population": 43541,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^9695\\d{1}$",
+    "languages": [
+      "fil",
+      "tl",
+      "zh",
+      "ch-MP",
+      "en-MP"
+    ],
+    "neighbours": []
   },
   {
     "id": 165,
@@ -10401,9 +12862,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3144096,
+    "continentCode": "EU",
+    "area": 324220,
+    "population": 5610870,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "no",
+      "nb",
+      "nn",
+      "se",
+      "fi"
+    ],
+    "neighbours": [
+      "FI",
+      "RU",
+      "SE"
+    ]
   },
   {
     "id": 166,
@@ -10456,9 +12935,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 286963,
+    "continentCode": "AS",
+    "area": 309500,
+    "population": 5494691,
+    "postalCodeFormat": "###",
+    "postalCodeRegex": "^(\\d{3})$",
+    "languages": [
+      "ar-OM",
+      "en",
+      "bal",
+      "ur"
+    ],
+    "neighbours": [
+      "SA",
+      "YE",
+      "AE"
+    ]
   },
   {
     "id": 167,
@@ -10511,9 +13007,29 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1168579,
+    "continentCode": "AS",
+    "area": 803940,
+    "population": 255219554,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "ur-PK",
+      "en-PK",
+      "pa",
+      "sd",
+      "ps",
+      "brh"
+    ],
+    "neighbours": [
+      "CN",
+      "AF",
+      "IR",
+      "IN"
+    ]
   },
   {
     "id": 168,
@@ -10566,9 +13082,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1559582,
+    "continentCode": "OC",
+    "area": 458,
+    "population": 17663,
+    "postalCodeFormat": "96940",
+    "postalCodeRegex": "^(96940)$",
+    "languages": [
+      "pau",
+      "sov",
+      "en-PW",
+      "tox",
+      "ja",
+      "fil",
+      "zh"
+    ],
+    "neighbours": []
   },
   {
     "id": 169,
@@ -10632,9 +13164,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 6254930,
+    "continentCode": "AS",
+    "area": 5970,
+    "population": 5413596,
+    "postalCodeFormat": "P#######|P###",
+    "postalCodeRegex": "^(P\\d{7}|P\\d{3})$",
+    "languages": [
+      "ar-PS"
+    ],
+    "neighbours": [
+      "JO",
+      "IL",
+      "EG"
+    ]
   },
   {
     "id": 170,
@@ -10687,9 +13233,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3703430,
+    "continentCode": "NA",
+    "area": 78200,
+    "population": 4571189,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "es-PA",
+      "en"
+    ],
+    "neighbours": [
+      "CR",
+      "CO"
+    ]
   },
   {
     "id": 171,
@@ -10753,9 +13313,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2088628,
+    "continentCode": "OC",
+    "area": 462840,
+    "population": 10762817,
+    "postalCodeFormat": "###",
+    "postalCodeRegex": "^(\\d{3})$",
+    "languages": [
+      "en-PG",
+      "ho",
+      "meu",
+      "tpi"
+    ],
+    "neighbours": [
+      "ID"
+    ]
   },
   {
     "id": 172,
@@ -10808,9 +13383,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3437598,
+    "continentCode": "SA",
+    "area": 406750,
+    "population": 7013078,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "es-PY",
+      "gn"
+    ],
+    "neighbours": [
+      "BO",
+      "BR",
+      "AR"
+    ]
   },
   {
     "id": 173,
@@ -10863,9 +13453,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3932488,
+    "continentCode": "SA",
+    "area": 1285220,
+    "population": 34576665,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "es-PE",
+      "qu",
+      "ay"
+    ],
+    "neighbours": [
+      "EC",
+      "CL",
+      "BO",
+      "BR",
+      "CO"
+    ]
   },
   {
     "id": 174,
@@ -10918,9 +13526,41 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1694008,
+    "continentCode": "AS",
+    "area": 300000,
+    "population": 116786962,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "tl",
+      "en-PH",
+      "fil",
+      "ceb",
+      "ilo",
+      "hil",
+      "war",
+      "pam",
+      "bik",
+      "bcl",
+      "pag",
+      "mrw",
+      "tsg",
+      "mdh",
+      "cbk",
+      "krj",
+      "sgd",
+      "msb",
+      "akl",
+      "ibg",
+      "yka",
+      "mta",
+      "abx"
+    ],
+    "neighbours": []
   },
   {
     "id": 175,
@@ -10973,9 +13613,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 4030699,
+    "continentCode": "OC",
+    "area": 47,
+    "population": 46,
+    "postalCodeFormat": "PCRN 1ZZ",
+    "postalCodeRegex": "PCRN 1ZZ",
+    "languages": [
+      "en-PN"
+    ],
+    "neighbours": []
   },
   {
     "id": 176,
@@ -11028,9 +13678,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 798544,
+    "continentCode": "EU",
+    "area": 312685,
+    "population": 36435861,
+    "postalCodeFormat": "##-###",
+    "postalCodeRegex": "^\\d{2}-\\d{3}$",
+    "languages": [
+      "pl"
+    ],
+    "neighbours": [
+      "DE",
+      "LT",
+      "SK",
+      "CZ",
+      "BY",
+      "UA",
+      "RU"
+    ]
   },
   {
     "id": 177,
@@ -11105,9 +13773,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2264397,
+    "continentCode": "EU",
+    "area": 92391,
+    "population": 10804871,
+    "postalCodeFormat": "####-###",
+    "postalCodeRegex": "^\\d{4}-\\d{3}\\s?[a-zA-Z]{0,25}$",
+    "languages": [
+      "pt-PT",
+      "mwl"
+    ],
+    "neighbours": [
+      "ES"
+    ]
   },
   {
     "id": 178,
@@ -11160,9 +13841,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 4566966,
+    "continentCode": "NA",
+    "area": 9104,
+    "population": 3184835,
+    "postalCodeFormat": "#####-####",
+    "postalCodeRegex": "^00[679]\\d{2}(?:-\\d{4})?$",
+    "languages": [
+      "en-PR",
+      "es-PR"
+    ],
+    "neighbours": []
   },
   {
     "id": 179,
@@ -11215,9 +13907,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 289688,
+    "continentCode": "AS",
+    "area": 11437,
+    "population": 2972215,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "ar-QA",
+      "es"
+    ],
+    "neighbours": [
+      "SA"
+    ]
   },
   {
     "id": 180,
@@ -11270,9 +13975,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 935317,
+    "continentCode": "AF",
+    "area": 2517,
+    "population": 776948,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^((97|98)(4|7|8)\\d{2})$",
+    "languages": [
+      "fr-RE"
+    ],
+    "neighbours": []
   },
   {
     "id": 181,
@@ -11325,9 +14040,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 798549,
+    "continentCode": "EU",
+    "area": 237500,
+    "population": 19020271,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "ro",
+      "hu",
+      "rom"
+    ],
+    "neighbours": [
+      "MD",
+      "HU",
+      "UA",
+      "BG",
+      "RS"
+    ]
   },
   {
     "id": 182,
@@ -11655,9 +14388,56 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2017370,
+    "continentCode": "EU",
+    "area": 17100000,
+    "population": 143513328,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "ru",
+      "tt",
+      "xal",
+      "cau",
+      "ady",
+      "kv",
+      "ce",
+      "tyv",
+      "cv",
+      "udm",
+      "tut",
+      "mns",
+      "bua",
+      "myv",
+      "mdf",
+      "chm",
+      "ba",
+      "inh",
+      "kbd",
+      "krc",
+      "av",
+      "sah",
+      "nog"
+    ],
+    "neighbours": [
+      "GE",
+      "CN",
+      "BY",
+      "UA",
+      "KZ",
+      "LV",
+      "PL",
+      "EE",
+      "LT",
+      "FI",
+      "MN",
+      "NO",
+      "AZ",
+      "KP"
+    ]
   },
   {
     "id": 183,
@@ -11710,9 +14490,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 49518,
+    "continentCode": "AF",
+    "area": 26338,
+    "population": 14569341,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "rw",
+      "en-RW",
+      "fr-RW",
+      "sw"
+    ],
+    "neighbours": [
+      "TZ",
+      "CD",
+      "BI",
+      "UG"
+    ]
   },
   {
     "id": 184,
@@ -11765,9 +14563,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3370751,
+    "continentCode": "AF",
+    "area": 410,
+    "population": 7460,
+    "postalCodeFormat": "STHL 1ZZ",
+    "postalCodeRegex": "^(STHL1ZZ)$",
+    "languages": [
+      "en-SH"
+    ],
+    "neighbours": []
   },
   {
     "id": 185,
@@ -11820,9 +14628,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3575174,
+    "continentCode": "NA",
+    "area": 261,
+    "population": 46922,
+    "postalCodeFormat": "KN####",
+    "postalCodeRegex": "^(?:KN)*(\\d{4})$",
+    "languages": [
+      "en-KN"
+    ],
+    "neighbours": []
   },
   {
     "id": 186,
@@ -11875,9 +14693,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3576468,
+    "continentCode": "NA",
+    "area": 616,
+    "population": 180149,
+    "postalCodeFormat": "LC###-###",
+    "postalCodeRegex": "^LC\\d{3}-\\d{3}$",
+    "languages": [
+      "en-LC"
+    ],
+    "neighbours": []
   },
   {
     "id": 187,
@@ -11930,9 +14758,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3424932,
+    "continentCode": "NA",
+    "area": 242,
+    "population": 7012,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(97500)$",
+    "languages": [
+      "fr-PM"
+    ],
+    "neighbours": []
   },
   {
     "id": 188,
@@ -11985,9 +14823,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3577815,
+    "continentCode": "NA",
+    "area": 389,
+    "population": 99924,
+    "postalCodeFormat": "VC####",
+    "postalCodeRegex": "^(?:VC)*(\\d{4})$",
+    "languages": [
+      "en-VC",
+      "fr"
+    ],
+    "neighbours": []
   },
   {
     "id": 189,
@@ -12040,9 +14889,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3578476,
+    "continentCode": "NA",
+    "area": 21,
+    "population": 8450,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "fr"
+    ],
+    "neighbours": []
   },
   {
     "id": 190,
@@ -12095,9 +14954,21 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3578421,
+    "continentCode": "NA",
+    "area": 53,
+    "population": 24941,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "fr"
+    ],
+    "neighbours": [
+      "SX"
+    ]
   },
   {
     "id": 191,
@@ -12150,9 +15021,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 4034894,
+    "continentCode": "OC",
+    "area": 2944,
+    "population": 219306,
+    "postalCodeFormat": "AS 96799",
+    "postalCodeRegex": "AS 96799",
+    "languages": [
+      "sm",
+      "en-WS"
+    ],
+    "neighbours": []
   },
   {
     "id": 192,
@@ -12205,9 +15087,21 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3168068,
+    "continentCode": "EU",
+    "area": 61.2,
+    "population": 34109,
+    "postalCodeFormat": "4789#",
+    "postalCodeRegex": "^(4789\\d)$",
+    "languages": [
+      "it-SM"
+    ],
+    "neighbours": [
+      "IT"
+    ]
   },
   {
     "id": 193,
@@ -12260,9 +15154,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2410758,
+    "continentCode": "AF",
+    "area": 1001,
+    "population": 240254,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "pt-ST"
+    ],
+    "neighbours": []
   },
   {
     "id": 194,
@@ -12315,9 +15219,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 102358,
+    "continentCode": "AS",
+    "area": 1960582,
+    "population": 36973555,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "ar-SA"
+    ],
+    "neighbours": [
+      "QA",
+      "OM",
+      "IQ",
+      "YE",
+      "JO",
+      "AE",
+      "KW"
+    ]
   },
   {
     "id": 195,
@@ -12370,9 +15292,28 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2245662,
+    "continentCode": "AF",
+    "area": 196190,
+    "population": 18931966,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "fr-SN",
+      "wo",
+      "fuc",
+      "mnk"
+    ],
+    "neighbours": [
+      "GN",
+      "MR",
+      "GW",
+      "GM",
+      "ML"
+    ]
   },
   {
     "id": 196,
@@ -12425,9 +15366,32 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 6290252,
+    "continentCode": "EU",
+    "area": 88361,
+    "population": 6549143,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "sr",
+      "hu",
+      "bs",
+      "rom"
+    ],
+    "neighbours": [
+      "AL",
+      "HU",
+      "MK",
+      "RO",
+      "HR",
+      "BA",
+      "BG",
+      "ME",
+      "XK"
+    ]
   },
   {
     "id": 197,
@@ -12480,9 +15444,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 241170,
+    "continentCode": "AF",
+    "area": 455,
+    "population": 122730,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en-SC",
+      "fr-SC"
+    ],
+    "neighbours": []
   },
   {
     "id": 198,
@@ -12492,7 +15467,7 @@
     "numericCode": "694",
     "phoneCode": "232",
     "capital": "Freetown",
-    "currency": "SLL",
+    "currency": "SLE",
     "currencyName": "Sierra Leonean leone",
     "currencySymbol": "Le",
     "tld": ".sl",
@@ -12535,9 +15510,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2403846,
+    "continentCode": "AF",
+    "area": 71740,
+    "population": 8819794,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en-SL",
+      "men",
+      "tem"
+    ],
+    "neighbours": [
+      "LR",
+      "GN"
+    ]
   },
   {
     "id": 199,
@@ -12546,7 +15536,7 @@
     "iso2": "SG",
     "numericCode": "702",
     "phoneCode": "65",
-    "capital": "Singapur",
+    "capital": "Singapore",
     "currency": "SGD",
     "currencyName": "Singapore dollar",
     "currencySymbol": "$",
@@ -12590,9 +15580,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1880251,
+    "continentCode": "AS",
+    "area": 736,
+    "population": 6111175,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "cmn",
+      "en-SG",
+      "ms-SG",
+      "ta-SG",
+      "zh-SG"
+    ],
+    "neighbours": []
   },
   {
     "id": 250,
@@ -12602,9 +15606,9 @@
     "numericCode": "534",
     "phoneCode": "1721",
     "capital": "Philipsburg",
-    "currency": "ANG",
-    "currencyName": "Netherlands Antillean guilder",
-    "currencySymbol": "ƒ",
+    "currency": "XCG",
+    "currencyName": "Caribbean guilder",
+    "currencySymbol": "Cg",
     "tld": ".sx",
     "native": "Sint Maarten",
     "region": "Americas",
@@ -12645,13 +15649,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [
       "es",
       "hr",
       "ja"
     ],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 7609695,
+    "continentCode": "NA",
+    "area": 34,
+    "population": 43923,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "nl",
+      "en"
+    ],
+    "neighbours": [
+      "MF"
+    ]
   },
   {
     "id": 200,
@@ -12704,9 +15721,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3057568,
+    "continentCode": "EU",
+    "area": 48845,
+    "population": 5413813,
+    "postalCodeFormat": "### ##",
+    "postalCodeRegex": "^\\d{3}\\s?\\d{2}$",
+    "languages": [
+      "sk",
+      "hu"
+    ],
+    "neighbours": [
+      "PL",
+      "HU",
+      "CZ",
+      "UA",
+      "AT"
+    ]
   },
   {
     "id": 201,
@@ -12759,9 +15793,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3190538,
+    "continentCode": "EU",
+    "area": 20273,
+    "population": 2130986,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(?:SI)*(\\d{4})$",
+    "languages": [
+      "sl",
+      "sh"
+    ],
+    "neighbours": [
+      "HU",
+      "IT",
+      "HR",
+      "AT"
+    ]
   },
   {
     "id": 202,
@@ -12814,9 +15864,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2103350,
+    "continentCode": "OC",
+    "area": 28450,
+    "population": 838645,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en-SB",
+      "tpi"
+    ],
+    "neighbours": []
   },
   {
     "id": 203,
@@ -12869,9 +15930,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 51537,
+    "continentCode": "AF",
+    "area": 637657,
+    "population": 19654739,
+    "postalCodeFormat": "@@  #####",
+    "postalCodeRegex": "^([A-Z]{2}\\d{5})$",
+    "languages": [
+      "so-SO",
+      "ar-SO",
+      "it",
+      "en-SO"
+    ],
+    "neighbours": [
+      "ET",
+      "KE",
+      "DJ"
+    ]
   },
   {
     "id": 204,
@@ -12924,9 +16002,36 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 953987,
+    "continentCode": "AF",
+    "area": 1219912,
+    "population": 64747319,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "zu",
+      "xh",
+      "af",
+      "nso",
+      "en-ZA",
+      "tn",
+      "st",
+      "ts",
+      "ss",
+      "ve",
+      "nr"
+    ],
+    "neighbours": [
+      "ZW",
+      "SZ",
+      "MZ",
+      "BW",
+      "NA",
+      "LS"
+    ]
   },
   {
     "id": 205,
@@ -12979,9 +16084,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3474415,
+    "continentCode": "AN",
+    "area": 3903,
+    "population": 30,
+    "postalCodeFormat": "SIQQ 1ZZ",
+    "postalCodeRegex": "SIQQ 1ZZ",
+    "languages": [
+      "en"
+    ],
+    "neighbours": []
   },
   {
     "id": 116,
@@ -13034,9 +16149,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1835841,
+    "continentCode": "AS",
+    "area": 98480,
+    "population": 51684564,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "ko-KR",
+      "en"
+    ],
+    "neighbours": [
+      "KP"
+    ]
   },
   {
     "id": 206,
@@ -13089,9 +16217,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 7909807,
+    "continentCode": "AF",
+    "area": 644329,
+    "population": 12188788,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en"
+    ],
+    "neighbours": [
+      "CD",
+      "CF",
+      "ET",
+      "KE",
+      "SD",
+      "UG"
+    ]
   },
   {
     "id": 207,
@@ -13166,9 +16311,29 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2510769,
+    "continentCode": "EU",
+    "area": 504782,
+    "population": 49355143,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "es-ES",
+      "ca",
+      "gl",
+      "eu",
+      "oc"
+    ],
+    "neighbours": [
+      "AD",
+      "PT",
+      "GI",
+      "FR",
+      "MA"
+    ]
   },
   {
     "id": 208,
@@ -13221,9 +16386,21 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1227603,
+    "continentCode": "AS",
+    "area": 65610,
+    "population": 21756000,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "si",
+      "ta",
+      "en"
+    ],
+    "neighbours": []
   },
   {
     "id": 209,
@@ -13276,9 +16453,29 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 366755,
+    "continentCode": "AF",
+    "area": 1861484,
+    "population": 51662147,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "ar-SD",
+      "en",
+      "fia"
+    ],
+    "neighbours": [
+      "SS",
+      "TD",
+      "EG",
+      "ET",
+      "ER",
+      "LY",
+      "CF"
+    ]
   },
   {
     "id": 210,
@@ -13331,9 +16528,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3382998,
+    "continentCode": "SA",
+    "area": 163270,
+    "population": 639850,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "nl-SR",
+      "en",
+      "srn",
+      "hns",
+      "jv"
+    ],
+    "neighbours": [
+      "GY",
+      "BR",
+      "GF"
+    ]
   },
   {
     "id": 211,
@@ -13344,7 +16559,7 @@
     "phoneCode": "47",
     "capital": "Longyearbyen",
     "currency": "NOK",
-    "currencyName": "Norwegian Krone",
+    "currencyName": "Norwegian krone",
     "currencySymbol": "kr",
     "tld": ".sj",
     "native": "Svalbard og Jan Mayen",
@@ -13386,9 +16601,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 607072,
+    "continentCode": "EU",
+    "area": 62049,
+    "population": 2550,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "no",
+      "ru"
+    ],
+    "neighbours": []
   },
   {
     "id": 212,
@@ -13441,9 +16667,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 934841,
+    "continentCode": "AF",
+    "area": 17363,
+    "population": 1256174,
+    "postalCodeFormat": "@###",
+    "postalCodeRegex": "^([A-Z]\\d{3})$",
+    "languages": [
+      "en-SZ",
+      "ss-SZ"
+    ],
+    "neighbours": [
+      "ZA",
+      "MZ"
+    ]
   },
   {
     "id": 213,
@@ -13496,9 +16736,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2661886,
+    "continentCode": "EU",
+    "area": 449964,
+    "population": 10596620,
+    "postalCodeFormat": "### ##",
+    "postalCodeRegex": "^(?:SE)?\\d{3}\\s\\d{2}$",
+    "languages": [
+      "sv-SE",
+      "se",
+      "sma",
+      "fi-SE"
+    ],
+    "neighbours": [
+      "NO",
+      "FI"
+    ]
   },
   {
     "id": 214,
@@ -13551,9 +16807,28 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2658434,
+    "continentCode": "EU",
+    "area": 41290,
+    "population": 9092436,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "de-CH",
+      "fr-CH",
+      "it-CH",
+      "rm"
+    ],
+    "neighbours": [
+      "DE",
+      "IT",
+      "LI",
+      "FR",
+      "AT"
+    ]
   },
   {
     "id": 215,
@@ -13606,9 +16881,30 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 163843,
+    "continentCode": "AS",
+    "area": 185180,
+    "population": 25620427,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "ar-SY",
+      "ku",
+      "hy",
+      "arc",
+      "fr",
+      "en"
+    ],
+    "neighbours": [
+      "IQ",
+      "JO",
+      "IL",
+      "TR",
+      "LB"
+    ]
   },
   {
     "id": 216,
@@ -13661,9 +16957,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1668284,
+    "continentCode": "AS",
+    "area": 35980,
+    "population": 23451837,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "zh-TW",
+      "zh",
+      "nan",
+      "hak"
+    ],
+    "neighbours": []
   },
   {
     "id": 217,
@@ -13716,9 +17025,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1220409,
+    "continentCode": "AS",
+    "area": 143100,
+    "population": 10786734,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "tg",
+      "ru"
+    ],
+    "neighbours": [
+      "CN",
+      "AF",
+      "KG",
+      "UZ"
+    ]
   },
   {
     "id": 218,
@@ -13771,9 +17096,30 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 149590,
+    "continentCode": "AF",
+    "area": 945087,
+    "population": 70545865,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "sw-TZ",
+      "en",
+      "ar"
+    ],
+    "neighbours": [
+      "MZ",
+      "KE",
+      "CD",
+      "RW",
+      "ZM",
+      "BI",
+      "UG",
+      "MW"
+    ]
   },
   {
     "id": 219,
@@ -13826,9 +17172,25 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1605651,
+    "continentCode": "AS",
+    "area": 514000,
+    "population": 71619863,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "th",
+      "en"
+    ],
+    "neighbours": [
+      "LA",
+      "MM",
+      "KH",
+      "MY"
+    ]
   },
   {
     "id": 220,
@@ -13881,9 +17243,28 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2363686,
+    "continentCode": "AF",
+    "area": 56785,
+    "population": 8591626,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "fr-TG",
+      "ee",
+      "hna",
+      "kbp",
+      "dag",
+      "ha"
+    ],
+    "neighbours": [
+      "BJ",
+      "GH",
+      "BF"
+    ]
   },
   {
     "id": 221,
@@ -13936,9 +17317,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 4031074,
+    "continentCode": "OC",
+    "area": 10,
+    "population": 1466,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "tkl",
+      "en-TK"
+    ],
+    "neighbours": []
   },
   {
     "id": 222,
@@ -13991,9 +17383,20 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 4032283,
+    "continentCode": "OC",
+    "area": 748,
+    "population": 103742,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "to",
+      "en-TO"
+    ],
+    "neighbours": []
   },
   {
     "id": 223,
@@ -14046,9 +17449,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3573591,
+    "continentCode": "NA",
+    "area": 5128,
+    "population": 1367764,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "en-TT",
+      "hns",
+      "fr",
+      "es",
+      "zh"
+    ],
+    "neighbours": []
   },
   {
     "id": 224,
@@ -14101,9 +17518,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2464461,
+    "continentCode": "AF",
+    "area": 163610,
+    "population": 12348573,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "ar-TN",
+      "fr"
+    ],
+    "neighbours": [
+      "DZ",
+      "LY"
+    ]
   },
   {
     "id": 225,
@@ -14156,9 +17587,32 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 298795,
+    "continentCode": "AS",
+    "area": 780580,
+    "population": 85878556,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "tr-TR",
+      "ku",
+      "diq",
+      "az",
+      "av"
+    ],
+    "neighbours": [
+      "SY",
+      "GE",
+      "IQ",
+      "IR",
+      "GR",
+      "AM",
+      "AZ",
+      "BG"
+    ]
   },
   {
     "id": 226,
@@ -14211,9 +17665,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1218197,
+    "continentCode": "AS",
+    "area": 488100,
+    "population": 7618847,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "tk",
+      "ru",
+      "uz"
+    ],
+    "neighbours": [
+      "AF",
+      "IR",
+      "UZ",
+      "KZ"
+    ]
   },
   {
     "id": 227,
@@ -14266,9 +17737,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3576916,
+    "continentCode": "NA",
+    "area": 948,
+    "population": 46855,
+    "postalCodeFormat": "TKCA 1ZZ",
+    "postalCodeRegex": "^(TKCA 1ZZ)$",
+    "languages": [
+      "en-TC"
+    ],
+    "neighbours": []
   },
   {
     "id": 228,
@@ -14321,9 +17802,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2110297,
+    "continentCode": "OC",
+    "area": 26,
+    "population": 9492,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "tvl",
+      "en",
+      "sm",
+      "gil"
+    ],
+    "neighbours": []
   },
   {
     "id": 229,
@@ -14376,9 +17870,28 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 226074,
+    "continentCode": "AF",
+    "area": 236040,
+    "population": 51384894,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "en-UG",
+      "lg",
+      "sw",
+      "ar"
+    ],
+    "neighbours": [
+      "TZ",
+      "KE",
+      "SS",
+      "CD",
+      "RW"
+    ]
   },
   {
     "id": 230,
@@ -14387,7 +17900,7 @@
     "iso2": "UA",
     "numericCode": "804",
     "phoneCode": "380",
-    "capital": "Kiev",
+    "capital": "Kyiv",
     "currency": "UAH",
     "currencyName": "Ukrainian hryvnia",
     "currencySymbol": "₴",
@@ -14464,9 +17977,31 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 690791,
+    "continentCode": "EU",
+    "area": 603700,
+    "population": 38980376,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "uk",
+      "ru-UA",
+      "rom",
+      "pl",
+      "hu"
+    ],
+    "neighbours": [
+      "PL",
+      "MD",
+      "HU",
+      "SK",
+      "BY",
+      "RO",
+      "RU"
+    ]
   },
   {
     "id": 231,
@@ -14519,9 +18054,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 290557,
+    "continentCode": "AS",
+    "area": 82880,
+    "population": 11513149,
+    "postalCodeFormat": "##### #####",
+    "postalCodeRegex": "^\\d{5}-\\d{5}$",
+    "languages": [
+      "ar-AE",
+      "fa",
+      "en",
+      "hi",
+      "ur"
+    ],
+    "neighbours": [
+      "SA",
+      "OM"
+    ]
   },
   {
     "id": 232,
@@ -14574,9 +18126,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2635167,
+    "continentCode": "EU",
+    "area": 244820,
+    "population": 69487000,
+    "postalCodeFormat": "@# #@@|@## #@@|@@# #@@|@@## #@@|@#@ #@@|@@#@ #@@|GIR0AA",
+    "postalCodeRegex": "^([Gg][Ii][Rr]\\s?0[Aa]{2})|((([A-Za-z][0-9]{1,2})|(([A-Za-z][A-Ha-hJ-Yj-y][0-9]{1,2})|(([A-Za-z][0-9][A-Za-z])|([A-Za-z][A-Ha-hJ-Yj-y][0-9]?[A-Za-z]))))\\s?[0-9][A-Za-z]{2})$",
+    "languages": [
+      "en-GB",
+      "cy-GB",
+      "gd"
+    ],
+    "neighbours": [
+      "IE"
+    ]
   },
   {
     "id": 233,
@@ -14937,9 +18503,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 6252001,
+    "continentCode": "NA",
+    "area": 9629091,
+    "population": 341784857,
+    "postalCodeFormat": "#####-####",
+    "postalCodeRegex": "^\\d{5}(-\\d{4})?$",
+    "languages": [
+      "en-US",
+      "es-US",
+      "haw",
+      "fr"
+    ],
+    "neighbours": [
+      "CA",
+      "MX",
+      "CU"
+    ]
   },
   {
     "id": 234,
@@ -15003,9 +18586,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 5854968,
+    "continentCode": "OC",
+    "area": null,
+    "population": 0,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en-UM"
+    ],
+    "neighbours": []
   },
   {
     "id": 235,
@@ -15058,9 +18651,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3439705,
+    "continentCode": "SA",
+    "area": 176220,
+    "population": 3384688,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "es-UY"
+    ],
+    "neighbours": [
+      "BR",
+      "AR"
+    ]
   },
   {
     "id": 236,
@@ -15124,9 +18730,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1512440,
+    "continentCode": "AS",
+    "area": 447400,
+    "population": 37053428,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "uz",
+      "ru",
+      "tg"
+    ],
+    "neighbours": [
+      "TM",
+      "AF",
+      "KG",
+      "TJ",
+      "KZ"
+    ]
   },
   {
     "id": 237,
@@ -15179,9 +18803,21 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2134431,
+    "continentCode": "OC",
+    "area": 12200,
+    "population": 335169,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "bi",
+      "en-VU",
+      "fr-VU"
+    ],
+    "neighbours": []
   },
   {
     "id": 238,
@@ -15234,9 +18870,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3164670,
+    "continentCode": "EU",
+    "area": 0.44,
+    "population": 921,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "la",
+      "it",
+      "fr"
+    ],
+    "neighbours": [
+      "IT"
+    ]
   },
   {
     "id": 239,
@@ -15289,9 +18939,23 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3625428,
+    "continentCode": "SA",
+    "area": 912050,
+    "population": 28516896,
+    "postalCodeFormat": "####",
+    "postalCodeRegex": "^(\\d{4})$",
+    "languages": [
+      "es-VE"
+    ],
+    "neighbours": [
+      "GY",
+      "BR",
+      "CO"
+    ]
   },
   {
     "id": 240,
@@ -15344,9 +19008,27 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 1562822,
+    "continentCode": "AS",
+    "area": 329560,
+    "population": 101598527,
+    "postalCodeFormat": "######",
+    "postalCodeRegex": "^(\\d{6})$",
+    "languages": [
+      "vi",
+      "en",
+      "fr",
+      "zh",
+      "km"
+    ],
+    "neighbours": [
+      "CN",
+      "LA",
+      "KH"
+    ]
   },
   {
     "id": 241,
@@ -15399,9 +19081,19 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 3577718,
+    "continentCode": "NA",
+    "area": 153,
+    "population": 39732,
+    "postalCodeFormat": "VG####",
+    "postalCodeRegex": "^(?:VG)*(\\d{4})$",
+    "languages": [
+      "en-VG"
+    ],
+    "neighbours": []
   },
   {
     "id": 242,
@@ -15454,11 +19146,21 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [
       "hr"
     ],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 4796775,
+    "continentCode": "NA",
+    "area": 352,
+    "population": 103792,
+    "postalCodeFormat": "#####-####",
+    "postalCodeRegex": "^008\\d{2}(?:-\\d{4})?$",
+    "languages": [
+      "en-VI"
+    ],
+    "neighbours": []
   },
   {
     "id": 243,
@@ -15511,9 +19213,21 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 4034749,
+    "continentCode": "OC",
+    "area": 274,
+    "population": 16025,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(986\\d{2})$",
+    "languages": [
+      "wls",
+      "fud",
+      "fr-WF"
+    ],
+    "neighbours": []
   },
   {
     "id": 244,
@@ -15524,8 +19238,8 @@
     "phoneCode": "212",
     "capital": "El-Aaiun",
     "currency": "MAD",
-    "currencyName": "Moroccan Dirham",
-    "currencySymbol": "MAD",
+    "currencyName": "Moroccan dirham",
+    "currencySymbol": "DH",
     "tld": ".eh",
     "native": "الصحراء الغربية",
     "region": "Africa",
@@ -15566,9 +19280,24 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 2461445,
+    "continentCode": "AF",
+    "area": 266000,
+    "population": 273008,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "ar",
+      "mey"
+    ],
+    "neighbours": [
+      "DZ",
+      "MR",
+      "MA"
+    ]
   },
   {
     "id": 245,
@@ -15621,9 +19350,22 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 69543,
+    "continentCode": "AS",
+    "area": 527970,
+    "population": 41773878,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "ar-YE"
+    ],
+    "neighbours": [
+      "SA",
+      "OM"
+    ]
   },
   {
     "id": 246,
@@ -15676,9 +19418,33 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 895949,
+    "continentCode": "AF",
+    "area": 752614,
+    "population": 21913874,
+    "postalCodeFormat": "#####",
+    "postalCodeRegex": "^(\\d{5})$",
+    "languages": [
+      "en-ZM",
+      "bem",
+      "loz",
+      "lun",
+      "lue",
+      "ny",
+      "toi"
+    ],
+    "neighbours": [
+      "ZW",
+      "TZ",
+      "MZ",
+      "CD",
+      "NA",
+      "MW",
+      "AO"
+    ]
   },
   {
     "id": 247,
@@ -15688,9 +19454,9 @@
     "numericCode": "716",
     "phoneCode": "263",
     "capital": "Harare",
-    "currency": "ZWL",
-    "currencyName": "Zimbabwe Dollar",
-    "currencySymbol": "$",
+    "currency": "ZWG",
+    "currencyName": "Zimbabwe Gold",
+    "currencySymbol": "ZiG",
     "tld": ".zw",
     "native": "Zimbabwe",
     "region": "Africa",
@@ -15731,8 +19497,26 @@
     "codeAuthority": "ISO 3166/MA",
     "codeStatus": "officially-assigned",
     "metadataSource": "country-metadata-policy:v1",
-    "metadataVerifiedAt": "2026-08-08",
+    "metadataVerifiedAt": "2026-12-16",
     "translationMissingLocales": [],
-    "translationSource": "schema-normalization-policy:v1"
+    "translationSource": "schema-normalization-policy:v1",
+    "geonameId": 878675,
+    "continentCode": "AF",
+    "area": 390580,
+    "population": 16950795,
+    "postalCodeFormat": null,
+    "postalCodeRegex": null,
+    "languages": [
+      "en-ZW",
+      "sn",
+      "nr",
+      "nd"
+    ],
+    "neighbours": [
+      "ZA",
+      "MZ",
+      "BW",
+      "ZM"
+    ]
   }
 ]

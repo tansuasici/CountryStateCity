@@ -1,0 +1,1 @@
+{"releaseId":"4.0.0...4.1.0","countryCode":"SG","changes":[{"publicId":"csc:country:199","entityType":"country","id":199,"name":"Singapore","countryCode":"SG","stateCode":null,"changeTypes":["metadata-changed"],"changedFields":[{"field":"capital","before":"Singapur","after":"Singapore"}],"breakingIdentity":false,"migration":null}]}

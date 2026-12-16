@@ -1,0 +1,4557 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "id": "geonames-countryinfo-2026-12-15",
+    "name": "GeoNames countryInfo.txt",
+    "downloadUrl": "https://download.geonames.org/export/dump/countryInfo.txt",
+    "snapshotDate": "2026-12-15",
+    "license": {
+      "id": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "attribution": "GeoNames (https://www.geonames.org/)",
+    "bytes": 32112,
+    "sha256": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04",
+    "notes": [
+      "Only the countries in data/country.json are kept; AN and CS are dissolved codes.",
+      "area is null when GeoNames gives 0 or nothing; population is the GeoNames figure without a reference year (0 means no permanent population).",
+      "languages are GeoNames locale tags ordered by number of speakers; neighbours are ISO 3166-1 alpha-2 codes of countries sharing a land border."
+    ]
+  },
+  "countries": {
+    "AD": {
+      "iso3": "AND",
+      "geonameId": 3041565,
+      "continentCode": "EU",
+      "area": 468,
+      "population": 82904,
+      "postalCodeFormat": "AD###",
+      "postalCodeRegex": "^(?:AD)*(\\d{3})$",
+      "languages": [
+        "ca"
+      ],
+      "neighbours": [
+        "ES",
+        "FR"
+      ]
+    },
+    "AE": {
+      "iso3": "ARE",
+      "geonameId": 290557,
+      "continentCode": "AS",
+      "area": 82880,
+      "population": 11513149,
+      "postalCodeFormat": "##### #####",
+      "postalCodeRegex": "^\\d{5}-\\d{5}$",
+      "languages": [
+        "ar-AE",
+        "fa",
+        "en",
+        "hi",
+        "ur"
+      ],
+      "neighbours": [
+        "SA",
+        "OM"
+      ]
+    },
+    "AF": {
+      "iso3": "AFG",
+      "geonameId": 1149361,
+      "continentCode": "AS",
+      "area": 647500,
+      "population": 43844111,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "fa-AF",
+        "ps",
+        "uz-AF",
+        "tk"
+      ],
+      "neighbours": [
+        "TM",
+        "CN",
+        "IR",
+        "TJ",
+        "PK",
+        "UZ"
+      ]
+    },
+    "AG": {
+      "iso3": "ATG",
+      "geonameId": 3576396,
+      "continentCode": "NA",
+      "area": 443,
+      "population": 94209,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en-AG"
+      ],
+      "neighbours": []
+    },
+    "AI": {
+      "iso3": "AIA",
+      "geonameId": 3573511,
+      "continentCode": "NA",
+      "area": 102,
+      "population": 13254,
+      "postalCodeFormat": "AI-####",
+      "postalCodeRegex": "^(?:AI-)*(\\d{4})$",
+      "languages": [
+        "en-AI"
+      ],
+      "neighbours": []
+    },
+    "AL": {
+      "iso3": "ALB",
+      "geonameId": 783754,
+      "continentCode": "EU",
+      "area": 28748,
+      "population": 2349580,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "sq",
+        "el"
+      ],
+      "neighbours": [
+        "MK",
+        "GR",
+        "ME",
+        "RS",
+        "XK"
+      ]
+    },
+    "AM": {
+      "iso3": "ARM",
+      "geonameId": 174982,
+      "continentCode": "AS",
+      "area": 29800,
+      "population": 3086700,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "hy"
+      ],
+      "neighbours": [
+        "GE",
+        "IR",
+        "AZ",
+        "TR"
+      ]
+    },
+    "AO": {
+      "iso3": "AGO",
+      "geonameId": 3351879,
+      "continentCode": "AF",
+      "area": 1246700,
+      "population": 39040039,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "pt-AO"
+      ],
+      "neighbours": [
+        "CD",
+        "NA",
+        "ZM",
+        "CG"
+      ]
+    },
+    "AQ": {
+      "iso3": "ATA",
+      "geonameId": 6697173,
+      "continentCode": "AN",
+      "area": 14000000,
+      "population": 0,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [],
+      "neighbours": []
+    },
+    "AR": {
+      "iso3": "ARG",
+      "geonameId": 3865483,
+      "continentCode": "SA",
+      "area": 2766890,
+      "population": 45851378,
+      "postalCodeFormat": "@####@@@",
+      "postalCodeRegex": "^[A-Z]?\\d{4}[A-Z]{0,3}$",
+      "languages": [
+        "es-AR",
+        "en",
+        "it",
+        "de",
+        "fr",
+        "gn"
+      ],
+      "neighbours": [
+        "CL",
+        "BO",
+        "UY",
+        "PY",
+        "BR"
+      ]
+    },
+    "AS": {
+      "iso3": "ASM",
+      "geonameId": 5880801,
+      "continentCode": "OC",
+      "area": 199,
+      "population": 46029,
+      "postalCodeFormat": "#####-####",
+      "postalCodeRegex": "96799",
+      "languages": [
+        "en-AS",
+        "sm",
+        "to"
+      ],
+      "neighbours": []
+    },
+    "AT": {
+      "iso3": "AUT",
+      "geonameId": 2782113,
+      "continentCode": "EU",
+      "area": 83858,
+      "population": 9208163,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "de-AT",
+        "hr",
+        "hu",
+        "sl"
+      ],
+      "neighbours": [
+        "CH",
+        "DE",
+        "HU",
+        "SK",
+        "CZ",
+        "IT",
+        "SI",
+        "LI"
+      ]
+    },
+    "AU": {
+      "iso3": "AUS",
+      "geonameId": 2077456,
+      "continentCode": "OC",
+      "area": 7686850,
+      "population": 27614411,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "en-AU"
+      ],
+      "neighbours": []
+    },
+    "AW": {
+      "iso3": "ABW",
+      "geonameId": 3577279,
+      "continentCode": "NA",
+      "area": 180,
+      "population": 108785,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "nl-AW",
+        "pap",
+        "es",
+        "en"
+      ],
+      "neighbours": []
+    },
+    "AX": {
+      "iso3": "ALA",
+      "geonameId": 661882,
+      "continentCode": "EU",
+      "area": 1580,
+      "population": 26711,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(?:FI)*(\\d{5})$",
+      "languages": [
+        "sv-AX"
+      ],
+      "neighbours": []
+    },
+    "AZ": {
+      "iso3": "AZE",
+      "geonameId": 587116,
+      "continentCode": "AS",
+      "area": 86600,
+      "population": 10246996,
+      "postalCodeFormat": "AZ ####",
+      "postalCodeRegex": "^(?:AZ )*(\\d{4})$",
+      "languages": [
+        "az",
+        "ru",
+        "hy"
+      ],
+      "neighbours": [
+        "GE",
+        "IR",
+        "AM",
+        "TR",
+        "RU"
+      ]
+    },
+    "BA": {
+      "iso3": "BIH",
+      "geonameId": 3277605,
+      "continentCode": "EU",
+      "area": 51129,
+      "population": 3140095,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "bs",
+        "hr-BA",
+        "sr-BA"
+      ],
+      "neighbours": [
+        "HR",
+        "ME",
+        "RS"
+      ]
+    },
+    "BB": {
+      "iso3": "BRB",
+      "geonameId": 3374084,
+      "continentCode": "NA",
+      "area": 431,
+      "population": 282623,
+      "postalCodeFormat": "BB#####",
+      "postalCodeRegex": "^(?:BB)*(\\d{5})$",
+      "languages": [
+        "en-BB"
+      ],
+      "neighbours": []
+    },
+    "BD": {
+      "iso3": "BGD",
+      "geonameId": 1210997,
+      "continentCode": "AS",
+      "area": 144000,
+      "population": 175686899,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "bn-BD",
+        "en"
+      ],
+      "neighbours": [
+        "MM",
+        "IN"
+      ]
+    },
+    "BE": {
+      "iso3": "BEL",
+      "geonameId": 2802361,
+      "continentCode": "EU",
+      "area": 30510,
+      "population": 11941781,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "nl-BE",
+        "fr-BE",
+        "de-BE"
+      ],
+      "neighbours": [
+        "DE",
+        "NL",
+        "LU",
+        "FR"
+      ]
+    },
+    "BF": {
+      "iso3": "BFA",
+      "geonameId": 2361809,
+      "continentCode": "AF",
+      "area": 274200,
+      "population": 24074580,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "fr-BF",
+        "mos"
+      ],
+      "neighbours": [
+        "NE",
+        "BJ",
+        "GH",
+        "CI",
+        "TG",
+        "ML"
+      ]
+    },
+    "BG": {
+      "iso3": "BGR",
+      "geonameId": 732800,
+      "continentCode": "EU",
+      "area": 110910,
+      "population": 6433302,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "bg",
+        "tr-BG",
+        "rom"
+      ],
+      "neighbours": [
+        "MK",
+        "GR",
+        "RO",
+        "TR",
+        "RS"
+      ]
+    },
+    "BH": {
+      "iso3": "BHR",
+      "geonameId": 290291,
+      "continentCode": "AS",
+      "area": 800,
+      "population": 1600366,
+      "postalCodeFormat": "####|###",
+      "postalCodeRegex": "^(\\d{3}\\d?)$",
+      "languages": [
+        "ar-BH",
+        "en",
+        "fa",
+        "ur"
+      ],
+      "neighbours": []
+    },
+    "BI": {
+      "iso3": "BDI",
+      "geonameId": 433561,
+      "continentCode": "AF",
+      "area": 27830,
+      "population": 14390003,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "fr-BI",
+        "rn"
+      ],
+      "neighbours": [
+        "TZ",
+        "CD",
+        "RW"
+      ]
+    },
+    "BJ": {
+      "iso3": "BEN",
+      "geonameId": 2395170,
+      "continentCode": "AF",
+      "area": 112620,
+      "population": 14814460,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "fr-BJ"
+      ],
+      "neighbours": [
+        "NE",
+        "TG",
+        "BF",
+        "NG"
+      ]
+    },
+    "BL": {
+      "iso3": "BLM",
+      "geonameId": 3578476,
+      "continentCode": "NA",
+      "area": 21,
+      "population": 8450,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "fr"
+      ],
+      "neighbours": []
+    },
+    "BM": {
+      "iso3": "BMU",
+      "geonameId": 3573345,
+      "continentCode": "NA",
+      "area": 53,
+      "population": 64555,
+      "postalCodeFormat": "@@ ##",
+      "postalCodeRegex": "^([A-Z]{2}\\d{2})$",
+      "languages": [
+        "en-BM",
+        "pt"
+      ],
+      "neighbours": []
+    },
+    "BN": {
+      "iso3": "BRN",
+      "geonameId": 1820814,
+      "continentCode": "AS",
+      "area": 5770,
+      "population": 466330,
+      "postalCodeFormat": "@@####",
+      "postalCodeRegex": "^([A-Z]{2}\\d{4})$",
+      "languages": [
+        "ms-BN",
+        "en-BN"
+      ],
+      "neighbours": [
+        "MY"
+      ]
+    },
+    "BO": {
+      "iso3": "BOL",
+      "geonameId": 3923057,
+      "continentCode": "SA",
+      "area": 1098580,
+      "population": 12581843,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "es-BO",
+        "qu",
+        "ay"
+      ],
+      "neighbours": [
+        "PE",
+        "CL",
+        "PY",
+        "BR",
+        "AR"
+      ]
+    },
+    "BQ": {
+      "iso3": "BES",
+      "geonameId": 7626844,
+      "continentCode": "NA",
+      "area": 328,
+      "population": 18012,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "nl",
+        "pap",
+        "en"
+      ],
+      "neighbours": []
+    },
+    "BR": {
+      "iso3": "BRA",
+      "geonameId": 3469034,
+      "continentCode": "SA",
+      "area": 8511965,
+      "population": 212812405,
+      "postalCodeFormat": "#####-###",
+      "postalCodeRegex": "^\\d{5}-\\d{3}$",
+      "languages": [
+        "pt-BR",
+        "es",
+        "en",
+        "fr"
+      ],
+      "neighbours": [
+        "SR",
+        "PE",
+        "BO",
+        "UY",
+        "GY",
+        "PY",
+        "GF",
+        "VE",
+        "CO",
+        "AR"
+      ]
+    },
+    "BS": {
+      "iso3": "BHS",
+      "geonameId": 3572887,
+      "continentCode": "NA",
+      "area": 13940,
+      "population": 403033,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en-BS"
+      ],
+      "neighbours": []
+    },
+    "BT": {
+      "iso3": "BTN",
+      "geonameId": 1252634,
+      "continentCode": "AS",
+      "area": 38390,
+      "population": 796682,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "dz"
+      ],
+      "neighbours": [
+        "CN",
+        "IN"
+      ]
+    },
+    "BV": {
+      "iso3": "BVT",
+      "geonameId": 3371123,
+      "continentCode": "AN",
+      "area": 49,
+      "population": 0,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [],
+      "neighbours": []
+    },
+    "BW": {
+      "iso3": "BWA",
+      "geonameId": 933860,
+      "continentCode": "AF",
+      "area": 600370,
+      "population": 2562122,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en-BW",
+        "tn-BW"
+      ],
+      "neighbours": [
+        "ZW",
+        "ZA",
+        "NA"
+      ]
+    },
+    "BY": {
+      "iso3": "BLR",
+      "geonameId": 630336,
+      "continentCode": "EU",
+      "area": 207600,
+      "population": 9085991,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "be",
+        "ru"
+      ],
+      "neighbours": [
+        "PL",
+        "LT",
+        "UA",
+        "RU",
+        "LV"
+      ]
+    },
+    "BZ": {
+      "iso3": "BLZ",
+      "geonameId": 3582678,
+      "continentCode": "NA",
+      "area": 22966,
+      "population": 422924,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en-BZ",
+        "es"
+      ],
+      "neighbours": [
+        "GT",
+        "MX"
+      ]
+    },
+    "CA": {
+      "iso3": "CAN",
+      "geonameId": 6251999,
+      "continentCode": "NA",
+      "area": 9984670,
+      "population": 41651653,
+      "postalCodeFormat": "@#@ #@#",
+      "postalCodeRegex": "^([ABCEGHJKLMNPRSTVXY]\\d[ABCEGHJKLMNPRSTVWXYZ]) ?(\\d[ABCEGHJKLMNPRSTVWXYZ]\\d)$",
+      "languages": [
+        "en-CA",
+        "fr-CA",
+        "iu"
+      ],
+      "neighbours": [
+        "US"
+      ]
+    },
+    "CC": {
+      "iso3": "CCK",
+      "geonameId": 1547376,
+      "continentCode": "AS",
+      "area": 14,
+      "population": 628,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "ms-CC",
+        "en"
+      ],
+      "neighbours": []
+    },
+    "CD": {
+      "iso3": "COD",
+      "geonameId": 203312,
+      "continentCode": "AF",
+      "area": 2345410,
+      "population": 112832473,
+      "postalCodeFormat": "#######",
+      "postalCodeRegex": "^(\\d{7})$",
+      "languages": [
+        "fr-CD",
+        "ln",
+        "ktu",
+        "kg",
+        "sw",
+        "lua"
+      ],
+      "neighbours": [
+        "TZ",
+        "CF",
+        "SS",
+        "RW",
+        "ZM",
+        "BI",
+        "UG",
+        "CG",
+        "AO"
+      ]
+    },
+    "CF": {
+      "iso3": "CAF",
+      "geonameId": 239880,
+      "continentCode": "AF",
+      "area": 622984,
+      "population": 5513282,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "fr-CF",
+        "sg",
+        "ln",
+        "kg"
+      ],
+      "neighbours": [
+        "TD",
+        "SD",
+        "CD",
+        "SS",
+        "CM",
+        "CG"
+      ]
+    },
+    "CG": {
+      "iso3": "COG",
+      "geonameId": 2260494,
+      "continentCode": "AF",
+      "area": 342000,
+      "population": 6484437,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "fr-CG",
+        "kg",
+        "ln-CG"
+      ],
+      "neighbours": [
+        "CF",
+        "GA",
+        "CD",
+        "CM",
+        "AO"
+      ]
+    },
+    "CH": {
+      "iso3": "CHE",
+      "geonameId": 2658434,
+      "continentCode": "EU",
+      "area": 41290,
+      "population": 9092436,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "de-CH",
+        "fr-CH",
+        "it-CH",
+        "rm"
+      ],
+      "neighbours": [
+        "DE",
+        "IT",
+        "LI",
+        "FR",
+        "AT"
+      ]
+    },
+    "CI": {
+      "iso3": "CIV",
+      "geonameId": 2287781,
+      "continentCode": "AF",
+      "area": 322460,
+      "population": 32711547,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "fr-CI"
+      ],
+      "neighbours": [
+        "LR",
+        "GH",
+        "GN",
+        "BF",
+        "ML"
+      ]
+    },
+    "CK": {
+      "iso3": "COK",
+      "geonameId": 1899402,
+      "continentCode": "OC",
+      "area": 240,
+      "population": 21388,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en-CK",
+        "mi"
+      ],
+      "neighbours": []
+    },
+    "CL": {
+      "iso3": "CHL",
+      "geonameId": 3895114,
+      "continentCode": "SA",
+      "area": 756950,
+      "population": 19859921,
+      "postalCodeFormat": "#######",
+      "postalCodeRegex": "^(\\d{7})$",
+      "languages": [
+        "es-CL"
+      ],
+      "neighbours": [
+        "PE",
+        "BO",
+        "AR"
+      ]
+    },
+    "CM": {
+      "iso3": "CMR",
+      "geonameId": 2233387,
+      "continentCode": "AF",
+      "area": 475440,
+      "population": 29879337,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en-CM",
+        "fr-CM"
+      ],
+      "neighbours": [
+        "TD",
+        "CF",
+        "GA",
+        "GQ",
+        "CG",
+        "NG"
+      ]
+    },
+    "CN": {
+      "iso3": "CHN",
+      "geonameId": 1814991,
+      "continentCode": "AS",
+      "area": 9596960,
+      "population": 1406585000,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "zh-CN",
+        "yue",
+        "wuu",
+        "dta",
+        "ug",
+        "za"
+      ],
+      "neighbours": [
+        "LA",
+        "BT",
+        "TJ",
+        "KZ",
+        "MN",
+        "AF",
+        "NP",
+        "MM",
+        "KG",
+        "PK",
+        "KP",
+        "RU",
+        "VN",
+        "IN"
+      ]
+    },
+    "CO": {
+      "iso3": "COL",
+      "geonameId": 3686110,
+      "continentCode": "SA",
+      "area": 1138910,
+      "population": 53425635,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "es-CO"
+      ],
+      "neighbours": [
+        "EC",
+        "PE",
+        "PA",
+        "BR",
+        "VE"
+      ]
+    },
+    "CR": {
+      "iso3": "CRI",
+      "geonameId": 3624060,
+      "continentCode": "NA",
+      "area": 51100,
+      "population": 5152950,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "es-CR",
+        "en"
+      ],
+      "neighbours": [
+        "PA",
+        "NI"
+      ]
+    },
+    "CU": {
+      "iso3": "CUB",
+      "geonameId": 3562981,
+      "continentCode": "NA",
+      "area": 110860,
+      "population": 10937203,
+      "postalCodeFormat": "CP #####",
+      "postalCodeRegex": "^(?:CP)*(\\d{5})$",
+      "languages": [
+        "es-CU",
+        "pap"
+      ],
+      "neighbours": [
+        "US"
+      ]
+    },
+    "CV": {
+      "iso3": "CPV",
+      "geonameId": 3374766,
+      "continentCode": "AF",
+      "area": 4033,
+      "population": 527326,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "pt-CV"
+      ],
+      "neighbours": []
+    },
+    "CW": {
+      "iso3": "CUW",
+      "geonameId": 7626836,
+      "continentCode": "NA",
+      "area": 444,
+      "population": 156263,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "nl",
+        "pap"
+      ],
+      "neighbours": []
+    },
+    "CX": {
+      "iso3": "CXR",
+      "geonameId": 2078138,
+      "continentCode": "OC",
+      "area": 135,
+      "population": 1500,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "en",
+        "zh",
+        "ms-CX"
+      ],
+      "neighbours": []
+    },
+    "CY": {
+      "iso3": "CYP",
+      "geonameId": 146669,
+      "continentCode": "EU",
+      "area": 9250,
+      "population": 1370754,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(?:CY-?)*(\\d{4})$",
+      "languages": [
+        "el-CY",
+        "tr-CY",
+        "en"
+      ],
+      "neighbours": []
+    },
+    "CZ": {
+      "iso3": "CZE",
+      "geonameId": 3077311,
+      "continentCode": "EU",
+      "area": 78866,
+      "population": 10886878,
+      "postalCodeFormat": "### ##",
+      "postalCodeRegex": "^\\d{3}\\s?\\d{2}$",
+      "languages": [
+        "cs",
+        "sk"
+      ],
+      "neighbours": [
+        "PL",
+        "DE",
+        "SK",
+        "AT"
+      ]
+    },
+    "DE": {
+      "iso3": "DEU",
+      "geonameId": 2921044,
+      "continentCode": "EU",
+      "area": 357021,
+      "population": 83491249,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "de"
+      ],
+      "neighbours": [
+        "CH",
+        "PL",
+        "NL",
+        "DK",
+        "BE",
+        "CZ",
+        "LU",
+        "FR",
+        "AT"
+      ]
+    },
+    "DJ": {
+      "iso3": "DJI",
+      "geonameId": 223816,
+      "continentCode": "AF",
+      "area": 23000,
+      "population": 1184076,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "fr-DJ",
+        "ar",
+        "so-DJ",
+        "aa"
+      ],
+      "neighbours": [
+        "ER",
+        "ET",
+        "SO"
+      ]
+    },
+    "DK": {
+      "iso3": "DNK",
+      "geonameId": 2623032,
+      "continentCode": "EU",
+      "area": 43094,
+      "population": 6009169,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "da-DK",
+        "en",
+        "fo",
+        "de-DK"
+      ],
+      "neighbours": [
+        "DE"
+      ]
+    },
+    "DM": {
+      "iso3": "DMA",
+      "geonameId": 3575830,
+      "continentCode": "NA",
+      "area": 754,
+      "population": 65871,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en-DM"
+      ],
+      "neighbours": []
+    },
+    "DO": {
+      "iso3": "DOM",
+      "geonameId": 3508796,
+      "continentCode": "NA",
+      "area": 48730,
+      "population": 11520487,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "es-DO"
+      ],
+      "neighbours": [
+        "HT"
+      ]
+    },
+    "DZ": {
+      "iso3": "DZA",
+      "geonameId": 2589581,
+      "continentCode": "AF",
+      "area": 2381740,
+      "population": 47435312,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "ar-DZ"
+      ],
+      "neighbours": [
+        "NE",
+        "EH",
+        "LY",
+        "MR",
+        "TN",
+        "MA",
+        "ML"
+      ]
+    },
+    "EC": {
+      "iso3": "ECU",
+      "geonameId": 3658394,
+      "continentCode": "SA",
+      "area": 256370,
+      "population": 18289896,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "es-EC"
+      ],
+      "neighbours": [
+        "PE",
+        "CO"
+      ]
+    },
+    "EE": {
+      "iso3": "EST",
+      "geonameId": 453733,
+      "continentCode": "EU",
+      "area": 45226,
+      "population": 1366475,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "et",
+        "ru"
+      ],
+      "neighbours": [
+        "RU",
+        "LV"
+      ]
+    },
+    "EG": {
+      "iso3": "EGY",
+      "geonameId": 357994,
+      "continentCode": "AF",
+      "area": 1001450,
+      "population": 118365995,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "ar-EG",
+        "en",
+        "fr"
+      ],
+      "neighbours": [
+        "LY",
+        "SD",
+        "IL",
+        "PS"
+      ]
+    },
+    "EH": {
+      "iso3": "ESH",
+      "geonameId": 2461445,
+      "continentCode": "AF",
+      "area": 266000,
+      "population": 273008,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "ar",
+        "mey"
+      ],
+      "neighbours": [
+        "DZ",
+        "MR",
+        "MA"
+      ]
+    },
+    "ER": {
+      "iso3": "ERI",
+      "geonameId": 338010,
+      "continentCode": "AF",
+      "area": 121320,
+      "population": 3607003,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "aa-ER",
+        "ar",
+        "tig",
+        "kun",
+        "ti-ER"
+      ],
+      "neighbours": [
+        "ET",
+        "SD",
+        "DJ"
+      ]
+    },
+    "ES": {
+      "iso3": "ESP",
+      "geonameId": 2510769,
+      "continentCode": "EU",
+      "area": 504782,
+      "population": 49355143,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "es-ES",
+        "ca",
+        "gl",
+        "eu",
+        "oc"
+      ],
+      "neighbours": [
+        "AD",
+        "PT",
+        "GI",
+        "FR",
+        "MA"
+      ]
+    },
+    "ET": {
+      "iso3": "ETH",
+      "geonameId": 337996,
+      "continentCode": "AF",
+      "area": 1127127,
+      "population": 135472051,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "am",
+        "en-ET",
+        "om-ET",
+        "ti-ET",
+        "so-ET",
+        "sid"
+      ],
+      "neighbours": [
+        "ER",
+        "KE",
+        "SD",
+        "SS",
+        "SO",
+        "DJ"
+      ]
+    },
+    "FI": {
+      "iso3": "FIN",
+      "geonameId": 660013,
+      "continentCode": "EU",
+      "area": 337030,
+      "population": 5646436,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(?:FI)*(\\d{5})$",
+      "languages": [
+        "fi-FI",
+        "sv-FI",
+        "smn"
+      ],
+      "neighbours": [
+        "NO",
+        "RU",
+        "SE"
+      ]
+    },
+    "FJ": {
+      "iso3": "FJI",
+      "geonameId": 2205218,
+      "continentCode": "OC",
+      "area": 18270,
+      "population": 933154,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en-FJ",
+        "fj"
+      ],
+      "neighbours": []
+    },
+    "FK": {
+      "iso3": "FLK",
+      "geonameId": 3474414,
+      "continentCode": "SA",
+      "area": 12173,
+      "population": 2638,
+      "postalCodeFormat": "FIQQ 1ZZ",
+      "postalCodeRegex": "FIQQ 1ZZ",
+      "languages": [
+        "en-FK"
+      ],
+      "neighbours": []
+    },
+    "FM": {
+      "iso3": "FSM",
+      "geonameId": 2081918,
+      "continentCode": "OC",
+      "area": 702,
+      "population": 113683,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "en-FM",
+        "chk",
+        "pon",
+        "yap",
+        "kos",
+        "uli",
+        "woe",
+        "nkr",
+        "kpg"
+      ],
+      "neighbours": []
+    },
+    "FO": {
+      "iso3": "FRO",
+      "geonameId": 2622320,
+      "continentCode": "EU",
+      "area": 1399,
+      "population": 54900,
+      "postalCodeFormat": "###",
+      "postalCodeRegex": "^(?:FO)*(\\d{3})$",
+      "languages": [
+        "fo",
+        "da-FO"
+      ],
+      "neighbours": []
+    },
+    "FR": {
+      "iso3": "FRA",
+      "geonameId": 3017382,
+      "continentCode": "EU",
+      "area": 547030,
+      "population": 68720337,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "fr-FR",
+        "frp",
+        "br",
+        "co",
+        "ca",
+        "eu",
+        "oc"
+      ],
+      "neighbours": [
+        "CH",
+        "DE",
+        "BE",
+        "LU",
+        "IT",
+        "AD",
+        "MC",
+        "ES"
+      ]
+    },
+    "GA": {
+      "iso3": "GAB",
+      "geonameId": 2400553,
+      "continentCode": "AF",
+      "area": 267667,
+      "population": 2593130,
+      "postalCodeFormat": "##",
+      "postalCodeRegex": "^(\\d{2})$",
+      "languages": [
+        "fr-GA"
+      ],
+      "neighbours": [
+        "CM",
+        "GQ",
+        "CG"
+      ]
+    },
+    "GB": {
+      "iso3": "GBR",
+      "geonameId": 2635167,
+      "continentCode": "EU",
+      "area": 244820,
+      "population": 69487000,
+      "postalCodeFormat": "@# #@@|@## #@@|@@# #@@|@@## #@@|@#@ #@@|@@#@ #@@|GIR0AA",
+      "postalCodeRegex": "^([Gg][Ii][Rr]\\s?0[Aa]{2})|((([A-Za-z][0-9]{1,2})|(([A-Za-z][A-Ha-hJ-Yj-y][0-9]{1,2})|(([A-Za-z][0-9][A-Za-z])|([A-Za-z][A-Ha-hJ-Yj-y][0-9]?[A-Za-z]))))\\s?[0-9][A-Za-z]{2})$",
+      "languages": [
+        "en-GB",
+        "cy-GB",
+        "gd"
+      ],
+      "neighbours": [
+        "IE"
+      ]
+    },
+    "GD": {
+      "iso3": "GRD",
+      "geonameId": 3580239,
+      "continentCode": "NA",
+      "area": 344,
+      "population": 117303,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en-GD"
+      ],
+      "neighbours": []
+    },
+    "GE": {
+      "iso3": "GEO",
+      "geonameId": 614540,
+      "continentCode": "AS",
+      "area": 69700,
+      "population": 3935766,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "ka",
+        "ru",
+        "hy",
+        "az"
+      ],
+      "neighbours": [
+        "AM",
+        "AZ",
+        "TR",
+        "RU"
+      ]
+    },
+    "GF": {
+      "iso3": "GUF",
+      "geonameId": 3381670,
+      "continentCode": "SA",
+      "area": 91000,
+      "population": 195506,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^((97|98)3\\d{2})$",
+      "languages": [
+        "fr-GF"
+      ],
+      "neighbours": [
+        "SR",
+        "BR"
+      ]
+    },
+    "GG": {
+      "iso3": "GGY",
+      "geonameId": 3042362,
+      "continentCode": "EU",
+      "area": 78,
+      "population": 65228,
+      "postalCodeFormat": "@# #@@|@## #@@|@@# #@@|@@## #@@|@#@ #@@|@@#@ #@@|GIR0AA",
+      "postalCodeRegex": "^((?:(?:[A-PR-UWYZ][A-HK-Y]\\d[ABEHMNPRV-Y0-9]|[A-PR-UWYZ]\\d[A-HJKPS-UW0-9])\\s\\d[ABD-HJLNP-UW-Z]{2})|GIR\\s?0AA)$",
+      "languages": [
+        "en",
+        "nrf"
+      ],
+      "neighbours": []
+    },
+    "GH": {
+      "iso3": "GHA",
+      "geonameId": 2300660,
+      "continentCode": "AF",
+      "area": 239460,
+      "population": 35064272,
+      "postalCodeFormat": "@@-###-####|@@-###",
+      "postalCodeRegex": "^([A-Z]{2}-\\d{3}(?:-\\d{4})?)$",
+      "languages": [
+        "en-GH",
+        "ak",
+        "ee",
+        "tw"
+      ],
+      "neighbours": [
+        "CI",
+        "TG",
+        "BF"
+      ]
+    },
+    "GI": {
+      "iso3": "GIB",
+      "geonameId": 2411586,
+      "continentCode": "EU",
+      "area": 6.5,
+      "population": 40126,
+      "postalCodeFormat": "GX11 1AA",
+      "postalCodeRegex": "GX11 1AA",
+      "languages": [
+        "en-GI",
+        "es",
+        "it",
+        "pt"
+      ],
+      "neighbours": [
+        "ES"
+      ]
+    },
+    "GL": {
+      "iso3": "GRL",
+      "geonameId": 3425505,
+      "continentCode": "NA",
+      "area": 2166086,
+      "population": 56831,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "kl",
+        "da-GL",
+        "en"
+      ],
+      "neighbours": []
+    },
+    "GM": {
+      "iso3": "GMB",
+      "geonameId": 2413451,
+      "continentCode": "AF",
+      "area": 11300,
+      "population": 2822093,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en-GM",
+        "mnk",
+        "wof",
+        "wo",
+        "ff"
+      ],
+      "neighbours": [
+        "SN"
+      ]
+    },
+    "GN": {
+      "iso3": "GIN",
+      "geonameId": 2420477,
+      "continentCode": "AF",
+      "area": 245857,
+      "population": 15099727,
+      "postalCodeFormat": "###",
+      "postalCodeRegex": "^(\\d{3})$",
+      "languages": [
+        "fr-GN"
+      ],
+      "neighbours": [
+        "LR",
+        "SN",
+        "SL",
+        "CI",
+        "GW",
+        "ML"
+      ]
+    },
+    "GP": {
+      "iso3": "GLP",
+      "geonameId": 3579143,
+      "continentCode": "NA",
+      "area": 1780,
+      "population": 443000,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^((97|98)\\d{3})$",
+      "languages": [
+        "fr-GP"
+      ],
+      "neighbours": []
+    },
+    "GQ": {
+      "iso3": "GNQ",
+      "geonameId": 2309096,
+      "continentCode": "AF",
+      "area": 28051,
+      "population": 1938431,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "es-GQ",
+        "fr",
+        "pt"
+      ],
+      "neighbours": [
+        "GA",
+        "CM"
+      ]
+    },
+    "GR": {
+      "iso3": "GRC",
+      "geonameId": 390903,
+      "continentCode": "EU",
+      "area": 131940,
+      "population": 10413962,
+      "postalCodeFormat": "### ##",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "el-GR",
+        "en",
+        "fr"
+      ],
+      "neighbours": [
+        "AL",
+        "MK",
+        "TR",
+        "BG"
+      ]
+    },
+    "GS": {
+      "iso3": "SGS",
+      "geonameId": 3474415,
+      "continentCode": "AN",
+      "area": 3903,
+      "population": 30,
+      "postalCodeFormat": "SIQQ 1ZZ",
+      "postalCodeRegex": "SIQQ 1ZZ",
+      "languages": [
+        "en"
+      ],
+      "neighbours": []
+    },
+    "GT": {
+      "iso3": "GTM",
+      "geonameId": 3595528,
+      "continentCode": "NA",
+      "area": 108890,
+      "population": 18687881,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "es-GT"
+      ],
+      "neighbours": [
+        "MX",
+        "HN",
+        "BZ",
+        "SV"
+      ]
+    },
+    "GU": {
+      "iso3": "GUM",
+      "geonameId": 4043988,
+      "continentCode": "OC",
+      "area": 549,
+      "population": 168999,
+      "postalCodeFormat": "969##",
+      "postalCodeRegex": "^(969\\d{2})$",
+      "languages": [
+        "en-GU",
+        "ch-GU"
+      ],
+      "neighbours": []
+    },
+    "GW": {
+      "iso3": "GNB",
+      "geonameId": 2372248,
+      "continentCode": "AF",
+      "area": 36120,
+      "population": 2249515,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "pt-GW",
+        "pov"
+      ],
+      "neighbours": [
+        "SN",
+        "GN"
+      ]
+    },
+    "GY": {
+      "iso3": "GUY",
+      "geonameId": 3378535,
+      "continentCode": "SA",
+      "area": 214970,
+      "population": 835986,
+      "postalCodeFormat": "#######",
+      "postalCodeRegex": "^(\\d{7})$",
+      "languages": [
+        "en-GY"
+      ],
+      "neighbours": [
+        "SR",
+        "BR",
+        "VE"
+      ]
+    },
+    "HK": {
+      "iso3": "HKG",
+      "geonameId": 1819730,
+      "continentCode": "AS",
+      "area": 1092,
+      "population": 7498900,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "zh-HK",
+        "yue",
+        "zh",
+        "en"
+      ],
+      "neighbours": []
+    },
+    "HM": {
+      "iso3": "HMD",
+      "geonameId": 1547314,
+      "continentCode": "AN",
+      "area": 412,
+      "population": 0,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [],
+      "neighbours": []
+    },
+    "HN": {
+      "iso3": "HND",
+      "geonameId": 3608932,
+      "continentCode": "NA",
+      "area": 112090,
+      "population": 11005850,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "es-HN",
+        "cab",
+        "miq"
+      ],
+      "neighbours": [
+        "GT",
+        "NI",
+        "SV"
+      ]
+    },
+    "HR": {
+      "iso3": "HRV",
+      "geonameId": 3202326,
+      "continentCode": "EU",
+      "area": 56542,
+      "population": 3876200,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(?:HR)*(\\d{5})$",
+      "languages": [
+        "hr-HR",
+        "sr"
+      ],
+      "neighbours": [
+        "HU",
+        "SI",
+        "BA",
+        "ME",
+        "RS"
+      ]
+    },
+    "HT": {
+      "iso3": "HTI",
+      "geonameId": 3723988,
+      "continentCode": "NA",
+      "area": 27750,
+      "population": 11906095,
+      "postalCodeFormat": "HT####",
+      "postalCodeRegex": "^(?:HT)*(\\d{4})$",
+      "languages": [
+        "ht",
+        "fr-HT"
+      ],
+      "neighbours": [
+        "DO"
+      ]
+    },
+    "HU": {
+      "iso3": "HUN",
+      "geonameId": 719819,
+      "continentCode": "EU",
+      "area": 93030,
+      "population": 9514251,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "hu-HU"
+      ],
+      "neighbours": [
+        "SK",
+        "SI",
+        "RO",
+        "UA",
+        "HR",
+        "AT",
+        "RS"
+      ]
+    },
+    "ID": {
+      "iso3": "IDN",
+      "geonameId": 1643084,
+      "continentCode": "AS",
+      "area": 1919440,
+      "population": 285721236,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "id",
+        "en",
+        "nl",
+        "jv"
+      ],
+      "neighbours": [
+        "PG",
+        "TL",
+        "MY"
+      ]
+    },
+    "IE": {
+      "iso3": "IRL",
+      "geonameId": 2963597,
+      "continentCode": "EU",
+      "area": 70280,
+      "population": 5484367,
+      "postalCodeFormat": "@@@ @@@@",
+      "postalCodeRegex": "^(D6W|[AC-FHKNPRTV-Y][0-9]{2})\\s?([AC-FHKNPRTV-Y0-9]{4})",
+      "languages": [
+        "en-IE",
+        "ga-IE"
+      ],
+      "neighbours": [
+        "GB"
+      ]
+    },
+    "IL": {
+      "iso3": "ISR",
+      "geonameId": 294640,
+      "continentCode": "AS",
+      "area": 20770,
+      "population": 10122800,
+      "postalCodeFormat": "#######",
+      "postalCodeRegex": "^(\\d{7}|\\d{5})$",
+      "languages": [
+        "he",
+        "ar-IL",
+        "en-IL"
+      ],
+      "neighbours": [
+        "SY",
+        "JO",
+        "LB",
+        "EG",
+        "PS"
+      ]
+    },
+    "IM": {
+      "iso3": "IMN",
+      "geonameId": 3042225,
+      "continentCode": "EU",
+      "area": 572,
+      "population": 84118,
+      "postalCodeFormat": "@# #@@|@## #@@|@@# #@@|@@## #@@|@#@ #@@|@@#@ #@@|GIR0AA",
+      "postalCodeRegex": "^((?:(?:[A-PR-UWYZ][A-HK-Y]\\d[ABEHMNPRV-Y0-9]|[A-PR-UWYZ]\\d[A-HJKPS-UW0-9])\\s\\d[ABD-HJLNP-UW-Z]{2})|GIR\\s?0AA)$",
+      "languages": [
+        "en",
+        "gv"
+      ],
+      "neighbours": []
+    },
+    "IN": {
+      "iso3": "IND",
+      "geonameId": 1269750,
+      "continentCode": "AS",
+      "area": 3287590,
+      "population": 1463865525,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "en-IN",
+        "hi",
+        "bn",
+        "te",
+        "mr",
+        "ta",
+        "ur",
+        "gu",
+        "kn",
+        "ml",
+        "or",
+        "pa",
+        "as",
+        "bh",
+        "sat",
+        "ks",
+        "ne",
+        "sd",
+        "kok",
+        "doi",
+        "mni",
+        "sit",
+        "sa",
+        "fr",
+        "lus",
+        "inc"
+      ],
+      "neighbours": [
+        "CN",
+        "NP",
+        "MM",
+        "BT",
+        "PK",
+        "BD"
+      ]
+    },
+    "IO": {
+      "iso3": "IOT",
+      "geonameId": 1282588,
+      "continentCode": "AS",
+      "area": 60,
+      "population": 4000,
+      "postalCodeFormat": "BBND 1ZZ",
+      "postalCodeRegex": "BBND 1ZZ",
+      "languages": [
+        "en-IO"
+      ],
+      "neighbours": []
+    },
+    "IQ": {
+      "iso3": "IRQ",
+      "geonameId": 99237,
+      "continentCode": "AS",
+      "area": 437072,
+      "population": 47020774,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "ar-IQ",
+        "ku",
+        "hy"
+      ],
+      "neighbours": [
+        "SY",
+        "SA",
+        "IR",
+        "JO",
+        "TR",
+        "KW"
+      ]
+    },
+    "IR": {
+      "iso3": "IRN",
+      "geonameId": 130758,
+      "continentCode": "AS",
+      "area": 1648000,
+      "population": 92417681,
+      "postalCodeFormat": "##########",
+      "postalCodeRegex": "^(\\d{10})$",
+      "languages": [
+        "fa-IR",
+        "ku"
+      ],
+      "neighbours": [
+        "TM",
+        "AF",
+        "IQ",
+        "AM",
+        "PK",
+        "AZ",
+        "TR"
+      ]
+    },
+    "IS": {
+      "iso3": "ISL",
+      "geonameId": 2629691,
+      "continentCode": "EU",
+      "area": 103000,
+      "population": 392404,
+      "postalCodeFormat": "###",
+      "postalCodeRegex": "^(\\d{3})$",
+      "languages": [
+        "is",
+        "en",
+        "de",
+        "da",
+        "sv",
+        "no"
+      ],
+      "neighbours": []
+    },
+    "IT": {
+      "iso3": "ITA",
+      "geonameId": 3175395,
+      "continentCode": "EU",
+      "area": 301230,
+      "population": 58915656,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "it-IT",
+        "de-IT",
+        "fr-IT",
+        "sc",
+        "ca",
+        "co",
+        "sl"
+      ],
+      "neighbours": [
+        "CH",
+        "VA",
+        "SI",
+        "SM",
+        "FR",
+        "AT"
+      ]
+    },
+    "JE": {
+      "iso3": "JEY",
+      "geonameId": 3042142,
+      "continentCode": "EU",
+      "area": 116,
+      "population": 90812,
+      "postalCodeFormat": "@# #@@|@## #@@|@@# #@@|@@## #@@|@#@ #@@|@@#@ #@@|GIR0AA",
+      "postalCodeRegex": "^((?:(?:[A-PR-UWYZ][A-HK-Y]\\d[ABEHMNPRV-Y0-9]|[A-PR-UWYZ]\\d[A-HJKPS-UW0-9])\\s\\d[ABD-HJLNP-UW-Z]{2})|GIR\\s?0AA)$",
+      "languages": [
+        "en",
+        "fr",
+        "nrf"
+      ],
+      "neighbours": []
+    },
+    "JM": {
+      "iso3": "JAM",
+      "geonameId": 3489940,
+      "continentCode": "NA",
+      "area": 10991,
+      "population": 2837077,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en-JM"
+      ],
+      "neighbours": []
+    },
+    "JO": {
+      "iso3": "JOR",
+      "geonameId": 248816,
+      "continentCode": "AS",
+      "area": 92300,
+      "population": 11520684,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "ar-JO",
+        "en"
+      ],
+      "neighbours": [
+        "SY",
+        "SA",
+        "IQ",
+        "IL",
+        "PS"
+      ]
+    },
+    "JP": {
+      "iso3": "JPN",
+      "geonameId": 1861060,
+      "continentCode": "AS",
+      "area": 377835,
+      "population": 123366734,
+      "postalCodeFormat": "###-####",
+      "postalCodeRegex": "^\\d{3}-\\d{4}$",
+      "languages": [
+        "ja"
+      ],
+      "neighbours": []
+    },
+    "KE": {
+      "iso3": "KEN",
+      "geonameId": 192950,
+      "continentCode": "AF",
+      "area": 582650,
+      "population": 57532493,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "en-KE",
+        "sw-KE"
+      ],
+      "neighbours": [
+        "ET",
+        "TZ",
+        "SS",
+        "SO",
+        "UG"
+      ]
+    },
+    "KG": {
+      "iso3": "KGZ",
+      "geonameId": 1527747,
+      "continentCode": "AS",
+      "area": 198500,
+      "population": 7343064,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "ky",
+        "uz",
+        "ru"
+      ],
+      "neighbours": [
+        "CN",
+        "TJ",
+        "UZ",
+        "KZ"
+      ]
+    },
+    "KH": {
+      "iso3": "KHM",
+      "geonameId": 1831722,
+      "continentCode": "AS",
+      "area": 181040,
+      "population": 17847982,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "km",
+        "fr",
+        "en"
+      ],
+      "neighbours": [
+        "LA",
+        "TH",
+        "VN"
+      ]
+    },
+    "KI": {
+      "iso3": "KIR",
+      "geonameId": 4030945,
+      "continentCode": "OC",
+      "area": 811,
+      "population": 136488,
+      "postalCodeFormat": "@@####",
+      "postalCodeRegex": "^([A-Z]{2}\\d{4})$",
+      "languages": [
+        "en-KI",
+        "gil"
+      ],
+      "neighbours": []
+    },
+    "KM": {
+      "iso3": "COM",
+      "geonameId": 921929,
+      "continentCode": "AF",
+      "area": 2170,
+      "population": 882847,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "ar",
+        "fr-KM"
+      ],
+      "neighbours": []
+    },
+    "KN": {
+      "iso3": "KNA",
+      "geonameId": 3575174,
+      "continentCode": "NA",
+      "area": 261,
+      "population": 46922,
+      "postalCodeFormat": "KN####",
+      "postalCodeRegex": "^(?:KN)*(\\d{4})$",
+      "languages": [
+        "en-KN"
+      ],
+      "neighbours": []
+    },
+    "KP": {
+      "iso3": "PRK",
+      "geonameId": 1873107,
+      "continentCode": "AS",
+      "area": 120540,
+      "population": 26571036,
+      "postalCodeFormat": "###-###",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "ko-KP"
+      ],
+      "neighbours": [
+        "CN",
+        "KR",
+        "RU"
+      ]
+    },
+    "KR": {
+      "iso3": "KOR",
+      "geonameId": 1835841,
+      "continentCode": "AS",
+      "area": 98480,
+      "population": 51684564,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "ko-KR",
+        "en"
+      ],
+      "neighbours": [
+        "KP"
+      ]
+    },
+    "KW": {
+      "iso3": "KWT",
+      "geonameId": 285570,
+      "continentCode": "AS",
+      "area": 17820,
+      "population": 4865298,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "ar-KW",
+        "en"
+      ],
+      "neighbours": [
+        "SA",
+        "IQ"
+      ]
+    },
+    "KY": {
+      "iso3": "CYM",
+      "geonameId": 3580718,
+      "continentCode": "NA",
+      "area": 262,
+      "population": 75844,
+      "postalCodeFormat": "KY#-####",
+      "postalCodeRegex": "^KY\\d-\\d{4}$",
+      "languages": [
+        "en-KY"
+      ],
+      "neighbours": []
+    },
+    "KZ": {
+      "iso3": "KAZ",
+      "geonameId": 1522867,
+      "continentCode": "AS",
+      "area": 2717300,
+      "population": 20843754,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "kk",
+        "ru"
+      ],
+      "neighbours": [
+        "TM",
+        "CN",
+        "KG",
+        "UZ",
+        "RU"
+      ]
+    },
+    "LA": {
+      "iso3": "LAO",
+      "geonameId": 1655842,
+      "continentCode": "AS",
+      "area": 236800,
+      "population": 7873046,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "lo",
+        "fr",
+        "en"
+      ],
+      "neighbours": [
+        "CN",
+        "MM",
+        "KH",
+        "TH",
+        "VN"
+      ]
+    },
+    "LB": {
+      "iso3": "LBN",
+      "geonameId": 272103,
+      "continentCode": "AS",
+      "area": 10400,
+      "population": 5849421,
+      "postalCodeFormat": "#### ####|####",
+      "postalCodeRegex": "^(\\d{4}(\\d{4})?)$",
+      "languages": [
+        "ar-LB",
+        "fr-LB",
+        "en",
+        "hy"
+      ],
+      "neighbours": [
+        "SY",
+        "IL"
+      ]
+    },
+    "LC": {
+      "iso3": "LCA",
+      "geonameId": 3576468,
+      "continentCode": "NA",
+      "area": 616,
+      "population": 180149,
+      "postalCodeFormat": "LC###-###",
+      "postalCodeRegex": "^LC\\d{3}-\\d{3}$",
+      "languages": [
+        "en-LC"
+      ],
+      "neighbours": []
+    },
+    "LI": {
+      "iso3": "LIE",
+      "geonameId": 3042058,
+      "continentCode": "EU",
+      "area": 160,
+      "population": 41024,
+      "postalCodeFormat": "94##",
+      "postalCodeRegex": "^((94\\d{2}))$",
+      "languages": [
+        "de-LI"
+      ],
+      "neighbours": [
+        "CH",
+        "AT"
+      ]
+    },
+    "LK": {
+      "iso3": "LKA",
+      "geonameId": 1227603,
+      "continentCode": "AS",
+      "area": 65610,
+      "population": 21756000,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "si",
+        "ta",
+        "en"
+      ],
+      "neighbours": []
+    },
+    "LR": {
+      "iso3": "LBR",
+      "geonameId": 2275384,
+      "continentCode": "AF",
+      "area": 111370,
+      "population": 5731206,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "en-LR"
+      ],
+      "neighbours": [
+        "SL",
+        "CI",
+        "GN"
+      ]
+    },
+    "LS": {
+      "iso3": "LSO",
+      "geonameId": 932692,
+      "continentCode": "AF",
+      "area": 30355,
+      "population": 2363325,
+      "postalCodeFormat": "###",
+      "postalCodeRegex": "^(\\d{3})$",
+      "languages": [
+        "en-LS",
+        "st",
+        "zu",
+        "xh"
+      ],
+      "neighbours": [
+        "ZA"
+      ]
+    },
+    "LT": {
+      "iso3": "LTU",
+      "geonameId": 597427,
+      "continentCode": "EU",
+      "area": 65200,
+      "population": 2888774,
+      "postalCodeFormat": "LT-#####",
+      "postalCodeRegex": "^(?:LT)*(\\d{5})$",
+      "languages": [
+        "lt",
+        "ru",
+        "pl"
+      ],
+      "neighbours": [
+        "PL",
+        "BY",
+        "RU",
+        "LV"
+      ]
+    },
+    "LU": {
+      "iso3": "LUX",
+      "geonameId": 2960313,
+      "continentCode": "EU",
+      "area": 2586,
+      "population": 686970,
+      "postalCodeFormat": "L-####",
+      "postalCodeRegex": "^(?:L-)?\\d{4}$",
+      "languages": [
+        "lb",
+        "de-LU",
+        "fr-LU"
+      ],
+      "neighbours": [
+        "DE",
+        "BE",
+        "FR"
+      ]
+    },
+    "LV": {
+      "iso3": "LVA",
+      "geonameId": 458258,
+      "continentCode": "EU",
+      "area": 64589,
+      "population": 1847785,
+      "postalCodeFormat": "LV-####",
+      "postalCodeRegex": "^(?:LV)*(\\d{4})$",
+      "languages": [
+        "lv",
+        "ru",
+        "lt"
+      ],
+      "neighbours": [
+        "LT",
+        "EE",
+        "BY",
+        "RU"
+      ]
+    },
+    "LY": {
+      "iso3": "LBY",
+      "geonameId": 2215636,
+      "continentCode": "AF",
+      "area": 1759540,
+      "population": 7458555,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "ar-LY",
+        "it",
+        "en"
+      ],
+      "neighbours": [
+        "TD",
+        "NE",
+        "DZ",
+        "SD",
+        "TN",
+        "EG"
+      ]
+    },
+    "MA": {
+      "iso3": "MAR",
+      "geonameId": 2542007,
+      "continentCode": "AF",
+      "area": 446550,
+      "population": 38430770,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "ar-MA",
+        "ber",
+        "fr"
+      ],
+      "neighbours": [
+        "DZ",
+        "EH",
+        "ES"
+      ]
+    },
+    "MC": {
+      "iso3": "MCO",
+      "geonameId": 2993457,
+      "continentCode": "EU",
+      "area": 1.95,
+      "population": 38341,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "fr-MC",
+        "en",
+        "it"
+      ],
+      "neighbours": [
+        "FR"
+      ]
+    },
+    "MD": {
+      "iso3": "MDA",
+      "geonameId": 617790,
+      "continentCode": "EU",
+      "area": 33843,
+      "population": 2360527,
+      "postalCodeFormat": "MD-####",
+      "postalCodeRegex": "^MD-\\d{4}$",
+      "languages": [
+        "ro",
+        "ru",
+        "gag",
+        "tr"
+      ],
+      "neighbours": [
+        "RO",
+        "UA"
+      ]
+    },
+    "ME": {
+      "iso3": "MNE",
+      "geonameId": 3194884,
+      "continentCode": "EU",
+      "area": 14026,
+      "population": 623129,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "sr",
+        "hu",
+        "bs",
+        "sq",
+        "hr",
+        "rom"
+      ],
+      "neighbours": [
+        "AL",
+        "HR",
+        "BA",
+        "RS",
+        "XK"
+      ]
+    },
+    "MF": {
+      "iso3": "MAF",
+      "geonameId": 3578421,
+      "continentCode": "NA",
+      "area": 53,
+      "population": 24941,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "fr"
+      ],
+      "neighbours": [
+        "SX"
+      ]
+    },
+    "MG": {
+      "iso3": "MDG",
+      "geonameId": 1062947,
+      "continentCode": "AF",
+      "area": 587040,
+      "population": 32740678,
+      "postalCodeFormat": "###",
+      "postalCodeRegex": "^(\\d{3})$",
+      "languages": [
+        "fr-MG",
+        "mg"
+      ],
+      "neighbours": []
+    },
+    "MH": {
+      "iso3": "MHL",
+      "geonameId": 2080185,
+      "continentCode": "OC",
+      "area": 181.3,
+      "population": 36282,
+      "postalCodeFormat": "#####-####",
+      "postalCodeRegex": "^969\\d{2}(-\\d{4})$",
+      "languages": [
+        "mh",
+        "en-MH"
+      ],
+      "neighbours": []
+    },
+    "MK": {
+      "iso3": "MKD",
+      "geonameId": 718075,
+      "continentCode": "EU",
+      "area": 25333,
+      "population": 1820909,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "mk",
+        "sq",
+        "tr",
+        "rmm",
+        "sr"
+      ],
+      "neighbours": [
+        "AL",
+        "GR",
+        "BG",
+        "RS",
+        "XK"
+      ]
+    },
+    "ML": {
+      "iso3": "MLI",
+      "geonameId": 2453866,
+      "continentCode": "AF",
+      "area": 1240000,
+      "population": 25198821,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "fr-ML",
+        "bm"
+      ],
+      "neighbours": [
+        "SN",
+        "NE",
+        "DZ",
+        "CI",
+        "GN",
+        "MR",
+        "BF"
+      ]
+    },
+    "MM": {
+      "iso3": "MMR",
+      "geonameId": 1327865,
+      "continentCode": "AS",
+      "area": 678500,
+      "population": 54850648,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "my"
+      ],
+      "neighbours": [
+        "CN",
+        "LA",
+        "TH",
+        "BD",
+        "IN"
+      ]
+    },
+    "MN": {
+      "iso3": "MNG",
+      "geonameId": 2029969,
+      "continentCode": "AS",
+      "area": 1565000,
+      "population": 3568978,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "mn",
+        "ru"
+      ],
+      "neighbours": [
+        "CN",
+        "RU"
+      ]
+    },
+    "MO": {
+      "iso3": "MAC",
+      "geonameId": 1821275,
+      "continentCode": "AS",
+      "area": 33,
+      "population": 685900,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "zh",
+        "zh-MO",
+        "pt"
+      ],
+      "neighbours": []
+    },
+    "MP": {
+      "iso3": "MNP",
+      "geonameId": 4041468,
+      "continentCode": "OC",
+      "area": 477,
+      "population": 43541,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^9695\\d{1}$",
+      "languages": [
+        "fil",
+        "tl",
+        "zh",
+        "ch-MP",
+        "en-MP"
+      ],
+      "neighbours": []
+    },
+    "MQ": {
+      "iso3": "MTQ",
+      "geonameId": 3570311,
+      "continentCode": "NA",
+      "area": 1100,
+      "population": 432900,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "fr-MQ"
+      ],
+      "neighbours": []
+    },
+    "MR": {
+      "iso3": "MRT",
+      "geonameId": 2378080,
+      "continentCode": "AF",
+      "area": 1030700,
+      "population": 5315065,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "ar-MR",
+        "fuc",
+        "snk",
+        "fr",
+        "mey",
+        "wo"
+      ],
+      "neighbours": [
+        "SN",
+        "DZ",
+        "EH",
+        "ML"
+      ]
+    },
+    "MS": {
+      "iso3": "MSR",
+      "geonameId": 3578097,
+      "continentCode": "NA",
+      "area": 102,
+      "population": 9341,
+      "postalCodeFormat": "MSR####",
+      "postalCodeRegex": "^(?:MSR)*(\\d{4})$",
+      "languages": [
+        "en-MS"
+      ],
+      "neighbours": []
+    },
+    "MT": {
+      "iso3": "MLT",
+      "geonameId": 2562770,
+      "continentCode": "EU",
+      "area": 316,
+      "population": 579704,
+      "postalCodeFormat": "@@@ ####",
+      "postalCodeRegex": "^[A-Z]{3}\\s?\\d{4}$",
+      "languages": [
+        "mt",
+        "en-MT"
+      ],
+      "neighbours": []
+    },
+    "MU": {
+      "iso3": "MUS",
+      "geonameId": 934292,
+      "continentCode": "AF",
+      "area": 2040,
+      "population": 1243741,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "en-MU",
+        "bho",
+        "fr"
+      ],
+      "neighbours": []
+    },
+    "MV": {
+      "iso3": "MDV",
+      "geonameId": 1282028,
+      "continentCode": "AS",
+      "area": 300,
+      "population": 529676,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "dv",
+        "en"
+      ],
+      "neighbours": []
+    },
+    "MW": {
+      "iso3": "MWI",
+      "geonameId": 927384,
+      "continentCode": "AF",
+      "area": 118480,
+      "population": 22216120,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "ny",
+        "yao",
+        "tum",
+        "swk"
+      ],
+      "neighbours": [
+        "TZ",
+        "MZ",
+        "ZM"
+      ]
+    },
+    "MX": {
+      "iso3": "MEX",
+      "geonameId": 3996063,
+      "continentCode": "NA",
+      "area": 1972550,
+      "population": 131946900,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "es-MX"
+      ],
+      "neighbours": [
+        "GT",
+        "US",
+        "BZ"
+      ]
+    },
+    "MY": {
+      "iso3": "MYS",
+      "geonameId": 1733045,
+      "continentCode": "AS",
+      "area": 329750,
+      "population": 35977838,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "ms-MY",
+        "en",
+        "zh",
+        "ta",
+        "te",
+        "ml",
+        "pa",
+        "th"
+      ],
+      "neighbours": [
+        "BN",
+        "TH",
+        "ID"
+      ]
+    },
+    "MZ": {
+      "iso3": "MOZ",
+      "geonameId": 1036973,
+      "continentCode": "AF",
+      "area": 801590,
+      "population": 35631653,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "pt-MZ",
+        "vmw"
+      ],
+      "neighbours": [
+        "ZW",
+        "TZ",
+        "SZ",
+        "ZA",
+        "ZM",
+        "MW"
+      ]
+    },
+    "NA": {
+      "iso3": "NAM",
+      "geonameId": 3355338,
+      "continentCode": "AF",
+      "area": 825418,
+      "population": 3092816,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "en-NA",
+        "af",
+        "de",
+        "hz",
+        "naq"
+      ],
+      "neighbours": [
+        "ZA",
+        "BW",
+        "ZM",
+        "AO"
+      ]
+    },
+    "NC": {
+      "iso3": "NCL",
+      "geonameId": 2139685,
+      "continentCode": "OC",
+      "area": 19060,
+      "population": 295333,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "fr-NC"
+      ],
+      "neighbours": []
+    },
+    "NE": {
+      "iso3": "NER",
+      "geonameId": 2440476,
+      "continentCode": "AF",
+      "area": 1267000,
+      "population": 27917831,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "fr-NE",
+        "ha",
+        "kr",
+        "dje"
+      ],
+      "neighbours": [
+        "TD",
+        "BJ",
+        "DZ",
+        "LY",
+        "BF",
+        "NG",
+        "ML"
+      ]
+    },
+    "NF": {
+      "iso3": "NFK",
+      "geonameId": 2155115,
+      "continentCode": "OC",
+      "area": 34.6,
+      "population": 1828,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "en-NF"
+      ],
+      "neighbours": []
+    },
+    "NG": {
+      "iso3": "NGA",
+      "geonameId": 2328926,
+      "continentCode": "AF",
+      "area": 923768,
+      "population": 237527782,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "en-NG",
+        "ha",
+        "yo",
+        "ig",
+        "ff"
+      ],
+      "neighbours": [
+        "TD",
+        "NE",
+        "BJ",
+        "CM"
+      ]
+    },
+    "NI": {
+      "iso3": "NIC",
+      "geonameId": 3617476,
+      "continentCode": "NA",
+      "area": 129494,
+      "population": 7007502,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "es-NI",
+        "en"
+      ],
+      "neighbours": [
+        "CR",
+        "HN"
+      ]
+    },
+    "NL": {
+      "iso3": "NLD",
+      "geonameId": 2750405,
+      "continentCode": "EU",
+      "area": 41526,
+      "population": 18087633,
+      "postalCodeFormat": "#### @@",
+      "postalCodeRegex": "^(\\d{4}\\s?[a-zA-Z]{2})$",
+      "languages": [
+        "nl-NL",
+        "fy-NL"
+      ],
+      "neighbours": [
+        "DE",
+        "BE"
+      ]
+    },
+    "NO": {
+      "iso3": "NOR",
+      "geonameId": 3144096,
+      "continentCode": "EU",
+      "area": 324220,
+      "population": 5610870,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "no",
+        "nb",
+        "nn",
+        "se",
+        "fi"
+      ],
+      "neighbours": [
+        "FI",
+        "RU",
+        "SE"
+      ]
+    },
+    "NP": {
+      "iso3": "NPL",
+      "geonameId": 1282988,
+      "continentCode": "AS",
+      "area": 140800,
+      "population": 29618118,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "ne",
+        "en"
+      ],
+      "neighbours": [
+        "CN",
+        "IN"
+      ]
+    },
+    "NR": {
+      "iso3": "NRU",
+      "geonameId": 2110425,
+      "continentCode": "OC",
+      "area": 21,
+      "population": 12025,
+      "postalCodeFormat": "NRU68",
+      "postalCodeRegex": "NRU68",
+      "languages": [
+        "na",
+        "en-NR"
+      ],
+      "neighbours": []
+    },
+    "NU": {
+      "iso3": "NIU",
+      "geonameId": 4036232,
+      "continentCode": "OC",
+      "area": 260,
+      "population": 2166,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "niu",
+        "en-NU"
+      ],
+      "neighbours": []
+    },
+    "NZ": {
+      "iso3": "NZL",
+      "geonameId": 2186224,
+      "continentCode": "OC",
+      "area": 268680,
+      "population": 5324700,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "en-NZ",
+        "mi"
+      ],
+      "neighbours": []
+    },
+    "OM": {
+      "iso3": "OMN",
+      "geonameId": 286963,
+      "continentCode": "AS",
+      "area": 309500,
+      "population": 5494691,
+      "postalCodeFormat": "###",
+      "postalCodeRegex": "^(\\d{3})$",
+      "languages": [
+        "ar-OM",
+        "en",
+        "bal",
+        "ur"
+      ],
+      "neighbours": [
+        "SA",
+        "YE",
+        "AE"
+      ]
+    },
+    "PA": {
+      "iso3": "PAN",
+      "geonameId": 3703430,
+      "continentCode": "NA",
+      "area": 78200,
+      "population": 4571189,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "es-PA",
+        "en"
+      ],
+      "neighbours": [
+        "CR",
+        "CO"
+      ]
+    },
+    "PE": {
+      "iso3": "PER",
+      "geonameId": 3932488,
+      "continentCode": "SA",
+      "area": 1285220,
+      "population": 34576665,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "es-PE",
+        "qu",
+        "ay"
+      ],
+      "neighbours": [
+        "EC",
+        "CL",
+        "BO",
+        "BR",
+        "CO"
+      ]
+    },
+    "PF": {
+      "iso3": "PYF",
+      "geonameId": 4030656,
+      "continentCode": "OC",
+      "area": 4167,
+      "population": 282465,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^((97|98)7\\d{2})$",
+      "languages": [
+        "fr-PF",
+        "ty"
+      ],
+      "neighbours": []
+    },
+    "PG": {
+      "iso3": "PNG",
+      "geonameId": 2088628,
+      "continentCode": "OC",
+      "area": 462840,
+      "population": 10762817,
+      "postalCodeFormat": "###",
+      "postalCodeRegex": "^(\\d{3})$",
+      "languages": [
+        "en-PG",
+        "ho",
+        "meu",
+        "tpi"
+      ],
+      "neighbours": [
+        "ID"
+      ]
+    },
+    "PH": {
+      "iso3": "PHL",
+      "geonameId": 1694008,
+      "continentCode": "AS",
+      "area": 300000,
+      "population": 116786962,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "tl",
+        "en-PH",
+        "fil",
+        "ceb",
+        "ilo",
+        "hil",
+        "war",
+        "pam",
+        "bik",
+        "bcl",
+        "pag",
+        "mrw",
+        "tsg",
+        "mdh",
+        "cbk",
+        "krj",
+        "sgd",
+        "msb",
+        "akl",
+        "ibg",
+        "yka",
+        "mta",
+        "abx"
+      ],
+      "neighbours": []
+    },
+    "PK": {
+      "iso3": "PAK",
+      "geonameId": 1168579,
+      "continentCode": "AS",
+      "area": 803940,
+      "population": 255219554,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "ur-PK",
+        "en-PK",
+        "pa",
+        "sd",
+        "ps",
+        "brh"
+      ],
+      "neighbours": [
+        "CN",
+        "AF",
+        "IR",
+        "IN"
+      ]
+    },
+    "PL": {
+      "iso3": "POL",
+      "geonameId": 798544,
+      "continentCode": "EU",
+      "area": 312685,
+      "population": 36435861,
+      "postalCodeFormat": "##-###",
+      "postalCodeRegex": "^\\d{2}-\\d{3}$",
+      "languages": [
+        "pl"
+      ],
+      "neighbours": [
+        "DE",
+        "LT",
+        "SK",
+        "CZ",
+        "BY",
+        "UA",
+        "RU"
+      ]
+    },
+    "PM": {
+      "iso3": "SPM",
+      "geonameId": 3424932,
+      "continentCode": "NA",
+      "area": 242,
+      "population": 7012,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(97500)$",
+      "languages": [
+        "fr-PM"
+      ],
+      "neighbours": []
+    },
+    "PN": {
+      "iso3": "PCN",
+      "geonameId": 4030699,
+      "continentCode": "OC",
+      "area": 47,
+      "population": 46,
+      "postalCodeFormat": "PCRN 1ZZ",
+      "postalCodeRegex": "PCRN 1ZZ",
+      "languages": [
+        "en-PN"
+      ],
+      "neighbours": []
+    },
+    "PR": {
+      "iso3": "PRI",
+      "geonameId": 4566966,
+      "continentCode": "NA",
+      "area": 9104,
+      "population": 3184835,
+      "postalCodeFormat": "#####-####",
+      "postalCodeRegex": "^00[679]\\d{2}(?:-\\d{4})?$",
+      "languages": [
+        "en-PR",
+        "es-PR"
+      ],
+      "neighbours": []
+    },
+    "PS": {
+      "iso3": "PSE",
+      "geonameId": 6254930,
+      "continentCode": "AS",
+      "area": 5970,
+      "population": 5413596,
+      "postalCodeFormat": "P#######|P###",
+      "postalCodeRegex": "^(P\\d{7}|P\\d{3})$",
+      "languages": [
+        "ar-PS"
+      ],
+      "neighbours": [
+        "JO",
+        "IL",
+        "EG"
+      ]
+    },
+    "PT": {
+      "iso3": "PRT",
+      "geonameId": 2264397,
+      "continentCode": "EU",
+      "area": 92391,
+      "population": 10804871,
+      "postalCodeFormat": "####-###",
+      "postalCodeRegex": "^\\d{4}-\\d{3}\\s?[a-zA-Z]{0,25}$",
+      "languages": [
+        "pt-PT",
+        "mwl"
+      ],
+      "neighbours": [
+        "ES"
+      ]
+    },
+    "PW": {
+      "iso3": "PLW",
+      "geonameId": 1559582,
+      "continentCode": "OC",
+      "area": 458,
+      "population": 17663,
+      "postalCodeFormat": "96940",
+      "postalCodeRegex": "^(96940)$",
+      "languages": [
+        "pau",
+        "sov",
+        "en-PW",
+        "tox",
+        "ja",
+        "fil",
+        "zh"
+      ],
+      "neighbours": []
+    },
+    "PY": {
+      "iso3": "PRY",
+      "geonameId": 3437598,
+      "continentCode": "SA",
+      "area": 406750,
+      "population": 7013078,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "es-PY",
+        "gn"
+      ],
+      "neighbours": [
+        "BO",
+        "BR",
+        "AR"
+      ]
+    },
+    "QA": {
+      "iso3": "QAT",
+      "geonameId": 289688,
+      "continentCode": "AS",
+      "area": 11437,
+      "population": 2972215,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "ar-QA",
+        "es"
+      ],
+      "neighbours": [
+        "SA"
+      ]
+    },
+    "RE": {
+      "iso3": "REU",
+      "geonameId": 935317,
+      "continentCode": "AF",
+      "area": 2517,
+      "population": 776948,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^((97|98)(4|7|8)\\d{2})$",
+      "languages": [
+        "fr-RE"
+      ],
+      "neighbours": []
+    },
+    "RO": {
+      "iso3": "ROU",
+      "geonameId": 798549,
+      "continentCode": "EU",
+      "area": 237500,
+      "population": 19020271,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "ro",
+        "hu",
+        "rom"
+      ],
+      "neighbours": [
+        "MD",
+        "HU",
+        "UA",
+        "BG",
+        "RS"
+      ]
+    },
+    "RS": {
+      "iso3": "SRB",
+      "geonameId": 6290252,
+      "continentCode": "EU",
+      "area": 88361,
+      "population": 6549143,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "sr",
+        "hu",
+        "bs",
+        "rom"
+      ],
+      "neighbours": [
+        "AL",
+        "HU",
+        "MK",
+        "RO",
+        "HR",
+        "BA",
+        "BG",
+        "ME",
+        "XK"
+      ]
+    },
+    "RU": {
+      "iso3": "RUS",
+      "geonameId": 2017370,
+      "continentCode": "EU",
+      "area": 17100000,
+      "population": 143513328,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "ru",
+        "tt",
+        "xal",
+        "cau",
+        "ady",
+        "kv",
+        "ce",
+        "tyv",
+        "cv",
+        "udm",
+        "tut",
+        "mns",
+        "bua",
+        "myv",
+        "mdf",
+        "chm",
+        "ba",
+        "inh",
+        "kbd",
+        "krc",
+        "av",
+        "sah",
+        "nog"
+      ],
+      "neighbours": [
+        "GE",
+        "CN",
+        "BY",
+        "UA",
+        "KZ",
+        "LV",
+        "PL",
+        "EE",
+        "LT",
+        "FI",
+        "MN",
+        "NO",
+        "AZ",
+        "KP"
+      ]
+    },
+    "RW": {
+      "iso3": "RWA",
+      "geonameId": 49518,
+      "continentCode": "AF",
+      "area": 26338,
+      "population": 14569341,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "rw",
+        "en-RW",
+        "fr-RW",
+        "sw"
+      ],
+      "neighbours": [
+        "TZ",
+        "CD",
+        "BI",
+        "UG"
+      ]
+    },
+    "SA": {
+      "iso3": "SAU",
+      "geonameId": 102358,
+      "continentCode": "AS",
+      "area": 1960582,
+      "population": 36973555,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "ar-SA"
+      ],
+      "neighbours": [
+        "QA",
+        "OM",
+        "IQ",
+        "YE",
+        "JO",
+        "AE",
+        "KW"
+      ]
+    },
+    "SB": {
+      "iso3": "SLB",
+      "geonameId": 2103350,
+      "continentCode": "OC",
+      "area": 28450,
+      "population": 838645,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en-SB",
+        "tpi"
+      ],
+      "neighbours": []
+    },
+    "SC": {
+      "iso3": "SYC",
+      "geonameId": 241170,
+      "continentCode": "AF",
+      "area": 455,
+      "population": 122730,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en-SC",
+        "fr-SC"
+      ],
+      "neighbours": []
+    },
+    "SD": {
+      "iso3": "SDN",
+      "geonameId": 366755,
+      "continentCode": "AF",
+      "area": 1861484,
+      "population": 51662147,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "ar-SD",
+        "en",
+        "fia"
+      ],
+      "neighbours": [
+        "SS",
+        "TD",
+        "EG",
+        "ET",
+        "ER",
+        "LY",
+        "CF"
+      ]
+    },
+    "SE": {
+      "iso3": "SWE",
+      "geonameId": 2661886,
+      "continentCode": "EU",
+      "area": 449964,
+      "population": 10596620,
+      "postalCodeFormat": "### ##",
+      "postalCodeRegex": "^(?:SE)?\\d{3}\\s\\d{2}$",
+      "languages": [
+        "sv-SE",
+        "se",
+        "sma",
+        "fi-SE"
+      ],
+      "neighbours": [
+        "NO",
+        "FI"
+      ]
+    },
+    "SG": {
+      "iso3": "SGP",
+      "geonameId": 1880251,
+      "continentCode": "AS",
+      "area": 736,
+      "population": 6111175,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "cmn",
+        "en-SG",
+        "ms-SG",
+        "ta-SG",
+        "zh-SG"
+      ],
+      "neighbours": []
+    },
+    "SH": {
+      "iso3": "SHN",
+      "geonameId": 3370751,
+      "continentCode": "AF",
+      "area": 410,
+      "population": 7460,
+      "postalCodeFormat": "STHL 1ZZ",
+      "postalCodeRegex": "^(STHL1ZZ)$",
+      "languages": [
+        "en-SH"
+      ],
+      "neighbours": []
+    },
+    "SI": {
+      "iso3": "SVN",
+      "geonameId": 3190538,
+      "continentCode": "EU",
+      "area": 20273,
+      "population": 2130986,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(?:SI)*(\\d{4})$",
+      "languages": [
+        "sl",
+        "sh"
+      ],
+      "neighbours": [
+        "HU",
+        "IT",
+        "HR",
+        "AT"
+      ]
+    },
+    "SJ": {
+      "iso3": "SJM",
+      "geonameId": 607072,
+      "continentCode": "EU",
+      "area": 62049,
+      "population": 2550,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "no",
+        "ru"
+      ],
+      "neighbours": []
+    },
+    "SK": {
+      "iso3": "SVK",
+      "geonameId": 3057568,
+      "continentCode": "EU",
+      "area": 48845,
+      "population": 5413813,
+      "postalCodeFormat": "### ##",
+      "postalCodeRegex": "^\\d{3}\\s?\\d{2}$",
+      "languages": [
+        "sk",
+        "hu"
+      ],
+      "neighbours": [
+        "PL",
+        "HU",
+        "CZ",
+        "UA",
+        "AT"
+      ]
+    },
+    "SL": {
+      "iso3": "SLE",
+      "geonameId": 2403846,
+      "continentCode": "AF",
+      "area": 71740,
+      "population": 8819794,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en-SL",
+        "men",
+        "tem"
+      ],
+      "neighbours": [
+        "LR",
+        "GN"
+      ]
+    },
+    "SM": {
+      "iso3": "SMR",
+      "geonameId": 3168068,
+      "continentCode": "EU",
+      "area": 61.2,
+      "population": 34109,
+      "postalCodeFormat": "4789#",
+      "postalCodeRegex": "^(4789\\d)$",
+      "languages": [
+        "it-SM"
+      ],
+      "neighbours": [
+        "IT"
+      ]
+    },
+    "SN": {
+      "iso3": "SEN",
+      "geonameId": 2245662,
+      "continentCode": "AF",
+      "area": 196190,
+      "population": 18931966,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "fr-SN",
+        "wo",
+        "fuc",
+        "mnk"
+      ],
+      "neighbours": [
+        "GN",
+        "MR",
+        "GW",
+        "GM",
+        "ML"
+      ]
+    },
+    "SO": {
+      "iso3": "SOM",
+      "geonameId": 51537,
+      "continentCode": "AF",
+      "area": 637657,
+      "population": 19654739,
+      "postalCodeFormat": "@@  #####",
+      "postalCodeRegex": "^([A-Z]{2}\\d{5})$",
+      "languages": [
+        "so-SO",
+        "ar-SO",
+        "it",
+        "en-SO"
+      ],
+      "neighbours": [
+        "ET",
+        "KE",
+        "DJ"
+      ]
+    },
+    "SR": {
+      "iso3": "SUR",
+      "geonameId": 3382998,
+      "continentCode": "SA",
+      "area": 163270,
+      "population": 639850,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "nl-SR",
+        "en",
+        "srn",
+        "hns",
+        "jv"
+      ],
+      "neighbours": [
+        "GY",
+        "BR",
+        "GF"
+      ]
+    },
+    "SS": {
+      "iso3": "SSD",
+      "geonameId": 7909807,
+      "continentCode": "AF",
+      "area": 644329,
+      "population": 12188788,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en"
+      ],
+      "neighbours": [
+        "CD",
+        "CF",
+        "ET",
+        "KE",
+        "SD",
+        "UG"
+      ]
+    },
+    "ST": {
+      "iso3": "STP",
+      "geonameId": 2410758,
+      "continentCode": "AF",
+      "area": 1001,
+      "population": 240254,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "pt-ST"
+      ],
+      "neighbours": []
+    },
+    "SV": {
+      "iso3": "SLV",
+      "geonameId": 3585968,
+      "continentCode": "NA",
+      "area": 21040,
+      "population": 6365503,
+      "postalCodeFormat": "CP ####",
+      "postalCodeRegex": "^(?:CP)*(\\d{4})$",
+      "languages": [
+        "es-SV"
+      ],
+      "neighbours": [
+        "GT",
+        "HN"
+      ]
+    },
+    "SX": {
+      "iso3": "SXM",
+      "geonameId": 7609695,
+      "continentCode": "NA",
+      "area": 34,
+      "population": 43923,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "nl",
+        "en"
+      ],
+      "neighbours": [
+        "MF"
+      ]
+    },
+    "SY": {
+      "iso3": "SYR",
+      "geonameId": 163843,
+      "continentCode": "AS",
+      "area": 185180,
+      "population": 25620427,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "ar-SY",
+        "ku",
+        "hy",
+        "arc",
+        "fr",
+        "en"
+      ],
+      "neighbours": [
+        "IQ",
+        "JO",
+        "IL",
+        "TR",
+        "LB"
+      ]
+    },
+    "SZ": {
+      "iso3": "SWZ",
+      "geonameId": 934841,
+      "continentCode": "AF",
+      "area": 17363,
+      "population": 1256174,
+      "postalCodeFormat": "@###",
+      "postalCodeRegex": "^([A-Z]\\d{3})$",
+      "languages": [
+        "en-SZ",
+        "ss-SZ"
+      ],
+      "neighbours": [
+        "ZA",
+        "MZ"
+      ]
+    },
+    "TC": {
+      "iso3": "TCA",
+      "geonameId": 3576916,
+      "continentCode": "NA",
+      "area": 948,
+      "population": 46855,
+      "postalCodeFormat": "TKCA 1ZZ",
+      "postalCodeRegex": "^(TKCA 1ZZ)$",
+      "languages": [
+        "en-TC"
+      ],
+      "neighbours": []
+    },
+    "TD": {
+      "iso3": "TCD",
+      "geonameId": 2434508,
+      "continentCode": "AF",
+      "area": 1284000,
+      "population": 21003705,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "fr-TD",
+        "ar-TD",
+        "sre"
+      ],
+      "neighbours": [
+        "NE",
+        "LY",
+        "CF",
+        "SD",
+        "CM",
+        "NG"
+      ]
+    },
+    "TF": {
+      "iso3": "ATF",
+      "geonameId": 1546748,
+      "continentCode": "AN",
+      "area": 7829,
+      "population": 140,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "fr"
+      ],
+      "neighbours": []
+    },
+    "TG": {
+      "iso3": "TGO",
+      "geonameId": 2363686,
+      "continentCode": "AF",
+      "area": 56785,
+      "population": 8591626,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "fr-TG",
+        "ee",
+        "hna",
+        "kbp",
+        "dag",
+        "ha"
+      ],
+      "neighbours": [
+        "BJ",
+        "GH",
+        "BF"
+      ]
+    },
+    "TH": {
+      "iso3": "THA",
+      "geonameId": 1605651,
+      "continentCode": "AS",
+      "area": 514000,
+      "population": 71619863,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "th",
+        "en"
+      ],
+      "neighbours": [
+        "LA",
+        "MM",
+        "KH",
+        "MY"
+      ]
+    },
+    "TJ": {
+      "iso3": "TJK",
+      "geonameId": 1220409,
+      "continentCode": "AS",
+      "area": 143100,
+      "population": 10786734,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "tg",
+        "ru"
+      ],
+      "neighbours": [
+        "CN",
+        "AF",
+        "KG",
+        "UZ"
+      ]
+    },
+    "TK": {
+      "iso3": "TKL",
+      "geonameId": 4031074,
+      "continentCode": "OC",
+      "area": 10,
+      "population": 1466,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "tkl",
+        "en-TK"
+      ],
+      "neighbours": []
+    },
+    "TL": {
+      "iso3": "TLS",
+      "geonameId": 1966436,
+      "continentCode": "OC",
+      "area": 15007,
+      "population": 1418517,
+      "postalCodeFormat": "TL#####",
+      "postalCodeRegex": "^(?:TL)*(\\d{5})$",
+      "languages": [
+        "tet",
+        "pt-TL",
+        "id",
+        "en"
+      ],
+      "neighbours": [
+        "ID"
+      ]
+    },
+    "TM": {
+      "iso3": "TKM",
+      "geonameId": 1218197,
+      "continentCode": "AS",
+      "area": 488100,
+      "population": 7618847,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "tk",
+        "ru",
+        "uz"
+      ],
+      "neighbours": [
+        "AF",
+        "IR",
+        "UZ",
+        "KZ"
+      ]
+    },
+    "TN": {
+      "iso3": "TUN",
+      "geonameId": 2464461,
+      "continentCode": "AF",
+      "area": 163610,
+      "population": 12348573,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "ar-TN",
+        "fr"
+      ],
+      "neighbours": [
+        "DZ",
+        "LY"
+      ]
+    },
+    "TO": {
+      "iso3": "TON",
+      "geonameId": 4032283,
+      "continentCode": "OC",
+      "area": 748,
+      "population": 103742,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "to",
+        "en-TO"
+      ],
+      "neighbours": []
+    },
+    "TR": {
+      "iso3": "TUR",
+      "geonameId": 298795,
+      "continentCode": "AS",
+      "area": 780580,
+      "population": 85878556,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "tr-TR",
+        "ku",
+        "diq",
+        "az",
+        "av"
+      ],
+      "neighbours": [
+        "SY",
+        "GE",
+        "IQ",
+        "IR",
+        "GR",
+        "AM",
+        "AZ",
+        "BG"
+      ]
+    },
+    "TT": {
+      "iso3": "TTO",
+      "geonameId": 3573591,
+      "continentCode": "NA",
+      "area": 5128,
+      "population": 1367764,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "en-TT",
+        "hns",
+        "fr",
+        "es",
+        "zh"
+      ],
+      "neighbours": []
+    },
+    "TV": {
+      "iso3": "TUV",
+      "geonameId": 2110297,
+      "continentCode": "OC",
+      "area": 26,
+      "population": 9492,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "tvl",
+        "en",
+        "sm",
+        "gil"
+      ],
+      "neighbours": []
+    },
+    "TW": {
+      "iso3": "TWN",
+      "geonameId": 1668284,
+      "continentCode": "AS",
+      "area": 35980,
+      "population": 23451837,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "zh-TW",
+        "zh",
+        "nan",
+        "hak"
+      ],
+      "neighbours": []
+    },
+    "TZ": {
+      "iso3": "TZA",
+      "geonameId": 149590,
+      "continentCode": "AF",
+      "area": 945087,
+      "population": 70545865,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "sw-TZ",
+        "en",
+        "ar"
+      ],
+      "neighbours": [
+        "MZ",
+        "KE",
+        "CD",
+        "RW",
+        "ZM",
+        "BI",
+        "UG",
+        "MW"
+      ]
+    },
+    "UA": {
+      "iso3": "UKR",
+      "geonameId": 690791,
+      "continentCode": "EU",
+      "area": 603700,
+      "population": 38980376,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "uk",
+        "ru-UA",
+        "rom",
+        "pl",
+        "hu"
+      ],
+      "neighbours": [
+        "PL",
+        "MD",
+        "HU",
+        "SK",
+        "BY",
+        "RO",
+        "RU"
+      ]
+    },
+    "UG": {
+      "iso3": "UGA",
+      "geonameId": 226074,
+      "continentCode": "AF",
+      "area": 236040,
+      "population": 51384894,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "en-UG",
+        "lg",
+        "sw",
+        "ar"
+      ],
+      "neighbours": [
+        "TZ",
+        "KE",
+        "SS",
+        "CD",
+        "RW"
+      ]
+    },
+    "UM": {
+      "iso3": "UMI",
+      "geonameId": 5854968,
+      "continentCode": "OC",
+      "area": null,
+      "population": 0,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en-UM"
+      ],
+      "neighbours": []
+    },
+    "US": {
+      "iso3": "USA",
+      "geonameId": 6252001,
+      "continentCode": "NA",
+      "area": 9629091,
+      "population": 341784857,
+      "postalCodeFormat": "#####-####",
+      "postalCodeRegex": "^\\d{5}(-\\d{4})?$",
+      "languages": [
+        "en-US",
+        "es-US",
+        "haw",
+        "fr"
+      ],
+      "neighbours": [
+        "CA",
+        "MX",
+        "CU"
+      ]
+    },
+    "UY": {
+      "iso3": "URY",
+      "geonameId": 3439705,
+      "continentCode": "SA",
+      "area": 176220,
+      "population": 3384688,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "es-UY"
+      ],
+      "neighbours": [
+        "BR",
+        "AR"
+      ]
+    },
+    "UZ": {
+      "iso3": "UZB",
+      "geonameId": 1512440,
+      "continentCode": "AS",
+      "area": 447400,
+      "population": 37053428,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "uz",
+        "ru",
+        "tg"
+      ],
+      "neighbours": [
+        "TM",
+        "AF",
+        "KG",
+        "TJ",
+        "KZ"
+      ]
+    },
+    "VA": {
+      "iso3": "VAT",
+      "geonameId": 3164670,
+      "continentCode": "EU",
+      "area": 0.44,
+      "population": 921,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "la",
+        "it",
+        "fr"
+      ],
+      "neighbours": [
+        "IT"
+      ]
+    },
+    "VC": {
+      "iso3": "VCT",
+      "geonameId": 3577815,
+      "continentCode": "NA",
+      "area": 389,
+      "population": 99924,
+      "postalCodeFormat": "VC####",
+      "postalCodeRegex": "^(?:VC)*(\\d{4})$",
+      "languages": [
+        "en-VC",
+        "fr"
+      ],
+      "neighbours": []
+    },
+    "VE": {
+      "iso3": "VEN",
+      "geonameId": 3625428,
+      "continentCode": "SA",
+      "area": 912050,
+      "population": 28516896,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "es-VE"
+      ],
+      "neighbours": [
+        "GY",
+        "BR",
+        "CO"
+      ]
+    },
+    "VG": {
+      "iso3": "VGB",
+      "geonameId": 3577718,
+      "continentCode": "NA",
+      "area": 153,
+      "population": 39732,
+      "postalCodeFormat": "VG####",
+      "postalCodeRegex": "^(?:VG)*(\\d{4})$",
+      "languages": [
+        "en-VG"
+      ],
+      "neighbours": []
+    },
+    "VI": {
+      "iso3": "VIR",
+      "geonameId": 4796775,
+      "continentCode": "NA",
+      "area": 352,
+      "population": 103792,
+      "postalCodeFormat": "#####-####",
+      "postalCodeRegex": "^008\\d{2}(?:-\\d{4})?$",
+      "languages": [
+        "en-VI"
+      ],
+      "neighbours": []
+    },
+    "VN": {
+      "iso3": "VNM",
+      "geonameId": 1562822,
+      "continentCode": "AS",
+      "area": 329560,
+      "population": 101598527,
+      "postalCodeFormat": "######",
+      "postalCodeRegex": "^(\\d{6})$",
+      "languages": [
+        "vi",
+        "en",
+        "fr",
+        "zh",
+        "km"
+      ],
+      "neighbours": [
+        "CN",
+        "LA",
+        "KH"
+      ]
+    },
+    "VU": {
+      "iso3": "VUT",
+      "geonameId": 2134431,
+      "continentCode": "OC",
+      "area": 12200,
+      "population": 335169,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "bi",
+        "en-VU",
+        "fr-VU"
+      ],
+      "neighbours": []
+    },
+    "WF": {
+      "iso3": "WLF",
+      "geonameId": 4034749,
+      "continentCode": "OC",
+      "area": 274,
+      "population": 16025,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(986\\d{2})$",
+      "languages": [
+        "wls",
+        "fud",
+        "fr-WF"
+      ],
+      "neighbours": []
+    },
+    "WS": {
+      "iso3": "WSM",
+      "geonameId": 4034894,
+      "continentCode": "OC",
+      "area": 2944,
+      "population": 219306,
+      "postalCodeFormat": "AS 96799",
+      "postalCodeRegex": "AS 96799",
+      "languages": [
+        "sm",
+        "en-WS"
+      ],
+      "neighbours": []
+    },
+    "XK": {
+      "iso3": "XKX",
+      "geonameId": 831053,
+      "continentCode": "EU",
+      "area": 10908,
+      "population": 1576876,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "sq",
+        "sr"
+      ],
+      "neighbours": [
+        "RS",
+        "AL",
+        "MK",
+        "ME"
+      ]
+    },
+    "YE": {
+      "iso3": "YEM",
+      "geonameId": 69543,
+      "continentCode": "AS",
+      "area": 527970,
+      "population": 41773878,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "ar-YE"
+      ],
+      "neighbours": [
+        "SA",
+        "OM"
+      ]
+    },
+    "YT": {
+      "iso3": "MYT",
+      "geonameId": 1024031,
+      "continentCode": "AF",
+      "area": 374,
+      "population": 279471,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "fr-YT"
+      ],
+      "neighbours": []
+    },
+    "ZA": {
+      "iso3": "ZAF",
+      "geonameId": 953987,
+      "continentCode": "AF",
+      "area": 1219912,
+      "population": 64747319,
+      "postalCodeFormat": "####",
+      "postalCodeRegex": "^(\\d{4})$",
+      "languages": [
+        "zu",
+        "xh",
+        "af",
+        "nso",
+        "en-ZA",
+        "tn",
+        "st",
+        "ts",
+        "ss",
+        "ve",
+        "nr"
+      ],
+      "neighbours": [
+        "ZW",
+        "SZ",
+        "MZ",
+        "BW",
+        "NA",
+        "LS"
+      ]
+    },
+    "ZM": {
+      "iso3": "ZMB",
+      "geonameId": 895949,
+      "continentCode": "AF",
+      "area": 752614,
+      "population": 21913874,
+      "postalCodeFormat": "#####",
+      "postalCodeRegex": "^(\\d{5})$",
+      "languages": [
+        "en-ZM",
+        "bem",
+        "loz",
+        "lun",
+        "lue",
+        "ny",
+        "toi"
+      ],
+      "neighbours": [
+        "ZW",
+        "TZ",
+        "MZ",
+        "CD",
+        "NA",
+        "MW",
+        "AO"
+      ]
+    },
+    "ZW": {
+      "iso3": "ZWE",
+      "geonameId": 878675,
+      "continentCode": "AF",
+      "area": 390580,
+      "population": 16950795,
+      "postalCodeFormat": null,
+      "postalCodeRegex": null,
+      "languages": [
+        "en-ZW",
+        "sn",
+        "nr",
+        "nd"
+      ],
+      "neighbours": [
+        "ZA",
+        "MZ",
+        "BW",
+        "ZM"
+      ]
+    }
+  }
+}

@@ -2,6 +2,7 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { prettyJson } from './lib/data-artifacts.mjs';
 import { applyCountryMetadataPolicy } from './lib/country-metadata.mjs';
+import { GEONAMES_COUNTRY_SNAPSHOT, applyGeonamesCountryFields } from './lib/country-geonames.mjs';
 import { normalizeParentFields } from './lib/parent-fields.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
@@ -11,7 +12,10 @@ const [countries, states, cities, policy] = await Promise.all([
   readJson('data/city.json'),
   readJson('data/country-metadata-policy.json'),
 ]);
-const changes = applyCountryMetadataPolicy(countries, policy);
+const changes = [
+  ...applyCountryMetadataPolicy(countries, policy),
+  ...applyGeonamesCountryFields(countries, await readJson(GEONAMES_COUNTRY_SNAPSHOT)),
+];
 const parentChanges = normalizeParentFields({ countries, states, cities });
 
 await Promise.all([

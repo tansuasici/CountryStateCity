@@ -21,7 +21,7 @@ describe.each(['../index', '../index.browser'] as const)('lazy city loading (%s)
   let api: Entry['CountryStateCity'];
   beforeEach(async () => {
     api = await freshEntry(path);
-  });
+  }, CITY_LOAD_TIMEOUT_MS);
 
   it(
     'answers country, state, district and stats calls without loading cities',

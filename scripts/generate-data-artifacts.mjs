@@ -8,6 +8,10 @@ import {
 import { auditParentFields, totalParentFieldMismatches } from './lib/parent-fields.mjs';
 import { assertUniqueWikidataQids } from './lib/wikidata-qids.mjs';
 import { validateCountryMetadataPolicy } from './lib/country-metadata.mjs';
+import {
+  GEONAMES_COUNTRY_SNAPSHOT,
+  validateGeonamesCountryFields,
+} from './lib/country-geonames.mjs';
 import { validateEntityLevelPolicy } from './lib/entity-levels.mjs';
 import { validateStateCoordinatePolicy } from './lib/state-coordinates.mjs';
 import { validateSchemaNormalization } from './lib/schema-normalization.mjs';
@@ -61,6 +65,7 @@ assert(
 
 const canonical = { countries, states, cities };
 validateCountryMetadataPolicy(countries, countryPolicy);
+validateGeonamesCountryFields(countries, await readJson(GEONAMES_COUNTRY_SNAPSHOT));
 validateEntityLevelPolicy(canonical, entityPolicy, display);
 validateStateCoordinatePolicy(states, stateCoordinatePolicy);
 validateSchemaNormalization(countries, states, schemaNormalizationPolicy);

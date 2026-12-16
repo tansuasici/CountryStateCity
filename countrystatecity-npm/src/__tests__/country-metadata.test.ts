@@ -16,7 +16,7 @@ describe('country metadata policy', () => {
     expect(kosovo).toMatchObject({
       codeAuthority: 'CountryStateCity user-assigned',
       codeStatus: 'user-assigned',
-      metadataVerifiedAt: '2026-08-08',
+      metadataVerifiedAt: '2026-12-16',
     });
   });
 

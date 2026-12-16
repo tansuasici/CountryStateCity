@@ -7,6 +7,7 @@ import { buildArtifactManifest, buildDistributionArtifacts } from './lib/data-ar
 import { normalizeParentFields } from './lib/parent-fields.mjs';
 import { applyWikidataQidCleanup } from './lib/wikidata-qids.mjs';
 import { applyCountryMetadataPolicy } from './lib/country-metadata.mjs';
+import { GEONAMES_COUNTRY_SNAPSHOT, applyGeonamesCountryFields } from './lib/country-geonames.mjs';
 import { applyEntityLevelPolicy } from './lib/entity-levels.mjs';
 import { applyStateCoordinatePolicy } from './lib/state-coordinates.mjs';
 import { applySchemaNormalization } from './lib/schema-normalization.mjs';
@@ -68,6 +69,10 @@ const upstream = {
 const canonical = normalize(upstream);
 applyPatches(canonical, patchManifest);
 applyCountryMetadataPolicy(canonical.countries, countryMetadataPolicy);
+applyGeonamesCountryFields(
+  canonical.countries,
+  JSON.parse(await readFile(path.join(root, GEONAMES_COUNTRY_SNAPSHOT), 'utf8'))
+);
 applySchemaNormalization(canonical.countries, canonical.states, schemaNormalizationPolicy);
 applyTimezonePolicy(canonical.countries, timezonePolicy);
 normalizeParentFields(canonical);

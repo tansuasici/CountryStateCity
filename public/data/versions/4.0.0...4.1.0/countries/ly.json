@@ -1,0 +1,1 @@
+{"releaseId":"4.0.0...4.1.0","countryCode":"LY","changes":[{"publicId":"csc:country:124","entityType":"country","id":124,"name":"Libya","countryCode":"LY","stateCode":null,"changeTypes":["metadata-changed"],"changedFields":[{"field":"capital","before":"Tripolis","after":"Tripoli"}],"breakingIdentity":false,"migration":null}]}

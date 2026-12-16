@@ -37,11 +37,28 @@ interface Country {
   codeAuthority: string; // "ISO 3166/MA"
   codeStatus: 'officially-assigned' | 'user-assigned';
   metadataSource: string; // "country-metadata-policy:v1"
-  metadataVerifiedAt: string; // "2026-08-08"
+  metadataVerifiedAt: string; // "2026-12-16"
+  // Since 4.1, from GeoNames countryInfo (CC BY 4.0):
+  geonameId: number; // 298795
+  continentCode: 'AF' | 'AN' | 'AS' | 'EU' | 'NA' | 'OC' | 'SA';
+  area: number | null; // square kilometres: 780580
+  population: number | null; // 85878556; 0 = no permanent population
+  postalCodeFormat: string | null; // "#####" (# digit, @ letter)
+  postalCodeRegex: string | null; // "^(\\d{5})$"
+  languages: string[]; // ["tr-TR", "ku", "diq", "az", "av"], most spoken first
+  neighbours: string[]; // ISO2 codes of land neighbours: ["SY", "GE", ...]
 }
 ```
 
 `null` is used when no single defensible centre exists. Use `getCountryCoverage(iso2)` to distinguish `missing`, `notApplicable`, and `unknown`; see [Data coverage](/docs/data-coverage).
+
+`geonameId`, `continentCode`, `area`, `population`, the postal code fields, `languages`, and
+`neighbours` come from a pinned snapshot of the GeoNames
+[countryInfo](https://download.geonames.org/export/dump/countryInfo.txt) file
+(`data/sources/geonames-countryinfo-2026-12-15.json`, CC BY 4.0). The population figure has no
+reference year; treat it as approximate. Postal code fields are `null` for countries without
+postal codes. `getNeighbouringCountries(code)` returns the neighbours as `Country` objects. CSV
+exports leave out the two list fields, as they do `timezones`.
 
 `XK` is a user-assigned code, not an officially assigned ISO 3166 code. Country name and currency changes, aliases, effective dates, and sources are versioned in `data/country-metadata-policy.json`.
 
@@ -72,7 +89,15 @@ interface Country {
   "longitude": 35,
   "codeAuthority": "ISO 3166/MA",
   "codeStatus": "officially-assigned",
-  "metadataVerifiedAt": "2026-08-08"
+  "metadataVerifiedAt": "2026-12-16",
+  "geonameId": 298795,
+  "continentCode": "AS",
+  "area": 780580,
+  "population": 85878556,
+  "postalCodeFormat": "#####",
+  "postalCodeRegex": "^(\\d{5})$",
+  "languages": ["tr-TR", "ku", "diq", "az", "av"],
+  "neighbours": ["SY", "GE", "IQ", "IR", "GR", "AM", "AZ", "BG"]
 }
 ```
 
