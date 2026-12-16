@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packageVersion": "4.1.0",
-  "dataVersion": "sha256:a257ef1d51d4c98cd0444a4df0b201f1adde3465085776bc5a99c06bd3ec6249",
+  "packageVersion": "4.2.0",
+  "dataVersion": "sha256:22898f773fb93a42df849c50755a789d00da34454798ffafa2bca569ebbbaf01",
   "canonicalSource": {
     "files": [
       {
@@ -12,7 +12,7 @@
       {
         "file": "data/country.json",
         "bytes": 556886,
-        "sha256": "afbfcb7a8e736730f46e7e5649f081db93b41fcae59f2a8dc64027270b131b32"
+        "sha256": "601daae746787619872ff505676907f903f7b919bce334ce42d85ba64c43904e"
       },
       {
         "file": "data/state.json",
@@ -20,13 +20,13 @@
         "sha256": "4d45eaf6b47eec1d7984bc879ea1c2a7ca012cff670eb52bd55029d998a43ce7"
       }
     ],
-    "digest": "a257ef1d51d4c98cd0444a4df0b201f1adde3465085776bc5a99c06bd3ec6249",
+    "digest": "22898f773fb93a42df849c50755a789d00da34454798ffafa2bca569ebbbaf01",
     "upstreamRelease": "v3.2-export.7",
     "upstreamRevision": "624a208c3928937d1262ab1646d0b8fc9cacceee"
   },
   "generatedArtifacts": {
-    "count": 197,
-    "digest": "70af78bb587abe0fbbf0f39dd6a19c86eedda48f7e213746c358a913d5c95529",
+    "count": 198,
+    "digest": "36114251cc15774754edcef44238c5cf9659fa5df6786c28b7eab34e99e8b587",
     "files": [
       {
         "file": "countrystatecity-npm/data/cities/ad.json",
@@ -1001,7 +1001,7 @@
       {
         "file": "countrystatecity-npm/data/country.json",
         "bytes": 556886,
-        "sha256": "afbfcb7a8e736730f46e7e5649f081db93b41fcae59f2a8dc64027270b131b32"
+        "sha256": "601daae746787619872ff505676907f903f7b919bce334ce42d85ba64c43904e"
       },
       {
         "file": "countrystatecity-npm/data/state.json",
@@ -1012,6 +1012,11 @@
         "file": "data/cities.columnar.json",
         "bytes": 4751709,
         "sha256": "2632fa205111ff75b4e4b94dab66c1c1dad3c77460a93869d611da02dbf5cb13"
+      },
+      {
+        "file": "data/countries-lite.json",
+        "bytes": 136204,
+        "sha256": "9a0b4ba6b59c03e1f9c2aeaf52077f2589c23127908cb6e5a2ab2cae1b94bb49"
       }
     ]
   },

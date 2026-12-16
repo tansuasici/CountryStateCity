@@ -1,6 +1,6 @@
 {
   "name": "@tansuasici/country-state-city",
-  "version": "4.1.0",
+  "version": "4.2.0",
   "type": "module",
   "description": "Versioned country, administrative-area, city, and district data with search, spatial, timezone, export, and MCP APIs.",
   "main": "countrystatecity-npm/dist/index.node.cjs",
@@ -21,6 +21,8 @@
     "countrystatecity-npm/dist/reverse-geocoding.d.ts",
     "countrystatecity-npm/dist/search.d.ts",
     "countrystatecity-npm/dist/city-columns.d.ts",
+    "countrystatecity-npm/dist/countries-lite.js",
+    "countrystatecity-npm/dist/countries-lite.d.ts",
     "data/country.json",
     "data/state.json",
     "data/cities.columnar.json",
@@ -45,6 +47,11 @@
     "./browser": {
       "types": "./countrystatecity-npm/dist/index.d.ts",
       "default": "./countrystatecity-npm/dist/index.browser.js"
+    },
+    "./countries-lite": {
+      "types": "./countrystatecity-npm/dist/countries-lite.d.ts",
+      "import": "./countrystatecity-npm/dist/countries-lite.js",
+      "default": "./countrystatecity-npm/dist/countries-lite.js"
     },
     "./node": {
       "types": "./countrystatecity-npm/dist/index.d.ts",
@@ -182,10 +189,6 @@
     "url": "https://github.com/tansuasici/CountryStateCity/issues"
   },
   "homepage": "https://countrystatecity.tansuasici.com",
-  "dependencies": {
-    "js-yaml": "^5.2.3",
-    "xml-js": "^1.6.11"
-  },
   "devDependencies": {
     "@base-ui/react": "^1.7.0",
     "@eslint/eslintrc": "^3.3.6",
@@ -215,6 +218,7 @@
     "fumadocs-ui": "^16.14.2",
     "graphql": "^16.12.0",
     "husky": "^9.1.7",
+    "js-yaml": "5.2.3",
     "lint-staged": "^17.3.0",
     "lucide-react": "^1.28.0",
     "maplibre-gl": "^6.1.0",

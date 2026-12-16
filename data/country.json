@@ -66,11 +66,11 @@
       "tk"
     ],
     "neighbours": [
-      "TM",
       "CN",
       "IR",
-      "TJ",
       "PK",
+      "TJ",
+      "TM",
       "UZ"
     ]
   },
@@ -204,9 +204,9 @@
       "el"
     ],
     "neighbours": [
-      "MK",
       "GR",
       "ME",
+      "MK",
       "RS",
       "XK"
     ]
@@ -275,13 +275,13 @@
       "ar-DZ"
     ],
     "neighbours": [
-      "NE",
       "EH",
       "LY",
-      "MR",
-      "TN",
       "MA",
-      "ML"
+      "ML",
+      "MR",
+      "NE",
+      "TN"
     ]
   },
   {
@@ -484,9 +484,9 @@
     ],
     "neighbours": [
       "CD",
+      "CG",
       "NA",
-      "ZM",
-      "CG"
+      "ZM"
     ]
   },
   {
@@ -971,11 +971,11 @@
       "gn"
     ],
     "neighbours": [
-      "CL",
       "BO",
-      "UY",
+      "BR",
+      "CL",
       "PY",
-      "BR"
+      "UY"
     ]
   },
   {
@@ -1042,9 +1042,9 @@
       "hy"
     ],
     "neighbours": [
+      "AZ",
       "GE",
       "IR",
-      "AZ",
       "TR"
     ]
   },
@@ -1381,13 +1381,13 @@
     ],
     "neighbours": [
       "CH",
+      "CZ",
       "DE",
       "HU",
-      "SK",
-      "CZ",
       "IT",
+      "LI",
       "SI",
-      "LI"
+      "SK"
     ]
   },
   {
@@ -1456,11 +1456,11 @@
       "hy"
     ],
     "neighbours": [
+      "AM",
       "GE",
       "IR",
-      "AM",
-      "TR",
-      "RU"
+      "RU",
+      "TR"
     ]
   },
   {
@@ -1661,8 +1661,8 @@
       "en"
     ],
     "neighbours": [
-      "MM",
-      "IN"
+      "IN",
+      "MM"
     ]
   },
   {
@@ -1795,11 +1795,11 @@
       "ru"
     ],
     "neighbours": [
-      "PL",
       "LT",
-      "UA",
+      "LV",
+      "PL",
       "RU",
-      "LV"
+      "UA"
     ]
   },
   {
@@ -1869,9 +1869,9 @@
     ],
     "neighbours": [
       "DE",
-      "NL",
+      "FR",
       "LU",
-      "FR"
+      "NL"
     ]
   },
   {
@@ -2007,10 +2007,10 @@
       "fr-BJ"
     ],
     "neighbours": [
-      "NE",
-      "TG",
       "BF",
-      "NG"
+      "NE",
+      "NG",
+      "TG"
     ]
   },
   {
@@ -2213,11 +2213,11 @@
       "ay"
     ],
     "neighbours": [
-      "PE",
-      "CL",
-      "PY",
+      "AR",
       "BR",
-      "AR"
+      "CL",
+      "PE",
+      "PY"
     ]
   },
   {
@@ -2428,9 +2428,9 @@
       "tn-BW"
     ],
     "neighbours": [
-      "ZW",
+      "NA",
       "ZA",
-      "NA"
+      "ZW"
     ]
   },
   {
@@ -2728,16 +2728,16 @@
       "fr"
     ],
     "neighbours": [
-      "SR",
-      "PE",
+      "AR",
       "BO",
-      "UY",
-      "GY",
-      "PY",
-      "GF",
-      "VE",
       "CO",
-      "AR"
+      "GF",
+      "GY",
+      "PE",
+      "PY",
+      "SR",
+      "UY",
+      "VE"
     ]
   },
   {
@@ -2939,11 +2939,11 @@
       "rom"
     ],
     "neighbours": [
-      "MK",
       "GR",
+      "MK",
       "RO",
-      "TR",
-      "RS"
+      "RS",
+      "TR"
     ]
   },
   {
@@ -3011,12 +3011,12 @@
       "mos"
     ],
     "neighbours": [
-      "NE",
       "BJ",
-      "GH",
       "CI",
-      "TG",
-      "ML"
+      "GH",
+      "ML",
+      "NE",
+      "TG"
     ]
   },
   {
@@ -3084,9 +3084,9 @@
       "rn"
     ],
     "neighbours": [
-      "TZ",
       "CD",
-      "RW"
+      "RW",
+      "TZ"
     ]
   },
   {
@@ -3225,12 +3225,12 @@
       "fr-CM"
     ],
     "neighbours": [
-      "TD",
       "CF",
+      "CG",
       "GA",
       "GQ",
-      "CG",
-      "NG"
+      "NG",
+      "TD"
     ]
   },
   {
@@ -3796,12 +3796,12 @@
       "kg"
     ],
     "neighbours": [
-      "TD",
-      "SD",
       "CD",
-      "SS",
+      "CG",
       "CM",
-      "CG"
+      "SD",
+      "SS",
+      "TD"
     ]
   },
   {
@@ -3870,12 +3870,12 @@
       "sre"
     ],
     "neighbours": [
-      "NE",
-      "LY",
       "CF",
-      "SD",
       "CM",
-      "NG"
+      "LY",
+      "NE",
+      "NG",
+      "SD"
     ]
   },
   {
@@ -3964,9 +3964,9 @@
       "es-CL"
     ],
     "neighbours": [
-      "PE",
+      "AR",
       "BO",
-      "AR"
+      "PE"
     ]
   },
   {
@@ -4049,20 +4049,20 @@
       "za"
     ],
     "neighbours": [
-      "LA",
-      "BT",
-      "TJ",
-      "KZ",
-      "MN",
       "AF",
-      "NP",
-      "MM",
+      "BT",
+      "IN",
       "KG",
-      "PK",
       "KP",
+      "KZ",
+      "LA",
+      "MM",
+      "MN",
+      "NP",
+      "PK",
       "RU",
-      "VN",
-      "IN"
+      "TJ",
+      "VN"
     ]
   },
   {
@@ -4262,10 +4262,10 @@
       "es-CO"
     ],
     "neighbours": [
-      "EC",
-      "PE",
-      "PA",
       "BR",
+      "EC",
+      "PA",
+      "PE",
       "VE"
     ]
   },
@@ -4401,11 +4401,11 @@
       "ln-CG"
     ],
     "neighbours": [
-      "CF",
-      "GA",
+      "AO",
       "CD",
+      "CF",
       "CM",
-      "AO"
+      "GA"
     ]
   },
   {
@@ -4539,8 +4539,8 @@
       "en"
     ],
     "neighbours": [
-      "PA",
-      "NI"
+      "NI",
+      "PA"
     ]
   },
   {
@@ -4607,10 +4607,10 @@
       "fr-CI"
     ],
     "neighbours": [
-      "LR",
+      "BF",
       "GH",
       "GN",
-      "BF",
+      "LR",
       "ML"
     ]
   },
@@ -4679,11 +4679,11 @@
       "sr"
     ],
     "neighbours": [
-      "HU",
-      "SI",
       "BA",
+      "HU",
       "ME",
-      "RS"
+      "RS",
+      "SI"
     ]
   },
   {
@@ -4967,10 +4967,10 @@
       "sk"
     ],
     "neighbours": [
-      "PL",
+      "AT",
       "DE",
-      "SK",
-      "AT"
+      "PL",
+      "SK"
     ]
   },
   {
@@ -5053,15 +5053,15 @@
       "lua"
     ],
     "neighbours": [
-      "TZ",
-      "CF",
-      "SS",
-      "RW",
-      "ZM",
+      "AO",
       "BI",
-      "UG",
+      "CF",
       "CG",
-      "AO"
+      "RW",
+      "SS",
+      "TZ",
+      "UG",
+      "ZM"
     ]
   },
   {
@@ -5483,8 +5483,8 @@
       "es-EC"
     ],
     "neighbours": [
-      "PE",
-      "CO"
+      "CO",
+      "PE"
     ]
   },
   {
@@ -5553,10 +5553,10 @@
       "fr"
     ],
     "neighbours": [
-      "LY",
-      "SD",
       "IL",
-      "PS"
+      "LY",
+      "PS",
+      "SD"
     ]
   },
   {
@@ -5693,8 +5693,8 @@
       "pt"
     ],
     "neighbours": [
-      "GA",
-      "CM"
+      "CM",
+      "GA"
     ]
   },
   {
@@ -5765,9 +5765,9 @@
       "ti-ER"
     ],
     "neighbours": [
+      "DJ",
       "ET",
-      "SD",
-      "DJ"
+      "SD"
     ]
   },
   {
@@ -5835,8 +5835,8 @@
       "ru"
     ],
     "neighbours": [
-      "RU",
-      "LV"
+      "LV",
+      "RU"
     ]
   },
   {
@@ -5908,12 +5908,12 @@
       "sid"
     ],
     "neighbours": [
+      "DJ",
       "ER",
       "KE",
       "SD",
-      "SS",
       "SO",
-      "DJ"
+      "SS"
     ]
   },
   {
@@ -6254,14 +6254,14 @@
       "oc"
     ],
     "neighbours": [
+      "AD",
+      "BE",
       "CH",
       "DE",
-      "BE",
-      "LU",
+      "ES",
       "IT",
-      "AD",
-      "MC",
-      "ES"
+      "LU",
+      "MC"
     ]
   },
   {
@@ -6328,8 +6328,8 @@
       "fr-GF"
     ],
     "neighbours": [
-      "SR",
-      "BR"
+      "BR",
+      "SR"
     ]
   },
   {
@@ -6549,9 +6549,9 @@
       "fr-GA"
     ],
     "neighbours": [
+      "CG",
       "CM",
-      "GQ",
-      "CG"
+      "GQ"
     ]
   },
   {
@@ -6694,8 +6694,8 @@
     "neighbours": [
       "AM",
       "AZ",
-      "TR",
-      "RU"
+      "RU",
+      "TR"
     ]
   },
   {
@@ -6773,15 +6773,15 @@
       "de"
     ],
     "neighbours": [
-      "CH",
-      "PL",
-      "NL",
-      "DK",
+      "AT",
       "BE",
+      "CH",
       "CZ",
-      "LU",
+      "DK",
       "FR",
-      "AT"
+      "LU",
+      "NL",
+      "PL"
     ]
   },
   {
@@ -6851,9 +6851,9 @@
       "tw"
     ],
     "neighbours": [
+      "BF",
       "CI",
-      "TG",
-      "BF"
+      "TG"
     ]
   },
   {
@@ -6993,9 +6993,9 @@
     ],
     "neighbours": [
       "AL",
+      "BG",
       "MK",
-      "TR",
-      "BG"
+      "TR"
     ]
   },
   {
@@ -7358,9 +7358,9 @@
       "es-GT"
     ],
     "neighbours": [
-      "MX",
-      "HN",
       "BZ",
+      "HN",
+      "MX",
       "SV"
     ]
   },
@@ -7494,12 +7494,12 @@
       "fr-GN"
     ],
     "neighbours": [
-      "LR",
-      "SN",
-      "SL",
       "CI",
       "GW",
-      "ML"
+      "LR",
+      "ML",
+      "SL",
+      "SN"
     ]
   },
   {
@@ -7567,8 +7567,8 @@
       "pov"
     ],
     "neighbours": [
-      "SN",
-      "GN"
+      "GN",
+      "SN"
     ]
   },
   {
@@ -7635,8 +7635,8 @@
       "en-GY"
     ],
     "neighbours": [
-      "SR",
       "BR",
+      "SR",
       "VE"
     ]
   },
@@ -7974,13 +7974,13 @@
       "hu-HU"
     ],
     "neighbours": [
-      "SK",
-      "SI",
-      "RO",
-      "UA",
-      "HR",
       "AT",
-      "RS"
+      "HR",
+      "RO",
+      "RS",
+      "SI",
+      "SK",
+      "UA"
     ]
   },
   {
@@ -8142,12 +8142,12 @@
       "inc"
     ],
     "neighbours": [
-      "CN",
-      "NP",
-      "MM",
+      "BD",
       "BT",
-      "PK",
-      "BD"
+      "CN",
+      "MM",
+      "NP",
+      "PK"
     ]
   },
   {
@@ -8250,9 +8250,9 @@
       "jv"
     ],
     "neighbours": [
+      "MY",
       "PG",
-      "TL",
-      "MY"
+      "TL"
     ]
   },
   {
@@ -8322,12 +8322,12 @@
       "ku"
     ],
     "neighbours": [
-      "TM",
       "AF",
-      "IQ",
       "AM",
-      "PK",
       "AZ",
+      "IQ",
+      "PK",
+      "TM",
       "TR"
     ]
   },
@@ -8397,12 +8397,12 @@
       "hy"
     ],
     "neighbours": [
-      "SY",
-      "SA",
       "IR",
       "JO",
-      "TR",
-      "KW"
+      "KW",
+      "SA",
+      "SY",
+      "TR"
     ]
   },
   {
@@ -8539,11 +8539,11 @@
       "en-IL"
     ],
     "neighbours": [
-      "SY",
+      "EG",
       "JO",
       "LB",
-      "EG",
-      "PS"
+      "PS",
+      "SY"
     ]
   },
   {
@@ -8616,12 +8616,12 @@
       "sl"
     ],
     "neighbours": [
+      "AT",
       "CH",
-      "VA",
+      "FR",
       "SI",
       "SM",
-      "FR",
-      "AT"
+      "VA"
     ]
   },
   {
@@ -8886,11 +8886,11 @@
       "en"
     ],
     "neighbours": [
-      "SY",
-      "SA",
-      "IQ",
       "IL",
-      "PS"
+      "IQ",
+      "PS",
+      "SA",
+      "SY"
     ]
   },
   {
@@ -9024,11 +9024,11 @@
       "ru"
     ],
     "neighbours": [
-      "TM",
       "CN",
       "KG",
-      "UZ",
-      "RU"
+      "RU",
+      "TM",
+      "UZ"
     ]
   },
   {
@@ -9097,9 +9097,9 @@
     ],
     "neighbours": [
       "ET",
-      "TZ",
-      "SS",
       "SO",
+      "SS",
+      "TZ",
       "UG"
     ]
   },
@@ -9267,10 +9267,10 @@
       "sr"
     ],
     "neighbours": [
-      "RS",
       "AL",
+      "ME",
       "MK",
-      "ME"
+      "RS"
     ]
   },
   {
@@ -9338,8 +9338,8 @@
       "en"
     ],
     "neighbours": [
-      "SA",
-      "IQ"
+      "IQ",
+      "SA"
     ]
   },
   {
@@ -9409,9 +9409,9 @@
     ],
     "neighbours": [
       "CN",
+      "KZ",
       "TJ",
-      "UZ",
-      "KZ"
+      "UZ"
     ]
   },
   {
@@ -9481,8 +9481,8 @@
     ],
     "neighbours": [
       "CN",
-      "MM",
       "KH",
+      "MM",
       "TH",
       "VN"
     ]
@@ -9553,9 +9553,9 @@
       "lt"
     ],
     "neighbours": [
-      "LT",
-      "EE",
       "BY",
+      "EE",
+      "LT",
       "RU"
     ]
   },
@@ -9626,8 +9626,8 @@
       "hy"
     ],
     "neighbours": [
-      "SY",
-      "IL"
+      "IL",
+      "SY"
     ]
   },
   {
@@ -9764,9 +9764,9 @@
       "en-LR"
     ],
     "neighbours": [
-      "SL",
       "CI",
-      "GN"
+      "GN",
+      "SL"
     ]
   },
   {
@@ -9835,12 +9835,12 @@
       "en"
     ],
     "neighbours": [
-      "TD",
-      "NE",
       "DZ",
+      "EG",
+      "NE",
       "SD",
-      "TN",
-      "EG"
+      "TD",
+      "TN"
     ]
   },
   {
@@ -9907,8 +9907,8 @@
       "de-LI"
     ],
     "neighbours": [
-      "CH",
-      "AT"
+      "AT",
+      "CH"
     ]
   },
   {
@@ -9977,10 +9977,10 @@
       "pl"
     ],
     "neighbours": [
-      "PL",
       "BY",
-      "RU",
-      "LV"
+      "LV",
+      "PL",
+      "RU"
     ]
   },
   {
@@ -10049,8 +10049,8 @@
       "fr-LU"
     ],
     "neighbours": [
-      "DE",
       "BE",
+      "DE",
       "FR"
     ]
   },
@@ -10190,8 +10190,8 @@
     ],
     "neighbours": [
       "AL",
-      "GR",
       "BG",
+      "GR",
       "RS",
       "XK"
     ]
@@ -10329,8 +10329,8 @@
       "swk"
     ],
     "neighbours": [
-      "TZ",
       "MZ",
+      "TZ",
       "ZM"
     ]
   },
@@ -10417,8 +10417,8 @@
     ],
     "neighbours": [
       "BN",
-      "TH",
-      "ID"
+      "ID",
+      "TH"
     ]
   },
   {
@@ -10552,13 +10552,13 @@
       "bm"
     ],
     "neighbours": [
-      "SN",
-      "NE",
-      "DZ",
+      "BF",
       "CI",
+      "DZ",
       "GN",
       "MR",
-      "BF"
+      "NE",
+      "SN"
     ]
   },
   {
@@ -10904,10 +10904,10 @@
       "wo"
     ],
     "neighbours": [
-      "SN",
       "DZ",
       "EH",
-      "ML"
+      "ML",
+      "SN"
     ]
   },
   {
@@ -11216,9 +11216,9 @@
       "es-MX"
     ],
     "neighbours": [
+      "BZ",
       "GT",
-      "US",
-      "BZ"
+      "US"
     ]
   },
   {
@@ -11617,8 +11617,8 @@
     ],
     "neighbours": [
       "AL",
-      "HR",
       "BA",
+      "HR",
       "RS",
       "XK"
     ]
@@ -11824,12 +11824,12 @@
       "vmw"
     ],
     "neighbours": [
-      "ZW",
-      "TZ",
+      "MW",
       "SZ",
+      "TZ",
       "ZA",
       "ZM",
-      "MW"
+      "ZW"
     ]
   },
   {
@@ -11896,11 +11896,11 @@
       "my"
     ],
     "neighbours": [
-      "CN",
-      "LA",
-      "TH",
       "BD",
-      "IN"
+      "CN",
+      "IN",
+      "LA",
+      "TH"
     ]
   },
   {
@@ -11971,10 +11971,10 @@
       "naq"
     ],
     "neighbours": [
-      "ZA",
+      "AO",
       "BW",
-      "ZM",
-      "AO"
+      "ZA",
+      "ZM"
     ]
   },
   {
@@ -12177,8 +12177,8 @@
       "fy-NL"
     ],
     "neighbours": [
-      "DE",
-      "BE"
+      "BE",
+      "DE"
     ]
   },
   {
@@ -12459,13 +12459,13 @@
       "dje"
     ],
     "neighbours": [
-      "TD",
+      "BF",
       "BJ",
       "DZ",
       "LY",
-      "BF",
+      "ML",
       "NG",
-      "ML"
+      "TD"
     ]
   },
   {
@@ -12536,10 +12536,10 @@
       "ff"
     ],
     "neighbours": [
-      "TD",
-      "NE",
       "BJ",
-      "CM"
+      "CM",
+      "NE",
+      "TD"
     ]
   },
   {
@@ -12951,9 +12951,9 @@
       "ur"
     ],
     "neighbours": [
+      "AE",
       "SA",
-      "YE",
-      "AE"
+      "YE"
     ]
   },
   {
@@ -13025,10 +13025,10 @@
       "brh"
     ],
     "neighbours": [
-      "CN",
       "AF",
-      "IR",
-      "IN"
+      "CN",
+      "IN",
+      "IR"
     ]
   },
   {
@@ -13177,9 +13177,9 @@
       "ar-PS"
     ],
     "neighbours": [
-      "JO",
+      "EG",
       "IL",
-      "EG"
+      "JO"
     ]
   },
   {
@@ -13247,8 +13247,8 @@
       "en"
     ],
     "neighbours": [
-      "CR",
-      "CO"
+      "CO",
+      "CR"
     ]
   },
   {
@@ -13397,9 +13397,9 @@
       "gn"
     ],
     "neighbours": [
+      "AR",
       "BO",
-      "BR",
-      "AR"
+      "BR"
     ]
   },
   {
@@ -13468,11 +13468,11 @@
       "ay"
     ],
     "neighbours": [
-      "EC",
-      "CL",
       "BO",
       "BR",
-      "CO"
+      "CL",
+      "CO",
+      "EC"
     ]
   },
   {
@@ -13691,13 +13691,13 @@
       "pl"
     ],
     "neighbours": [
+      "BY",
+      "CZ",
       "DE",
       "LT",
+      "RU",
       "SK",
-      "CZ",
-      "BY",
-      "UA",
-      "RU"
+      "UA"
     ]
   },
   {
@@ -14055,11 +14055,11 @@
       "rom"
     ],
     "neighbours": [
-      "MD",
-      "HU",
-      "UA",
       "BG",
-      "RS"
+      "HU",
+      "MD",
+      "RS",
+      "UA"
     ]
   },
   {
@@ -14423,20 +14423,20 @@
       "nog"
     ],
     "neighbours": [
-      "GE",
-      "CN",
+      "AZ",
       "BY",
-      "UA",
-      "KZ",
-      "LV",
-      "PL",
+      "CN",
       "EE",
-      "LT",
       "FI",
+      "GE",
+      "KP",
+      "KZ",
+      "LT",
+      "LV",
       "MN",
       "NO",
-      "AZ",
-      "KP"
+      "PL",
+      "UA"
     ]
   },
   {
@@ -14506,9 +14506,9 @@
       "sw"
     ],
     "neighbours": [
-      "TZ",
-      "CD",
       "BI",
+      "CD",
+      "TZ",
       "UG"
     ]
   },
@@ -15232,13 +15232,13 @@
       "ar-SA"
     ],
     "neighbours": [
-      "QA",
-      "OM",
-      "IQ",
-      "YE",
-      "JO",
       "AE",
-      "KW"
+      "IQ",
+      "JO",
+      "KW",
+      "OM",
+      "QA",
+      "YE"
     ]
   },
   {
@@ -15308,11 +15308,11 @@
       "mnk"
     ],
     "neighbours": [
-      "GN",
-      "MR",
-      "GW",
       "GM",
-      "ML"
+      "GN",
+      "GW",
+      "ML",
+      "MR"
     ]
   },
   {
@@ -15383,13 +15383,13 @@
     ],
     "neighbours": [
       "AL",
-      "HU",
-      "MK",
-      "RO",
-      "HR",
       "BA",
       "BG",
+      "HR",
+      "HU",
       "ME",
+      "MK",
+      "RO",
       "XK"
     ]
   },
@@ -15525,8 +15525,8 @@
       "tem"
     ],
     "neighbours": [
-      "LR",
-      "GN"
+      "GN",
+      "LR"
     ]
   },
   {
@@ -15735,11 +15735,11 @@
       "hu"
     ],
     "neighbours": [
-      "PL",
-      "HU",
+      "AT",
       "CZ",
-      "UA",
-      "AT"
+      "HU",
+      "PL",
+      "UA"
     ]
   },
   {
@@ -15807,10 +15807,10 @@
       "sh"
     ],
     "neighbours": [
-      "HU",
-      "IT",
+      "AT",
       "HR",
-      "AT"
+      "HU",
+      "IT"
     ]
   },
   {
@@ -15946,9 +15946,9 @@
       "en-SO"
     ],
     "neighbours": [
+      "DJ",
       "ET",
-      "KE",
-      "DJ"
+      "KE"
     ]
   },
   {
@@ -16025,12 +16025,12 @@
       "nr"
     ],
     "neighbours": [
-      "ZW",
-      "SZ",
-      "MZ",
       "BW",
+      "LS",
+      "MZ",
       "NA",
-      "LS"
+      "SZ",
+      "ZW"
     ]
   },
   {
@@ -16329,10 +16329,10 @@
     ],
     "neighbours": [
       "AD",
-      "PT",
-      "GI",
       "FR",
-      "MA"
+      "GI",
+      "MA",
+      "PT"
     ]
   },
   {
@@ -16468,13 +16468,13 @@
       "fia"
     ],
     "neighbours": [
-      "SS",
-      "TD",
+      "CF",
       "EG",
-      "ET",
       "ER",
+      "ET",
       "LY",
-      "CF"
+      "SS",
+      "TD"
     ]
   },
   {
@@ -16545,9 +16545,9 @@
       "jv"
     ],
     "neighbours": [
-      "GY",
       "BR",
-      "GF"
+      "GF",
+      "GY"
     ]
   },
   {
@@ -16681,8 +16681,8 @@
       "ss-SZ"
     ],
     "neighbours": [
-      "ZA",
-      "MZ"
+      "MZ",
+      "ZA"
     ]
   },
   {
@@ -16752,8 +16752,8 @@
       "fi-SE"
     ],
     "neighbours": [
-      "NO",
-      "FI"
+      "FI",
+      "NO"
     ]
   },
   {
@@ -16823,11 +16823,11 @@
       "rm"
     ],
     "neighbours": [
+      "AT",
       "DE",
-      "IT",
-      "LI",
       "FR",
-      "AT"
+      "IT",
+      "LI"
     ]
   },
   {
@@ -16899,11 +16899,11 @@
       "en"
     ],
     "neighbours": [
+      "IL",
       "IQ",
       "JO",
-      "IL",
-      "TR",
-      "LB"
+      "LB",
+      "TR"
     ]
   },
   {
@@ -17039,8 +17039,8 @@
       "ru"
     ],
     "neighbours": [
-      "CN",
       "AF",
+      "CN",
       "KG",
       "UZ"
     ]
@@ -17111,14 +17111,14 @@
       "ar"
     ],
     "neighbours": [
-      "MZ",
-      "KE",
-      "CD",
-      "RW",
-      "ZM",
       "BI",
+      "CD",
+      "KE",
+      "MW",
+      "MZ",
+      "RW",
       "UG",
-      "MW"
+      "ZM"
     ]
   },
   {
@@ -17186,9 +17186,9 @@
       "en"
     ],
     "neighbours": [
+      "KH",
       "LA",
       "MM",
-      "KH",
       "MY"
     ]
   },
@@ -17261,9 +17261,9 @@
       "ha"
     ],
     "neighbours": [
+      "BF",
       "BJ",
-      "GH",
-      "BF"
+      "GH"
     ]
   },
   {
@@ -17604,14 +17604,14 @@
       "av"
     ],
     "neighbours": [
-      "SY",
-      "GE",
-      "IQ",
-      "IR",
-      "GR",
       "AM",
       "AZ",
-      "BG"
+      "BG",
+      "GE",
+      "GR",
+      "IQ",
+      "IR",
+      "SY"
     ]
   },
   {
@@ -17682,8 +17682,8 @@
     "neighbours": [
       "AF",
       "IR",
-      "UZ",
-      "KZ"
+      "KZ",
+      "UZ"
     ]
   },
   {
@@ -17886,11 +17886,11 @@
       "ar"
     ],
     "neighbours": [
-      "TZ",
-      "KE",
-      "SS",
       "CD",
-      "RW"
+      "KE",
+      "RW",
+      "SS",
+      "TZ"
     ]
   },
   {
@@ -17994,13 +17994,13 @@
       "hu"
     ],
     "neighbours": [
-      "PL",
-      "MD",
-      "HU",
-      "SK",
       "BY",
+      "HU",
+      "MD",
+      "PL",
       "RO",
-      "RU"
+      "RU",
+      "SK"
     ]
   },
   {
@@ -18071,8 +18071,8 @@
       "ur"
     ],
     "neighbours": [
-      "SA",
-      "OM"
+      "OM",
+      "SA"
     ]
   },
   {
@@ -18520,8 +18520,8 @@
     ],
     "neighbours": [
       "CA",
-      "MX",
-      "CU"
+      "CU",
+      "MX"
     ]
   },
   {
@@ -18664,8 +18664,8 @@
       "es-UY"
     ],
     "neighbours": [
-      "BR",
-      "AR"
+      "AR",
+      "BR"
     ]
   },
   {
@@ -18745,11 +18745,11 @@
       "tg"
     ],
     "neighbours": [
-      "TM",
       "AF",
       "KG",
+      "KZ",
       "TJ",
-      "KZ"
+      "TM"
     ]
   },
   {
@@ -18952,9 +18952,9 @@
       "es-VE"
     ],
     "neighbours": [
-      "GY",
       "BR",
-      "CO"
+      "CO",
+      "GY"
     ]
   },
   {
@@ -19026,8 +19026,8 @@
     ],
     "neighbours": [
       "CN",
-      "LA",
-      "KH"
+      "KH",
+      "LA"
     ]
   },
   {
@@ -19295,8 +19295,8 @@
     ],
     "neighbours": [
       "DZ",
-      "MR",
-      "MA"
+      "MA",
+      "MR"
     ]
   },
   {
@@ -19363,8 +19363,8 @@
       "ar-YE"
     ],
     "neighbours": [
-      "SA",
-      "OM"
+      "OM",
+      "SA"
     ]
   },
   {
@@ -19437,13 +19437,13 @@
       "toi"
     ],
     "neighbours": [
-      "ZW",
-      "TZ",
-      "MZ",
+      "AO",
       "CD",
-      "NA",
       "MW",
-      "AO"
+      "MZ",
+      "NA",
+      "TZ",
+      "ZW"
     ]
   },
   {
@@ -19513,9 +19513,9 @@
       "nd"
     ],
     "neighbours": [
-      "ZA",
-      "MZ",
       "BW",
+      "MZ",
+      "ZA",
       "ZM"
     ]
   }

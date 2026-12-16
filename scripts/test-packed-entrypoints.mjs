@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 
@@ -60,6 +60,7 @@ import { CountryStateCity as rootApi, decodeCities } from '@tansuasici/country-s
 import { CountryStateCity as nodeApi } from '@tansuasici/country-state-city/node';
 import { CountryStateCity as browserApi } from '@tansuasici/country-state-city/browser';
 import cityColumns from '@tansuasici/country-state-city/data/cities.columnar.json' with { type: 'json' };
+import * as lite from '@tansuasici/country-state-city/countries-lite';
 
 for (const api of [rootApi, nodeApi, browserApi]) {
   assert.deepEqual(api.getStats(), { countries: 250, states: 4963, cities: 147737, districts: 973 });
@@ -70,6 +71,17 @@ for (const api of [rootApi, browserApi]) {
   assert.equal(typeof kadikoy.latitude, 'number');
   assert.equal(typeof kadikoy.longitude, 'number');
 }
+// The lightweight entry needs no import attributes and agrees with the full package.
+assert.equal(lite.countries.length, 250);
+assert.deepEqual(lite.neighboursOf('tr'), ['AM', 'AZ', 'BG', 'GE', 'GR', 'IQ', 'IR', 'SY']);
+assert.deepEqual(lite.neighboursOf('IS'), []);
+assert.equal(lite.getCountry('TUR').translations.tr, 'Türkiye');
+for (const country of lite.countries) {
+  assert.deepEqual(country.neighbours, rootApi.getCountryByIso2(country.iso2).neighbours);
+}
+// Formatters are bundled since 4.2: YAML and XML work with no runtime dependencies installed.
+assert.match(rootApi.getAllCountries('yaml'), /^- id: /);
+assert.match(rootApi.getAllCountries('xml'), /^<countries>/);
 const decodedCities = decodeCities(cityColumns);
 assert.equal(decodedCities.length, 147737);
 assert.deepEqual(Object.keys(decodedCities[0]), [
@@ -102,6 +114,28 @@ await assert.rejects(import('@tansuasici/country-state-city/mcp'), {
 console.log('core entrypoints ok');
 `
   );
+  // Zero runtime dependencies: the formatter libraries must not be installed with the core package
+  // (the MCP package's own dependencies are allowed).
+  const corePackage = JSON.parse(
+    await readFile(
+      path.join(temporaryRoot, 'node_modules/@tansuasici/country-state-city/package.json'),
+      'utf8'
+    )
+  );
+  assert.equal(corePackage.dependencies, undefined);
+  const installed = await readdir(path.join(temporaryRoot, 'node_modules'));
+  for (const name of ['js-yaml', 'xml-js', 'sax', 'argparse']) {
+    assert(!installed.includes(name), `${name} is installed with the package`);
+  }
+  // The lightweight entry is one self-contained module: it must not import data files or modules.
+  const liteSource = await readFile(
+    path.join(
+      temporaryRoot,
+      'node_modules/@tansuasici/country-state-city/countrystatecity-npm/dist/countries-lite.js'
+    ),
+    'utf8'
+  );
+  assert.doesNotMatch(liteSource, /\bimport\s*[\s{*"'(]|\brequire\(/);
   const entrypoints = run(
     'node',
     [path.join(temporaryRoot, 'entrypoints.mjs')],
@@ -115,12 +149,16 @@ console.log('core entrypoints ok');
     path.join(temporaryRoot, 'consumer.ts'),
     `
 import { CountryStateCity, decodeCities, type City, type CityColumns } from '@tansuasici/country-state-city';
+import { neighboursOf, getCountry, type CountryLite } from '@tansuasici/country-state-city/countries-lite';
+const neighbours: string[] = neighboursOf('TR');
+const turkishName: string | null | undefined = getCountry('TR')?.translations.tr;
+const lite: CountryLite | undefined = getCountry('DE');
 const decode: (file: CityColumns) => ReturnType<typeof decodeCities> = decodeCities;
 const cities: City[] | string = await CountryStateCity.getCitiesByStateId(2170);
 const latitude: number | null = CountryStateCity.getCountryByIso2('TR')?.latitude ?? null;
 // @ts-expect-error city methods return a Promise that must be awaited
 CountryStateCity.getCitiesByStateId(2170).length;
-export { decode, cities, latitude };
+export { decode, cities, latitude, neighbours, turkishName, lite };
 `
   );
   for (const [module, moduleResolution] of [
@@ -167,7 +205,7 @@ export { decode, cities, latitude };
     JSON.parse(await readFile(path.join(root, 'package.json'))).version
   );
   console.log(
-    'Packed entrypoints passed: root ESM, Node ESM/CJS, browser ESM, city columns, published types, removed reference exports, and the separate MCP package.'
+    'Packed entrypoints passed: root ESM, Node ESM/CJS, browser ESM, countries-lite, zero runtime dependencies, city columns, published types, removed reference exports, and the separate MCP package.'
   );
 } finally {
   await rm(temporaryRoot, { recursive: true, force: true });

@@ -41,14 +41,11 @@ CountryStateCity.getCountryTranslations(locale);
 
 `getCountryById`, `getCountryByIso2`, and `getCountryByIso3` return `Country | undefined`.
 `getNeighbouringCountries` (4.1) takes an ISO2 or ISO3 code and returns the countries that share
-a land border with it, or `[]` for islands and unknown codes.
+a land border with it, sorted by ISO2 code (4.2), or `[]` for islands and unknown codes.
 `getCountryTranslation` accepts the canonical locale keys plus the migration aliases `br`, `cn`,
 and `kr`, and returns `string | null | undefined`.
 `getCountryTranslations` returns every country name in one locale as a
 `Record<string, string>` keyed by ISO 3166-1 alpha-2 code.
-
-If you only need country names and do not want the rest of the library in your bundle, import
-`@tansuasici/country-state-city/data/countries.json` directly; each record carries `translations`.
 
 ```typescript
 const turkey = CountryStateCity.getCountryByIso2('TR');
@@ -56,6 +53,31 @@ const european = CountryStateCity.getCountriesByRegion('Europe');
 const germanName = CountryStateCity.getCountryTranslation('DE', 'tr');
 const turkishNames = CountryStateCity.getCountryTranslations('tr'); // { DE: 'Almanya', ... }
 ```
+
+### Lightweight countries entry (4.2)
+
+If you only need country codes, names, translations, or land neighbours, import
+`@tansuasici/country-state-city/countries-lite`. It is one self-contained ES module of about
+85 kB (about 26 kB gzipped) with TypeScript types. It needs no JSON import attributes, so Next.js
+server code and Vitest import it as is, and it never loads states, cities, or the formatters.
+
+```typescript
+import {
+  countries, // 250 rows: { iso2, iso3, name, neighbours, translations }, sorted by iso2
+  getCountry, // ISO2 or ISO3, any case
+  neighboursOf, // sorted ISO2 codes, [] for islands and unknown codes
+  getNeighbouringCountries,
+  areNeighbours,
+  COUNTRIES_LITE_ATTRIBUTION,
+} from '@tansuasici/country-state-city/countries-lite';
+
+neighboursOf('TR'); // ['AM', 'AZ', 'BG', 'GE', 'GR', 'IQ', 'IR', 'SY']
+getCountry('TUR')?.translations.tr; // 'Türkiye'
+```
+
+`neighbours` is the same list as on `Country`: upper-case ISO2 codes, sorted, `[]` when a country
+has no land border. `COUNTRIES_LITE_ATTRIBUTION` is a short source line (names and translations
+are ODbL 1.0, land neighbours are GeoNames CC BY 4.0); the full notice is in `DATA_LICENSE.md`.
 
 ## States and cities
 

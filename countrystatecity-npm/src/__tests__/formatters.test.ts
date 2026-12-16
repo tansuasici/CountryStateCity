@@ -195,6 +195,45 @@ describe('DataFormatter', () => {
       // Nested objects should be stringified
       expect(result).toContain('<details>');
     });
+    // Exact markup of the xml-js compact writer the package used before 4.2; the built-in writer
+    // must keep it byte for byte.
+    it('should write the same markup as before 4.2', () => {
+      const rows = [
+        { a: 'x & y < z > "q"', b: '', c: 0, d: false, e: null, f: [1, 'a&b'], g: { k: '<v>' } },
+        {},
+        { only: 'one' },
+      ];
+      expect(DataFormatter.format(rows as any[], 'xml', { rootName: 'r', itemName: 'i' })).toBe(
+        [
+          '<r>',
+          '  <i>',
+          '    <a>x &amp; y &lt; z &gt; "q"</a>',
+          '    <b/>',
+          '    <c>0</c>',
+          '    <d>false</d>',
+          '    <f>[1,"a&amp;b"]</f>',
+          '    <g>{"k":"&lt;v&gt;"}</g>',
+          '  </i>',
+          '  <i/>',
+          '  <i>',
+          '    <only>one</only>',
+          '  </i>',
+          '</r>',
+        ].join('\n')
+      );
+      expect(
+        DataFormatter.format(
+          rows as any[],
+          'xml',
+          { rootName: 'r', itemName: 'i' },
+          { pretty: false }
+        )
+      ).toBe(
+        '<r><i><a>x &amp; y &lt; z &gt; "q"</a><b/><c>0</c><d>false</d><f>[1,"a&amp;b"]</f><g>{"k":"&lt;v&gt;"}</g></i><i/><i><only>one</only></i></r>'
+      );
+      expect(DataFormatter.format([], 'xml')).toBe('<data>\n</data>');
+      expect(DataFormatter.format([], 'xml', undefined, { pretty: false })).toBe('<data></data>');
+    });
   });
 
   // ----------------------------------------------------------------

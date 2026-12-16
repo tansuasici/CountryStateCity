@@ -1,0 +1,6311 @@
+[
+  {
+    "iso2": "AD",
+    "iso3": "AND",
+    "name": "Andorra",
+    "neighbours": [
+      "ES",
+      "FR"
+    ],
+    "translations": {
+      "de": "Andorra",
+      "en": "Andorra",
+      "es": "Andorra",
+      "fa": "آندورا",
+      "fr": "Andorre",
+      "hr": "Andora",
+      "it": "Andorra",
+      "ja": "アンドラ",
+      "ko": "안도라",
+      "nl": "Andorra",
+      "pt": "Andorra",
+      "pt-BR": "Andorra",
+      "tr": "Andorra",
+      "zh-CN": "安道尔"
+    }
+  },
+  {
+    "iso2": "AE",
+    "iso3": "ARE",
+    "name": "United Arab Emirates",
+    "neighbours": [
+      "OM",
+      "SA"
+    ],
+    "translations": {
+      "de": "Vereinigte Arabische Emirate",
+      "en": "United Arab Emirates",
+      "es": "Emiratos Árabes Unidos",
+      "fa": "امارات متحده عربی",
+      "fr": "Émirats arabes unis",
+      "hr": "Ujedinjeni Arapski Emirati",
+      "it": "Emirati Arabi Uniti",
+      "ja": "アラブ首長国連邦",
+      "ko": "아랍에미리트",
+      "nl": "Verenigde Arabische Emiraten",
+      "pt": "Emirados árabes Unidos",
+      "pt-BR": "Emirados árabes Unidos",
+      "tr": "Birleşik Arap Emirlikleri",
+      "zh-CN": "阿拉伯联合酋长国"
+    }
+  },
+  {
+    "iso2": "AF",
+    "iso3": "AFG",
+    "name": "Afghanistan",
+    "neighbours": [
+      "CN",
+      "IR",
+      "PK",
+      "TJ",
+      "TM",
+      "UZ"
+    ],
+    "translations": {
+      "de": "Afghanistan",
+      "en": "Afghanistan",
+      "es": "Afganistán",
+      "fa": "افغانستان",
+      "fr": "Afghanistan",
+      "hr": "Afganistan",
+      "it": "Afghanistan",
+      "ja": "アフガニスタン",
+      "ko": "아프가니스탄",
+      "nl": "Afghanistan",
+      "pt": "Afeganistão",
+      "pt-BR": "Afeganistão",
+      "tr": "Afganistan",
+      "zh-CN": "阿富汗"
+    }
+  },
+  {
+    "iso2": "AG",
+    "iso3": "ATG",
+    "name": "Antigua And Barbuda",
+    "neighbours": [],
+    "translations": {
+      "de": "Antigua und Barbuda",
+      "en": "Antigua And Barbuda",
+      "es": "Antigua y Barbuda",
+      "fa": "آنتیگوا و باربودا",
+      "fr": "Antigua-et-Barbuda",
+      "hr": "Antigva i Barbuda",
+      "it": "Antigua e Barbuda",
+      "ja": "アンティグア・バーブーダ",
+      "ko": "앤티가 바부다",
+      "nl": "Antigua en Barbuda",
+      "pt": "Antígua e Barbuda",
+      "pt-BR": "Antígua e Barbuda",
+      "tr": "Antigua ve Barbuda",
+      "zh-CN": "安提瓜和巴布达"
+    }
+  },
+  {
+    "iso2": "AI",
+    "iso3": "AIA",
+    "name": "Anguilla",
+    "neighbours": [],
+    "translations": {
+      "de": "Anguilla",
+      "en": "Anguilla",
+      "es": "Anguilla",
+      "fa": "آنگویلا",
+      "fr": "Anguilla",
+      "hr": "Angvila",
+      "it": "Anguilla",
+      "ja": "アンギラ",
+      "ko": "앵귈라",
+      "nl": "Anguilla",
+      "pt": "Anguila",
+      "pt-BR": "Anguila",
+      "tr": "Anguilla",
+      "zh-CN": "安圭拉"
+    }
+  },
+  {
+    "iso2": "AL",
+    "iso3": "ALB",
+    "name": "Albania",
+    "neighbours": [
+      "GR",
+      "ME",
+      "MK",
+      "RS",
+      "XK"
+    ],
+    "translations": {
+      "de": "Albanien",
+      "en": "Albania",
+      "es": "Albania",
+      "fa": "آلبانی",
+      "fr": "Albanie",
+      "hr": "Albanija",
+      "it": "Albania",
+      "ja": "アルバニア",
+      "ko": "알바니아",
+      "nl": "Albanië",
+      "pt": "Albânia",
+      "pt-BR": "Albânia",
+      "tr": "Arnavutluk",
+      "zh-CN": "阿尔巴尼亚"
+    }
+  },
+  {
+    "iso2": "AM",
+    "iso3": "ARM",
+    "name": "Armenia",
+    "neighbours": [
+      "AZ",
+      "GE",
+      "IR",
+      "TR"
+    ],
+    "translations": {
+      "de": "Armenien",
+      "en": "Armenia",
+      "es": "Armenia",
+      "fa": "ارمنستان",
+      "fr": "Arménie",
+      "hr": "Armenija",
+      "it": "Armenia",
+      "ja": "アルメニア",
+      "ko": "아르메니아",
+      "nl": "Armenië",
+      "pt": "Arménia",
+      "pt-BR": "Armênia",
+      "tr": "Ermenistan",
+      "zh-CN": "亚美尼亚"
+    }
+  },
+  {
+    "iso2": "AO",
+    "iso3": "AGO",
+    "name": "Angola",
+    "neighbours": [
+      "CD",
+      "CG",
+      "NA",
+      "ZM"
+    ],
+    "translations": {
+      "de": "Angola",
+      "en": "Angola",
+      "es": "Angola",
+      "fa": "آنگولا",
+      "fr": "Angola",
+      "hr": "Angola",
+      "it": "Angola",
+      "ja": "アンゴラ",
+      "ko": "앙골라",
+      "nl": "Angola",
+      "pt": "Angola",
+      "pt-BR": "Angola",
+      "tr": "Angola",
+      "zh-CN": "安哥拉"
+    }
+  },
+  {
+    "iso2": "AQ",
+    "iso3": "ATA",
+    "name": "Antarctica",
+    "neighbours": [],
+    "translations": {
+      "de": "Antarktika",
+      "en": "Antarctica",
+      "es": "Antártida",
+      "fa": "جنوبگان",
+      "fr": "Antarctique",
+      "hr": "Antarktika",
+      "it": "Antartide",
+      "ja": "南極大陸",
+      "ko": "남극",
+      "nl": "Antarctica",
+      "pt": "Antárctida",
+      "pt-BR": "Antártida",
+      "tr": "Antarktika",
+      "zh-CN": "南极洲"
+    }
+  },
+  {
+    "iso2": "AR",
+    "iso3": "ARG",
+    "name": "Argentina",
+    "neighbours": [
+      "BO",
+      "BR",
+      "CL",
+      "PY",
+      "UY"
+    ],
+    "translations": {
+      "de": "Argentinien",
+      "en": "Argentina",
+      "es": "Argentina",
+      "fa": "آرژانتین",
+      "fr": "Argentine",
+      "hr": "Argentina",
+      "it": "Argentina",
+      "ja": "アルゼンチン",
+      "ko": "아르헨티나",
+      "nl": "Argentinië",
+      "pt": "Argentina",
+      "pt-BR": "Argentina",
+      "tr": "Arjantin",
+      "zh-CN": "阿根廷"
+    }
+  },
+  {
+    "iso2": "AS",
+    "iso3": "ASM",
+    "name": "American Samoa",
+    "neighbours": [],
+    "translations": {
+      "de": "Amerikanisch-Samoa",
+      "en": "American Samoa",
+      "es": "Samoa Americana",
+      "fa": "ساموآی آمریکا",
+      "fr": "Samoa américaines",
+      "hr": "Američka Samoa",
+      "it": "Samoa Americane",
+      "ja": "アメリカ領サモア",
+      "ko": "아메리칸사모아",
+      "nl": "Amerikaans Samoa",
+      "pt": "Samoa Americana",
+      "pt-BR": "Samoa Americana",
+      "tr": "Amerikan Samoası",
+      "zh-CN": "美属萨摩亚"
+    }
+  },
+  {
+    "iso2": "AT",
+    "iso3": "AUT",
+    "name": "Austria",
+    "neighbours": [
+      "CH",
+      "CZ",
+      "DE",
+      "HU",
+      "IT",
+      "LI",
+      "SI",
+      "SK"
+    ],
+    "translations": {
+      "de": "Österreich",
+      "en": "Austria",
+      "es": "Austria",
+      "fa": "اتریش",
+      "fr": "Autriche",
+      "hr": "Austrija",
+      "it": "Austria",
+      "ja": "オーストリア",
+      "ko": "오스트리아",
+      "nl": "Oostenrijk",
+      "pt": "áustria",
+      "pt-BR": "áustria",
+      "tr": "Avusturya",
+      "zh-CN": "奥地利"
+    }
+  },
+  {
+    "iso2": "AU",
+    "iso3": "AUS",
+    "name": "Australia",
+    "neighbours": [],
+    "translations": {
+      "de": "Australien",
+      "en": "Australia",
+      "es": "Australia",
+      "fa": "استرالیا",
+      "fr": "Australie",
+      "hr": "Australija",
+      "it": "Australia",
+      "ja": "オーストラリア",
+      "ko": "호주",
+      "nl": "Australië",
+      "pt": "Austrália",
+      "pt-BR": "Austrália",
+      "tr": "Avustralya",
+      "zh-CN": "澳大利亚"
+    }
+  },
+  {
+    "iso2": "AW",
+    "iso3": "ABW",
+    "name": "Aruba",
+    "neighbours": [],
+    "translations": {
+      "de": "Aruba",
+      "en": "Aruba",
+      "es": "Aruba",
+      "fa": "آروبا",
+      "fr": "Aruba",
+      "hr": "Aruba",
+      "it": "Aruba",
+      "ja": "アルバ",
+      "ko": "아루바",
+      "nl": "Aruba",
+      "pt": "Aruba",
+      "pt-BR": "Aruba",
+      "tr": "Aruba",
+      "zh-CN": "阿鲁巴"
+    }
+  },
+  {
+    "iso2": "AX",
+    "iso3": "ALA",
+    "name": "Åland Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Åland",
+      "en": "Åland Islands",
+      "es": "Alandia",
+      "fa": "جزایر الند",
+      "fr": "Åland",
+      "hr": "Ålandski otoci",
+      "it": "Isole Aland",
+      "ja": "オーランド諸島",
+      "ko": "올란드 제도",
+      "nl": "Ålandeilanden",
+      "pt": "Ilhas de Aland",
+      "pt-BR": "Ilhas de Aland",
+      "tr": "Åland Adaları",
+      "zh-CN": "奥兰群岛"
+    }
+  },
+  {
+    "iso2": "AZ",
+    "iso3": "AZE",
+    "name": "Azerbaijan",
+    "neighbours": [
+      "AM",
+      "GE",
+      "IR",
+      "RU",
+      "TR"
+    ],
+    "translations": {
+      "de": "Aserbaidschan",
+      "en": "Azerbaijan",
+      "es": "Azerbaiyán",
+      "fa": "آذربایجان",
+      "fr": "Azerbaïdjan",
+      "hr": "Azerbajdžan",
+      "it": "Azerbaijan",
+      "ja": "アゼルバイジャン",
+      "ko": "아제르바이잔",
+      "nl": "Azerbeidzjan",
+      "pt": "Azerbaijão",
+      "pt-BR": "Azerbaijão",
+      "tr": "Azerbaycan",
+      "zh-CN": "阿塞拜疆"
+    }
+  },
+  {
+    "iso2": "BA",
+    "iso3": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "neighbours": [
+      "HR",
+      "ME",
+      "RS"
+    ],
+    "translations": {
+      "de": "Bosnien und Herzegowina",
+      "en": "Bosnia and Herzegovina",
+      "es": "Bosnia y Herzegovina",
+      "fa": "بوسنی و هرزگوین",
+      "fr": "Bosnie-Herzégovine",
+      "hr": "Bosna i Hercegovina",
+      "it": "Bosnia ed Erzegovina",
+      "ja": "ボスニア・ヘルツェゴビナ",
+      "ko": "보스니아 헤르체고비나",
+      "nl": "Bosnië en Herzegovina",
+      "pt": "Bósnia e Herzegovina",
+      "pt-BR": "Bósnia e Herzegovina",
+      "tr": "Bosna Hersek",
+      "zh-CN": "波斯尼亚和黑塞哥维那"
+    }
+  },
+  {
+    "iso2": "BB",
+    "iso3": "BRB",
+    "name": "Barbados",
+    "neighbours": [],
+    "translations": {
+      "de": "Barbados",
+      "en": "Barbados",
+      "es": "Barbados",
+      "fa": "باربادوس",
+      "fr": "Barbade",
+      "hr": "Barbados",
+      "it": "Barbados",
+      "ja": "バルバドス",
+      "ko": "바베이도스",
+      "nl": "Barbados",
+      "pt": "Barbados",
+      "pt-BR": "Barbados",
+      "tr": "Barbados",
+      "zh-CN": "巴巴多斯"
+    }
+  },
+  {
+    "iso2": "BD",
+    "iso3": "BGD",
+    "name": "Bangladesh",
+    "neighbours": [
+      "IN",
+      "MM"
+    ],
+    "translations": {
+      "de": "Bangladesch",
+      "en": "Bangladesh",
+      "es": "Bangladesh",
+      "fa": "بنگلادش",
+      "fr": "Bangladesh",
+      "hr": "Bangladeš",
+      "it": "Bangladesh",
+      "ja": "バングラデシュ",
+      "ko": "방글라데시",
+      "nl": "Bangladesh",
+      "pt": "Bangladeche",
+      "pt-BR": "Bangladesh",
+      "tr": "Bangladeş",
+      "zh-CN": "孟加拉国"
+    }
+  },
+  {
+    "iso2": "BE",
+    "iso3": "BEL",
+    "name": "Belgium",
+    "neighbours": [
+      "DE",
+      "FR",
+      "LU",
+      "NL"
+    ],
+    "translations": {
+      "de": "Belgien",
+      "en": "Belgium",
+      "es": "Bélgica",
+      "fa": "بلژیک",
+      "fr": "Belgique",
+      "hr": "Belgija",
+      "it": "Belgio",
+      "ja": "ベルギー",
+      "ko": "벨기에",
+      "nl": "België",
+      "pt": "Bélgica",
+      "pt-BR": "Bélgica",
+      "tr": "Belçika",
+      "zh-CN": "比利时"
+    }
+  },
+  {
+    "iso2": "BF",
+    "iso3": "BFA",
+    "name": "Burkina Faso",
+    "neighbours": [
+      "BJ",
+      "CI",
+      "GH",
+      "ML",
+      "NE",
+      "TG"
+    ],
+    "translations": {
+      "de": "Burkina Faso",
+      "en": "Burkina Faso",
+      "es": "Burkina Faso",
+      "fa": "بورکینافاسو",
+      "fr": "Burkina Faso",
+      "hr": "Burkina Faso",
+      "it": "Burkina Faso",
+      "ja": "ブルキナファソ",
+      "ko": "부르키나 파소",
+      "nl": "Burkina Faso",
+      "pt": "Burquina Faso",
+      "pt-BR": "Burkina Faso",
+      "tr": "Burkina Faso",
+      "zh-CN": "布基纳法索"
+    }
+  },
+  {
+    "iso2": "BG",
+    "iso3": "BGR",
+    "name": "Bulgaria",
+    "neighbours": [
+      "GR",
+      "MK",
+      "RO",
+      "RS",
+      "TR"
+    ],
+    "translations": {
+      "de": "Bulgarien",
+      "en": "Bulgaria",
+      "es": "Bulgaria",
+      "fa": "بلغارستان",
+      "fr": "Bulgarie",
+      "hr": "Bugarska",
+      "it": "Bulgaria",
+      "ja": "ブルガリア",
+      "ko": "불가리아",
+      "nl": "Bulgarije",
+      "pt": "Bulgária",
+      "pt-BR": "Bulgária",
+      "tr": "Bulgaristan",
+      "zh-CN": "保加利亚"
+    }
+  },
+  {
+    "iso2": "BH",
+    "iso3": "BHR",
+    "name": "Bahrain",
+    "neighbours": [],
+    "translations": {
+      "de": "Bahrain",
+      "en": "Bahrain",
+      "es": "Bahrein",
+      "fa": "بحرین",
+      "fr": "Bahreïn",
+      "hr": "Bahrein",
+      "it": "Bahrein",
+      "ja": "バーレーン",
+      "ko": "바레인",
+      "nl": "Bahrein",
+      "pt": "Barém",
+      "pt-BR": "Bahrein",
+      "tr": "Bahreyn",
+      "zh-CN": "巴林"
+    }
+  },
+  {
+    "iso2": "BI",
+    "iso3": "BDI",
+    "name": "Burundi",
+    "neighbours": [
+      "CD",
+      "RW",
+      "TZ"
+    ],
+    "translations": {
+      "de": "Burundi",
+      "en": "Burundi",
+      "es": "Burundi",
+      "fa": "بوروندی",
+      "fr": "Burundi",
+      "hr": "Burundi",
+      "it": "Burundi",
+      "ja": "ブルンジ",
+      "ko": "부룬디",
+      "nl": "Burundi",
+      "pt": "Burúndi",
+      "pt-BR": "Burundi",
+      "tr": "Burundi",
+      "zh-CN": "布隆迪"
+    }
+  },
+  {
+    "iso2": "BJ",
+    "iso3": "BEN",
+    "name": "Benin",
+    "neighbours": [
+      "BF",
+      "NE",
+      "NG",
+      "TG"
+    ],
+    "translations": {
+      "de": "Benin",
+      "en": "Benin",
+      "es": "Benín",
+      "fa": "بنین",
+      "fr": "Bénin",
+      "hr": "Benin",
+      "it": "Benin",
+      "ja": "ベナン",
+      "ko": "베냉",
+      "nl": "Benin",
+      "pt": "Benim",
+      "pt-BR": "Benin",
+      "tr": "Benin",
+      "zh-CN": "贝宁"
+    }
+  },
+  {
+    "iso2": "BL",
+    "iso3": "BLM",
+    "name": "Saint Barthélemy",
+    "neighbours": [],
+    "translations": {
+      "de": "Saint-Barthélemy",
+      "en": "Saint Barthélemy",
+      "es": "San Bartolomé",
+      "fa": "سن-بارتلمی",
+      "fr": "Saint-Barthélemy",
+      "hr": "Saint Barthélemy",
+      "it": "Saint-Barthélemy",
+      "ja": "サン・バルテルミー",
+      "ko": "생바르텔레미",
+      "nl": "Saint Barthélemy",
+      "pt": "São Bartolomeu",
+      "pt-BR": "São Bartolomeu",
+      "tr": "Saint Barthélemy",
+      "zh-CN": "圣巴泰勒米"
+    }
+  },
+  {
+    "iso2": "BM",
+    "iso3": "BMU",
+    "name": "Bermuda",
+    "neighbours": [],
+    "translations": {
+      "de": "Bermuda",
+      "en": "Bermuda",
+      "es": "Bermudas",
+      "fa": "برمودا",
+      "fr": "Bermudes",
+      "hr": "Bermudi",
+      "it": "Bermuda",
+      "ja": "バミューダ",
+      "ko": "버뮤다",
+      "nl": "Bermuda",
+      "pt": "Bermudas",
+      "pt-BR": "Bermudas",
+      "tr": "Bermuda",
+      "zh-CN": "百慕大"
+    }
+  },
+  {
+    "iso2": "BN",
+    "iso3": "BRN",
+    "name": "Brunei",
+    "neighbours": [
+      "MY"
+    ],
+    "translations": {
+      "de": "Brunei",
+      "en": "Brunei",
+      "es": "Brunei",
+      "fa": "برونئی",
+      "fr": "Brunei",
+      "hr": "Brunej",
+      "it": "Brunei",
+      "ja": "ブルネイ・ダルサラーム",
+      "ko": "브루나이",
+      "nl": "Brunei",
+      "pt": "Brunei",
+      "pt-BR": "Brunei",
+      "tr": "Brunei",
+      "zh-CN": "文莱"
+    }
+  },
+  {
+    "iso2": "BO",
+    "iso3": "BOL",
+    "name": "Bolivia",
+    "neighbours": [
+      "AR",
+      "BR",
+      "CL",
+      "PE",
+      "PY"
+    ],
+    "translations": {
+      "de": "Bolivien",
+      "en": "Bolivia",
+      "es": "Bolivia",
+      "fa": "بولیوی",
+      "fr": "Bolivie",
+      "hr": "Bolivija",
+      "it": "Bolivia",
+      "ja": "ボリビア多民族国",
+      "ko": "볼리비아",
+      "nl": "Bolivia",
+      "pt": "Bolívia",
+      "pt-BR": "Bolívia",
+      "tr": "Bolivya",
+      "zh-CN": "玻利维亚"
+    }
+  },
+  {
+    "iso2": "BQ",
+    "iso3": "BES",
+    "name": "Bonaire, Sint Eustatius and Saba",
+    "neighbours": [],
+    "translations": {
+      "de": "Bonaire, Sint Eustatius und Saba",
+      "en": "Bonaire, Sint Eustatius and Saba",
+      "es": null,
+      "fa": "جزایر کارائیب هلند",
+      "fr": "Bonaire, Saint-Eustache et Saba",
+      "hr": null,
+      "it": "Bonaire, Saint-Eustache e Saba",
+      "ja": null,
+      "ko": "보네르 섬",
+      "nl": null,
+      "pt": "Bonaire",
+      "pt-BR": "Bonaire",
+      "tr": "Karayip Hollandası",
+      "zh-CN": "博内尔岛、圣尤斯特歇斯和萨巴岛"
+    }
+  },
+  {
+    "iso2": "BR",
+    "iso3": "BRA",
+    "name": "Brazil",
+    "neighbours": [
+      "AR",
+      "BO",
+      "CO",
+      "GF",
+      "GY",
+      "PE",
+      "PY",
+      "SR",
+      "UY",
+      "VE"
+    ],
+    "translations": {
+      "de": "Brasilien",
+      "en": "Brazil",
+      "es": "Brasil",
+      "fa": "برزیل",
+      "fr": "Brésil",
+      "hr": "Brazil",
+      "it": "Brasile",
+      "ja": "ブラジル",
+      "ko": "브라질",
+      "nl": "Brazilië",
+      "pt": "Brasil",
+      "pt-BR": "Brasil",
+      "tr": "Brezilya",
+      "zh-CN": "巴西"
+    }
+  },
+  {
+    "iso2": "BS",
+    "iso3": "BHS",
+    "name": "Bahamas",
+    "neighbours": [],
+    "translations": {
+      "de": "Bahamas",
+      "en": "Bahamas",
+      "es": "Bahamas",
+      "fa": "باهاما",
+      "fr": "Bahamas",
+      "hr": "Bahami",
+      "it": "Bahamas",
+      "ja": "バハマ",
+      "ko": "바하마",
+      "nl": "Bahama’s",
+      "pt": "Baamas",
+      "pt-BR": "Bahamas",
+      "tr": "Bahamalar",
+      "zh-CN": "巴哈马"
+    }
+  },
+  {
+    "iso2": "BT",
+    "iso3": "BTN",
+    "name": "Bhutan",
+    "neighbours": [
+      "CN",
+      "IN"
+    ],
+    "translations": {
+      "de": "Bhutan",
+      "en": "Bhutan",
+      "es": "Bután",
+      "fa": "بوتان",
+      "fr": "Bhoutan",
+      "hr": "Butan",
+      "it": "Bhutan",
+      "ja": "ブータン",
+      "ko": "부탄",
+      "nl": "Bhutan",
+      "pt": "Butão",
+      "pt-BR": "Butão",
+      "tr": "Butan",
+      "zh-CN": "不丹"
+    }
+  },
+  {
+    "iso2": "BV",
+    "iso3": "BVT",
+    "name": "Bouvet Island",
+    "neighbours": [],
+    "translations": {
+      "de": "Bouvetinsel",
+      "en": "Bouvet Island",
+      "es": "Isla Bouvet",
+      "fa": "جزیره بووه",
+      "fr": "Île Bouvet",
+      "hr": "Otok Bouvet",
+      "it": "Isola Bouvet",
+      "ja": "ブーベ島",
+      "ko": "부벳 섬",
+      "nl": "Bouveteiland",
+      "pt": "Ilha Bouvet",
+      "pt-BR": "Ilha Bouvet",
+      "tr": "Bouvet Adası",
+      "zh-CN": "布维岛"
+    }
+  },
+  {
+    "iso2": "BW",
+    "iso3": "BWA",
+    "name": "Botswana",
+    "neighbours": [
+      "NA",
+      "ZA",
+      "ZW"
+    ],
+    "translations": {
+      "de": "Botswana",
+      "en": "Botswana",
+      "es": "Botswana",
+      "fa": "بوتسوانا",
+      "fr": "Botswana",
+      "hr": "Bocvana",
+      "it": "Botswana",
+      "ja": "ボツワナ",
+      "ko": "보츠와나",
+      "nl": "Botswana",
+      "pt": "Botsuana",
+      "pt-BR": "Botsuana",
+      "tr": "Botsvana",
+      "zh-CN": "博茨瓦纳"
+    }
+  },
+  {
+    "iso2": "BY",
+    "iso3": "BLR",
+    "name": "Belarus",
+    "neighbours": [
+      "LT",
+      "LV",
+      "PL",
+      "RU",
+      "UA"
+    ],
+    "translations": {
+      "de": "Weißrussland",
+      "en": "Belarus",
+      "es": "Bielorrusia",
+      "fa": "بلاروس",
+      "fr": "Biélorussie",
+      "hr": "Bjelorusija",
+      "it": "Bielorussia",
+      "ja": "ベラルーシ",
+      "ko": "벨라루스",
+      "nl": "Wit-Rusland",
+      "pt": "Bielorrússia",
+      "pt-BR": "Bielorrússia",
+      "tr": "Belarus",
+      "zh-CN": "白俄罗斯"
+    }
+  },
+  {
+    "iso2": "BZ",
+    "iso3": "BLZ",
+    "name": "Belize",
+    "neighbours": [
+      "GT",
+      "MX"
+    ],
+    "translations": {
+      "de": "Belize",
+      "en": "Belize",
+      "es": "Belice",
+      "fa": "بلیز",
+      "fr": "Belize",
+      "hr": "Belize",
+      "it": "Belize",
+      "ja": "ベリーズ",
+      "ko": "벨리즈",
+      "nl": "Belize",
+      "pt": "Belize",
+      "pt-BR": "Belize",
+      "tr": "Belize",
+      "zh-CN": "伯利兹"
+    }
+  },
+  {
+    "iso2": "CA",
+    "iso3": "CAN",
+    "name": "Canada",
+    "neighbours": [
+      "US"
+    ],
+    "translations": {
+      "de": "Kanada",
+      "en": "Canada",
+      "es": "Canadá",
+      "fa": "کانادا",
+      "fr": "Canada",
+      "hr": "Kanada",
+      "it": "Canada",
+      "ja": "カナダ",
+      "ko": "캐나다",
+      "nl": "Canada",
+      "pt": "Canadá",
+      "pt-BR": "Canadá",
+      "tr": "Kanada",
+      "zh-CN": "加拿大"
+    }
+  },
+  {
+    "iso2": "CC",
+    "iso3": "CCK",
+    "name": "Cocos (Keeling) Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Kokosinseln",
+      "en": "Cocos (Keeling) Islands",
+      "es": "Islas Cocos o Islas Keeling",
+      "fa": "جزایر کوکوس",
+      "fr": "Îles Cocos",
+      "hr": "Kokosovi Otoci",
+      "it": "Isole Cocos e Keeling",
+      "ja": "ココス（キーリング）諸島",
+      "ko": "코코스 제도",
+      "nl": "Cocoseilanden",
+      "pt": "Ilhas dos Cocos",
+      "pt-BR": "Ilhas Cocos",
+      "tr": "Cocos (Keeling) Adaları",
+      "zh-CN": "科科斯（基林）群岛"
+    }
+  },
+  {
+    "iso2": "CD",
+    "iso3": "COD",
+    "name": "Democratic Republic of the Congo",
+    "neighbours": [
+      "AO",
+      "BI",
+      "CF",
+      "CG",
+      "RW",
+      "SS",
+      "TZ",
+      "UG",
+      "ZM"
+    ],
+    "translations": {
+      "de": "Kongo (Dem. Rep.)",
+      "en": "Democratic Republic of the Congo",
+      "es": "Congo (Rep. Dem.)",
+      "fa": "جمهوری دموکراتیک کنگو",
+      "fr": "Congo (Rép. dém.)",
+      "hr": "Kongo, Demokratska Republika",
+      "it": "Congo (Rep. Dem.)",
+      "ja": "コンゴ民主共和国",
+      "ko": "콩고 민주 공화국",
+      "nl": "Congo [DRC]",
+      "pt": "RD Congo",
+      "pt-BR": "RD Congo",
+      "tr": "Demokratik Kongo Cumhuriyeti",
+      "zh-CN": "刚果（金）"
+    }
+  },
+  {
+    "iso2": "CF",
+    "iso3": "CAF",
+    "name": "Central African Republic",
+    "neighbours": [
+      "CD",
+      "CG",
+      "CM",
+      "SD",
+      "SS",
+      "TD"
+    ],
+    "translations": {
+      "de": "Zentralafrikanische Republik",
+      "en": "Central African Republic",
+      "es": "República Centroafricana",
+      "fa": "جمهوری آفریقای مرکزی",
+      "fr": "République centrafricaine",
+      "hr": "Srednjoafrička Republika",
+      "it": "Repubblica Centrafricana",
+      "ja": "中央アフリカ共和国",
+      "ko": "중앙아프리카 공화국",
+      "nl": "Centraal-Afrikaanse Republiek",
+      "pt": "República Centro-Africana",
+      "pt-BR": "República Centro-Africana",
+      "tr": "Orta Afrika Cumhuriyeti",
+      "zh-CN": "中非共和国"
+    }
+  },
+  {
+    "iso2": "CG",
+    "iso3": "COG",
+    "name": "Congo",
+    "neighbours": [
+      "AO",
+      "CD",
+      "CF",
+      "CM",
+      "GA"
+    ],
+    "translations": {
+      "de": "Kongo",
+      "en": "Congo",
+      "es": "Congo",
+      "fa": "کنگو",
+      "fr": "Congo",
+      "hr": "Kongo",
+      "it": "Congo",
+      "ja": "コンゴ共和国",
+      "ko": "콩고",
+      "nl": "Congo [Republiek]",
+      "pt": "Congo",
+      "pt-BR": "Congo",
+      "tr": "Kongo Cumhuriyeti",
+      "zh-CN": "刚果"
+    }
+  },
+  {
+    "iso2": "CH",
+    "iso3": "CHE",
+    "name": "Switzerland",
+    "neighbours": [
+      "AT",
+      "DE",
+      "FR",
+      "IT",
+      "LI"
+    ],
+    "translations": {
+      "de": "Schweiz",
+      "en": "Switzerland",
+      "es": "Suiza",
+      "fa": "سوئیس",
+      "fr": "Suisse",
+      "hr": "Švicarska",
+      "it": "Svizzera",
+      "ja": "スイス",
+      "ko": "스위스",
+      "nl": "Zwitserland",
+      "pt": "Suíça",
+      "pt-BR": "Suíça",
+      "tr": "İsviçre",
+      "zh-CN": "瑞士"
+    }
+  },
+  {
+    "iso2": "CI",
+    "iso3": "CIV",
+    "name": "Côte d'Ivoire",
+    "neighbours": [
+      "BF",
+      "GH",
+      "GN",
+      "LR",
+      "ML"
+    ],
+    "translations": {
+      "de": "Elfenbeinküste",
+      "en": "Côte d’Ivoire",
+      "es": "Costa de Marfil",
+      "fa": "ساحل عاج",
+      "fr": "Côte d'Ivoire",
+      "hr": "Obala Bjelokosti",
+      "it": "Costa D'Avorio",
+      "ja": "コートジボワール",
+      "ko": "코트디부아르",
+      "nl": "Ivoorkust",
+      "pt": "Costa do Marfim",
+      "pt-BR": "Costa do Marfim",
+      "tr": "Fildişi Sahili",
+      "zh-CN": "科特迪瓦"
+    }
+  },
+  {
+    "iso2": "CK",
+    "iso3": "COK",
+    "name": "Cook Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Cookinseln",
+      "en": "Cook Islands",
+      "es": "Islas Cook",
+      "fa": "جزایر کوک",
+      "fr": "Îles Cook",
+      "hr": "Cookovo Otočje",
+      "it": "Isole Cook",
+      "ja": "クック諸島",
+      "ko": "쿡 제도",
+      "nl": "Cookeilanden",
+      "pt": "Ilhas Cook",
+      "pt-BR": "Ilhas Cook",
+      "tr": "Cook Adaları",
+      "zh-CN": "库克群岛"
+    }
+  },
+  {
+    "iso2": "CL",
+    "iso3": "CHL",
+    "name": "Chile",
+    "neighbours": [
+      "AR",
+      "BO",
+      "PE"
+    ],
+    "translations": {
+      "de": "Chile",
+      "en": "Chile",
+      "es": "Chile",
+      "fa": "شیلی",
+      "fr": "Chili",
+      "hr": "Čile",
+      "it": "Cile",
+      "ja": "チリ",
+      "ko": "칠레",
+      "nl": "Chili",
+      "pt": "Chile",
+      "pt-BR": "Chile",
+      "tr": "Şili",
+      "zh-CN": "智利"
+    }
+  },
+  {
+    "iso2": "CM",
+    "iso3": "CMR",
+    "name": "Cameroon",
+    "neighbours": [
+      "CF",
+      "CG",
+      "GA",
+      "GQ",
+      "NG",
+      "TD"
+    ],
+    "translations": {
+      "de": "Kamerun",
+      "en": "Cameroon",
+      "es": "Camerún",
+      "fa": "کامرون",
+      "fr": "Cameroun",
+      "hr": "Kamerun",
+      "it": "Camerun",
+      "ja": "カメルーン",
+      "ko": "카메룬",
+      "nl": "Kameroen",
+      "pt": "Camarões",
+      "pt-BR": "Camarões",
+      "tr": "Kamerun",
+      "zh-CN": "喀麦隆"
+    }
+  },
+  {
+    "iso2": "CN",
+    "iso3": "CHN",
+    "name": "China",
+    "neighbours": [
+      "AF",
+      "BT",
+      "IN",
+      "KG",
+      "KP",
+      "KZ",
+      "LA",
+      "MM",
+      "MN",
+      "NP",
+      "PK",
+      "RU",
+      "TJ",
+      "VN"
+    ],
+    "translations": {
+      "de": "China",
+      "en": "China",
+      "es": "China",
+      "fa": "چین",
+      "fr": "Chine",
+      "hr": "Kina",
+      "it": "Cina",
+      "ja": "中国",
+      "ko": "중국",
+      "nl": "China",
+      "pt": "China",
+      "pt-BR": "China",
+      "tr": "Çin",
+      "zh-CN": "中国"
+    }
+  },
+  {
+    "iso2": "CO",
+    "iso3": "COL",
+    "name": "Colombia",
+    "neighbours": [
+      "BR",
+      "EC",
+      "PA",
+      "PE",
+      "VE"
+    ],
+    "translations": {
+      "de": "Kolumbien",
+      "en": "Colombia",
+      "es": "Colombia",
+      "fa": "کلمبیا",
+      "fr": "Colombie",
+      "hr": "Kolumbija",
+      "it": "Colombia",
+      "ja": "コロンビア",
+      "ko": "콜롬비아",
+      "nl": "Colombia",
+      "pt": "Colômbia",
+      "pt-BR": "Colômbia",
+      "tr": "Kolombiya",
+      "zh-CN": "哥伦比亚"
+    }
+  },
+  {
+    "iso2": "CR",
+    "iso3": "CRI",
+    "name": "Costa Rica",
+    "neighbours": [
+      "NI",
+      "PA"
+    ],
+    "translations": {
+      "de": "Costa Rica",
+      "en": "Costa Rica",
+      "es": "Costa Rica",
+      "fa": "کاستاریکا",
+      "fr": "Costa Rica",
+      "hr": "Kostarika",
+      "it": "Costa Rica",
+      "ja": "コスタリカ",
+      "ko": "코스타리카",
+      "nl": "Costa Rica",
+      "pt": "Costa Rica",
+      "pt-BR": "Costa Rica",
+      "tr": "Kosta Rika",
+      "zh-CN": "哥斯达黎加"
+    }
+  },
+  {
+    "iso2": "CU",
+    "iso3": "CUB",
+    "name": "Cuba",
+    "neighbours": [
+      "US"
+    ],
+    "translations": {
+      "de": "Kuba",
+      "en": "Cuba",
+      "es": "Cuba",
+      "fa": "کوبا",
+      "fr": "Cuba",
+      "hr": "Kuba",
+      "it": "Cuba",
+      "ja": "キューバ",
+      "ko": "쿠바",
+      "nl": "Cuba",
+      "pt": "Cuba",
+      "pt-BR": "Cuba",
+      "tr": "Küba",
+      "zh-CN": "古巴"
+    }
+  },
+  {
+    "iso2": "CV",
+    "iso3": "CPV",
+    "name": "Cape Verde",
+    "neighbours": [],
+    "translations": {
+      "de": "Kap Verde",
+      "en": "Cape Verde",
+      "es": "Cabo Verde",
+      "fa": "کیپ ورد",
+      "fr": "Cap Vert",
+      "hr": "Zelenortska Republika",
+      "it": "Capo Verde",
+      "ja": "カーボベルデ",
+      "ko": "카보베르데",
+      "nl": "Kaapverdië",
+      "pt": "Cabo Verde",
+      "pt-BR": "Cabo Verde",
+      "tr": "Yeşil Burun Cumhuriyeti",
+      "zh-CN": "佛得角"
+    }
+  },
+  {
+    "iso2": "CW",
+    "iso3": "CUW",
+    "name": "Curaçao",
+    "neighbours": [],
+    "translations": {
+      "de": "Curaçao",
+      "en": "Curaçao",
+      "es": null,
+      "fa": "کوراسائو",
+      "fr": "Curaçao",
+      "hr": null,
+      "it": "Curaçao",
+      "ja": null,
+      "ko": "퀴라소",
+      "nl": "Curaçao",
+      "pt": "Curaçao",
+      "pt-BR": "Curaçao",
+      "tr": "Curaçao",
+      "zh-CN": "库拉索"
+    }
+  },
+  {
+    "iso2": "CX",
+    "iso3": "CXR",
+    "name": "Christmas Island",
+    "neighbours": [],
+    "translations": {
+      "de": "Weihnachtsinsel",
+      "en": "Christmas Island",
+      "es": "Isla de Navidad",
+      "fa": "جزیره کریسمس",
+      "fr": "Île Christmas",
+      "hr": "Božićni otok",
+      "it": "Isola di Natale",
+      "ja": "クリスマス島",
+      "ko": "크리스마스 섬",
+      "nl": "Christmaseiland",
+      "pt": "Ilha do Natal",
+      "pt-BR": "Ilha Christmas",
+      "tr": "Christmas Adası",
+      "zh-CN": "圣诞岛"
+    }
+  },
+  {
+    "iso2": "CY",
+    "iso3": "CYP",
+    "name": "Cyprus",
+    "neighbours": [],
+    "translations": {
+      "de": "Zypern",
+      "en": "Cyprus",
+      "es": "Chipre",
+      "fa": "قبرس",
+      "fr": "Chypre",
+      "hr": "Cipar",
+      "it": "Cipro",
+      "ja": "キプロス",
+      "ko": "키프로스",
+      "nl": "Cyprus",
+      "pt": "Chipre",
+      "pt-BR": "Chipre",
+      "tr": "Kıbrıs",
+      "zh-CN": "塞浦路斯"
+    }
+  },
+  {
+    "iso2": "CZ",
+    "iso3": "CZE",
+    "name": "Czech Republic",
+    "neighbours": [
+      "AT",
+      "DE",
+      "PL",
+      "SK"
+    ],
+    "translations": {
+      "de": "Tschechische Republik",
+      "en": "Czech Republic",
+      "es": "República Checa",
+      "fa": "جمهوری چک",
+      "fr": "République tchèque",
+      "hr": "Češka",
+      "it": "Repubblica Ceca",
+      "ja": "チェコ",
+      "ko": "체코",
+      "nl": "Tsjechië",
+      "pt": "República Checa",
+      "pt-BR": "República Tcheca",
+      "tr": "Çekya",
+      "zh-CN": "捷克"
+    }
+  },
+  {
+    "iso2": "DE",
+    "iso3": "DEU",
+    "name": "Germany",
+    "neighbours": [
+      "AT",
+      "BE",
+      "CH",
+      "CZ",
+      "DK",
+      "FR",
+      "LU",
+      "NL",
+      "PL"
+    ],
+    "translations": {
+      "de": "Deutschland",
+      "en": "Germany",
+      "es": "Alemania",
+      "fa": "آلمان",
+      "fr": "Allemagne",
+      "hr": "Njemačka",
+      "it": "Germania",
+      "ja": "ドイツ",
+      "ko": "독일",
+      "nl": "Duitsland",
+      "pt": "Alemanha",
+      "pt-BR": "Alemanha",
+      "tr": "Almanya",
+      "zh-CN": "德国"
+    }
+  },
+  {
+    "iso2": "DJ",
+    "iso3": "DJI",
+    "name": "Djibouti",
+    "neighbours": [
+      "ER",
+      "ET",
+      "SO"
+    ],
+    "translations": {
+      "de": "Dschibuti",
+      "en": "Djibouti",
+      "es": "Yibuti",
+      "fa": "جیبوتی",
+      "fr": "Djibouti",
+      "hr": "Džibuti",
+      "it": "Gibuti",
+      "ja": "ジブチ",
+      "ko": "지부티",
+      "nl": "Djibouti",
+      "pt": "Djibuti",
+      "pt-BR": "Djibuti",
+      "tr": "Cibuti",
+      "zh-CN": "吉布提"
+    }
+  },
+  {
+    "iso2": "DK",
+    "iso3": "DNK",
+    "name": "Denmark",
+    "neighbours": [
+      "DE"
+    ],
+    "translations": {
+      "de": "Dänemark",
+      "en": "Denmark",
+      "es": "Dinamarca",
+      "fa": "دانمارک",
+      "fr": "Danemark",
+      "hr": "Danska",
+      "it": "Danimarca",
+      "ja": "デンマーク",
+      "ko": "덴마크",
+      "nl": "Denemarken",
+      "pt": "Dinamarca",
+      "pt-BR": "Dinamarca",
+      "tr": "Danimarka",
+      "zh-CN": "丹麦"
+    }
+  },
+  {
+    "iso2": "DM",
+    "iso3": "DMA",
+    "name": "Dominica",
+    "neighbours": [],
+    "translations": {
+      "de": "Dominica",
+      "en": "Dominica",
+      "es": "Dominica",
+      "fa": "دومینیکا",
+      "fr": "Dominique",
+      "hr": "Dominika",
+      "it": "Dominica",
+      "ja": "ドミニカ国",
+      "ko": "도미니카 연방",
+      "nl": "Dominica",
+      "pt": "Dominica",
+      "pt-BR": "Dominica",
+      "tr": "Dominika",
+      "zh-CN": "多米尼克"
+    }
+  },
+  {
+    "iso2": "DO",
+    "iso3": "DOM",
+    "name": "Dominican Republic",
+    "neighbours": [
+      "HT"
+    ],
+    "translations": {
+      "de": "Dominikanische Republik",
+      "en": "Dominican Republic",
+      "es": "República Dominicana",
+      "fa": "جمهوری دومینیکن",
+      "fr": "République dominicaine",
+      "hr": "Dominikanska Republika",
+      "it": "Repubblica Dominicana",
+      "ja": "ドミニカ共和国",
+      "ko": "도미니카 공화국",
+      "nl": "Dominicaanse Republiek",
+      "pt": "República Dominicana",
+      "pt-BR": "República Dominicana",
+      "tr": "Dominik Cumhuriyeti",
+      "zh-CN": "多米尼加共和国"
+    }
+  },
+  {
+    "iso2": "DZ",
+    "iso3": "DZA",
+    "name": "Algeria",
+    "neighbours": [
+      "EH",
+      "LY",
+      "MA",
+      "ML",
+      "MR",
+      "NE",
+      "TN"
+    ],
+    "translations": {
+      "de": "Algerien",
+      "en": "Algeria",
+      "es": "Argelia",
+      "fa": "الجزایر",
+      "fr": "Algérie",
+      "hr": "Alžir",
+      "it": "Algeria",
+      "ja": "アルジェリア",
+      "ko": "알제리",
+      "nl": "Algerije",
+      "pt": "Argélia",
+      "pt-BR": "Argélia",
+      "tr": "Cezayir",
+      "zh-CN": "阿尔及利亚"
+    }
+  },
+  {
+    "iso2": "EC",
+    "iso3": "ECU",
+    "name": "Ecuador",
+    "neighbours": [
+      "CO",
+      "PE"
+    ],
+    "translations": {
+      "de": "Ecuador",
+      "en": "Ecuador",
+      "es": "Ecuador",
+      "fa": "اکوادور",
+      "fr": "Équateur",
+      "hr": "Ekvador",
+      "it": "Ecuador",
+      "ja": "エクアドル",
+      "ko": "에콰도르",
+      "nl": "Ecuador",
+      "pt": "Equador",
+      "pt-BR": "Equador",
+      "tr": "Ekvador",
+      "zh-CN": "厄瓜多尔"
+    }
+  },
+  {
+    "iso2": "EE",
+    "iso3": "EST",
+    "name": "Estonia",
+    "neighbours": [
+      "LV",
+      "RU"
+    ],
+    "translations": {
+      "de": "Estland",
+      "en": "Estonia",
+      "es": "Estonia",
+      "fa": "استونی",
+      "fr": "Estonie",
+      "hr": "Estonija",
+      "it": "Estonia",
+      "ja": "エストニア",
+      "ko": "에스토니아",
+      "nl": "Estland",
+      "pt": "Estónia",
+      "pt-BR": "Estônia",
+      "tr": "Estonya",
+      "zh-CN": "爱沙尼亚"
+    }
+  },
+  {
+    "iso2": "EG",
+    "iso3": "EGY",
+    "name": "Egypt",
+    "neighbours": [
+      "IL",
+      "LY",
+      "PS",
+      "SD"
+    ],
+    "translations": {
+      "de": "Ägypten",
+      "en": "Egypt",
+      "es": "Egipto",
+      "fa": "مصر",
+      "fr": "Égypte",
+      "hr": "Egipat",
+      "it": "Egitto",
+      "ja": "エジプト",
+      "ko": "이집트",
+      "nl": "Egypte",
+      "pt": "Egipto",
+      "pt-BR": "Egito",
+      "tr": "Mısır",
+      "zh-CN": "埃及"
+    }
+  },
+  {
+    "iso2": "EH",
+    "iso3": "ESH",
+    "name": "Western Sahara",
+    "neighbours": [
+      "DZ",
+      "MA",
+      "MR"
+    ],
+    "translations": {
+      "de": "Westsahara",
+      "en": "Western Sahara",
+      "es": "Sahara Occidental",
+      "fa": "صحرای غربی",
+      "fr": "Sahara Occidental",
+      "hr": "Zapadna Sahara",
+      "it": "Sahara Occidentale",
+      "ja": "西サハラ",
+      "ko": "서사하라",
+      "nl": "Westelijke Sahara",
+      "pt": "Saara Ocidental",
+      "pt-BR": "Saara Ocidental",
+      "tr": "Batı Sahra",
+      "zh-CN": "西撒哈拉"
+    }
+  },
+  {
+    "iso2": "ER",
+    "iso3": "ERI",
+    "name": "Eritrea",
+    "neighbours": [
+      "DJ",
+      "ET",
+      "SD"
+    ],
+    "translations": {
+      "de": "Eritrea",
+      "en": "Eritrea",
+      "es": "Eritrea",
+      "fa": "اریتره",
+      "fr": "Érythrée",
+      "hr": "Eritreja",
+      "it": "Eritrea",
+      "ja": "エリトリア",
+      "ko": "에리트레아",
+      "nl": "Eritrea",
+      "pt": "Eritreia",
+      "pt-BR": "Eritreia",
+      "tr": "Eritre",
+      "zh-CN": "厄立特里亚"
+    }
+  },
+  {
+    "iso2": "ES",
+    "iso3": "ESP",
+    "name": "Spain",
+    "neighbours": [
+      "AD",
+      "FR",
+      "GI",
+      "MA",
+      "PT"
+    ],
+    "translations": {
+      "de": "Spanien",
+      "en": "Spain",
+      "es": "España",
+      "fa": "اسپانیا",
+      "fr": "Espagne",
+      "hr": "Španjolska",
+      "it": "Spagna",
+      "ja": "スペイン",
+      "ko": "스페인",
+      "nl": "Spanje",
+      "pt": "Espanha",
+      "pt-BR": "Espanha",
+      "tr": "İspanya",
+      "zh-CN": "西班牙"
+    }
+  },
+  {
+    "iso2": "ET",
+    "iso3": "ETH",
+    "name": "Ethiopia",
+    "neighbours": [
+      "DJ",
+      "ER",
+      "KE",
+      "SD",
+      "SO",
+      "SS"
+    ],
+    "translations": {
+      "de": "Äthiopien",
+      "en": "Ethiopia",
+      "es": "Etiopía",
+      "fa": "اتیوپی",
+      "fr": "Éthiopie",
+      "hr": "Etiopija",
+      "it": "Etiopia",
+      "ja": "エチオピア",
+      "ko": "에티오피아",
+      "nl": "Ethiopië",
+      "pt": "Etiópia",
+      "pt-BR": "Etiópia",
+      "tr": "Etiyopya",
+      "zh-CN": "埃塞俄比亚"
+    }
+  },
+  {
+    "iso2": "FI",
+    "iso3": "FIN",
+    "name": "Finland",
+    "neighbours": [
+      "NO",
+      "RU",
+      "SE"
+    ],
+    "translations": {
+      "de": "Finnland",
+      "en": "Finland",
+      "es": "Finlandia",
+      "fa": "فنلاند",
+      "fr": "Finlande",
+      "hr": "Finska",
+      "it": "Finlandia",
+      "ja": "フィンランド",
+      "ko": "핀란드",
+      "nl": "Finland",
+      "pt": "Finlândia",
+      "pt-BR": "Finlândia",
+      "tr": "Finlandiya",
+      "zh-CN": "芬兰"
+    }
+  },
+  {
+    "iso2": "FJ",
+    "iso3": "FJI",
+    "name": "Fiji Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Fidschi",
+      "en": "Fiji Islands",
+      "es": "Fiyi",
+      "fa": "فیجی",
+      "fr": "Fidji",
+      "hr": "Fiđi",
+      "it": "Figi",
+      "ja": "フィジー",
+      "ko": "피지",
+      "nl": "Fiji",
+      "pt": "Fiji",
+      "pt-BR": "Fiji",
+      "tr": "Fiji",
+      "zh-CN": "斐济"
+    }
+  },
+  {
+    "iso2": "FK",
+    "iso3": "FLK",
+    "name": "Falkland Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Falklandinseln",
+      "en": "Falkland Islands",
+      "es": "Islas Malvinas",
+      "fa": "جزایر فالکلند",
+      "fr": "Îles Malouines",
+      "hr": "Falklandski Otoci",
+      "it": "Isole Falkland o Isole Malvine",
+      "ja": "フォークランド（マルビナス）諸島",
+      "ko": "포클랜드 제도",
+      "nl": "Falklandeilanden [Islas Malvinas]",
+      "pt": "Ilhas Falkland",
+      "pt-BR": "Ilhas Malvinas",
+      "tr": "Falkland Adaları",
+      "zh-CN": "福克兰群岛"
+    }
+  },
+  {
+    "iso2": "FM",
+    "iso3": "FSM",
+    "name": "Micronesia",
+    "neighbours": [],
+    "translations": {
+      "de": "Mikronesien",
+      "en": "Micronesia",
+      "es": "Micronesia",
+      "fa": "ایالات فدرال میکرونزی",
+      "fr": "Micronésie",
+      "hr": "Mikronezija",
+      "it": "Micronesia",
+      "ja": "ミクロネシア連邦",
+      "ko": "미크로네시아 연방",
+      "nl": "Micronesië",
+      "pt": "Micronésia",
+      "pt-BR": "Micronésia",
+      "tr": "Mikronezya",
+      "zh-CN": "密克罗尼西亚"
+    }
+  },
+  {
+    "iso2": "FO",
+    "iso3": "FRO",
+    "name": "Faroe Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Färöer-Inseln",
+      "en": "Faroe Islands",
+      "es": "Islas Faroe",
+      "fa": "جزایر فارو",
+      "fr": "Îles Féroé",
+      "hr": "Farski Otoci",
+      "it": "Isole Far Oer",
+      "ja": "フェロー諸島",
+      "ko": "페로 제도",
+      "nl": "Faeröer",
+      "pt": "Ilhas Faroé",
+      "pt-BR": "Ilhas Faroé",
+      "tr": "Faroe Adaları",
+      "zh-CN": "法罗群岛"
+    }
+  },
+  {
+    "iso2": "FR",
+    "iso3": "FRA",
+    "name": "France",
+    "neighbours": [
+      "AD",
+      "BE",
+      "CH",
+      "DE",
+      "ES",
+      "IT",
+      "LU",
+      "MC"
+    ],
+    "translations": {
+      "de": "Frankreich",
+      "en": "France",
+      "es": "Francia",
+      "fa": "فرانسه",
+      "fr": "France",
+      "hr": "Francuska",
+      "it": "Francia",
+      "ja": "フランス",
+      "ko": "프랑스",
+      "nl": "Frankrijk",
+      "pt": "França",
+      "pt-BR": "França",
+      "tr": "Fransa",
+      "zh-CN": "法国"
+    }
+  },
+  {
+    "iso2": "GA",
+    "iso3": "GAB",
+    "name": "Gabon",
+    "neighbours": [
+      "CG",
+      "CM",
+      "GQ"
+    ],
+    "translations": {
+      "de": "Gabun",
+      "en": "Gabon",
+      "es": "Gabón",
+      "fa": "گابن",
+      "fr": "Gabon",
+      "hr": "Gabon",
+      "it": "Gabon",
+      "ja": "ガボン",
+      "ko": "가봉",
+      "nl": "Gabon",
+      "pt": "Gabão",
+      "pt-BR": "Gabão",
+      "tr": "Gabon",
+      "zh-CN": "加蓬"
+    }
+  },
+  {
+    "iso2": "GB",
+    "iso3": "GBR",
+    "name": "United Kingdom",
+    "neighbours": [
+      "IE"
+    ],
+    "translations": {
+      "de": "Vereinigtes Königreich",
+      "en": "United Kingdom",
+      "es": "Reino Unido",
+      "fa": "بریتانیای کبیر و ایرلند شمالی",
+      "fr": "Royaume-Uni",
+      "hr": "Ujedinjeno Kraljevstvo",
+      "it": "Regno Unito",
+      "ja": "イギリス",
+      "ko": "영국",
+      "nl": "Verenigd Koninkrijk",
+      "pt": "Reino Unido",
+      "pt-BR": "Reino Unido",
+      "tr": "Birleşik Krallık",
+      "zh-CN": "英国"
+    }
+  },
+  {
+    "iso2": "GD",
+    "iso3": "GRD",
+    "name": "Grenada",
+    "neighbours": [],
+    "translations": {
+      "de": "Grenada",
+      "en": "Grenada",
+      "es": "Grenada",
+      "fa": "گرنادا",
+      "fr": "Grenade",
+      "hr": "Grenada",
+      "it": "Grenada",
+      "ja": "グレナダ",
+      "ko": "그레나다",
+      "nl": "Grenada",
+      "pt": "Granada",
+      "pt-BR": "Granada",
+      "tr": "Grenada",
+      "zh-CN": "格林纳达"
+    }
+  },
+  {
+    "iso2": "GE",
+    "iso3": "GEO",
+    "name": "Georgia",
+    "neighbours": [
+      "AM",
+      "AZ",
+      "RU",
+      "TR"
+    ],
+    "translations": {
+      "de": "Georgien",
+      "en": "Georgia",
+      "es": "Georgia",
+      "fa": "گرجستان",
+      "fr": "Géorgie",
+      "hr": "Gruzija",
+      "it": "Georgia",
+      "ja": "ジョージア",
+      "ko": "조지아",
+      "nl": "Georgië",
+      "pt": "Geórgia",
+      "pt-BR": "Geórgia",
+      "tr": "Gürcistan",
+      "zh-CN": "格鲁吉亚"
+    }
+  },
+  {
+    "iso2": "GF",
+    "iso3": "GUF",
+    "name": "French Guiana",
+    "neighbours": [
+      "BR",
+      "SR"
+    ],
+    "translations": {
+      "de": "Französisch Guyana",
+      "en": "French Guiana",
+      "es": "Guayana Francesa",
+      "fa": "گویان فرانسه",
+      "fr": "Guyane française",
+      "hr": "Francuska Gvajana",
+      "it": "Guyana francese",
+      "ja": "フランス領ギアナ",
+      "ko": "프랑스령 기아나",
+      "nl": "Frans-Guyana",
+      "pt": "Guiana Francesa",
+      "pt-BR": "Guiana Francesa",
+      "tr": "Fransız Guyanası",
+      "zh-CN": "法属圭亚那"
+    }
+  },
+  {
+    "iso2": "GG",
+    "iso3": "GGY",
+    "name": "Guernsey and Alderney",
+    "neighbours": [],
+    "translations": {
+      "de": "Guernsey",
+      "en": "Guernsey and Alderney",
+      "es": "Guernsey",
+      "fa": "گرنزی",
+      "fr": "Guernesey",
+      "hr": "Guernsey",
+      "it": "Guernsey",
+      "ja": "ガーンジー",
+      "ko": "건지, 올더니",
+      "nl": "Guernsey",
+      "pt": "Guernsey",
+      "pt-BR": "Guernsey",
+      "tr": "Guernsey",
+      "zh-CN": "根西岛"
+    }
+  },
+  {
+    "iso2": "GH",
+    "iso3": "GHA",
+    "name": "Ghana",
+    "neighbours": [
+      "BF",
+      "CI",
+      "TG"
+    ],
+    "translations": {
+      "de": "Ghana",
+      "en": "Ghana",
+      "es": "Ghana",
+      "fa": "غنا",
+      "fr": "Ghana",
+      "hr": "Gana",
+      "it": "Ghana",
+      "ja": "ガーナ",
+      "ko": "가나",
+      "nl": "Ghana",
+      "pt": "Gana",
+      "pt-BR": "Gana",
+      "tr": "Gana",
+      "zh-CN": "加纳"
+    }
+  },
+  {
+    "iso2": "GI",
+    "iso3": "GIB",
+    "name": "Gibraltar",
+    "neighbours": [
+      "ES"
+    ],
+    "translations": {
+      "de": "Gibraltar",
+      "en": "Gibraltar",
+      "es": "Gibraltar",
+      "fa": "جبل‌طارق",
+      "fr": "Gibraltar",
+      "hr": "Gibraltar",
+      "it": "Gibilterra",
+      "ja": "ジブラルタル",
+      "ko": "지브롤터",
+      "nl": "Gibraltar",
+      "pt": "Gibraltar",
+      "pt-BR": "Gibraltar",
+      "tr": "Cebelitarık",
+      "zh-CN": "直布罗陀"
+    }
+  },
+  {
+    "iso2": "GL",
+    "iso3": "GRL",
+    "name": "Greenland",
+    "neighbours": [],
+    "translations": {
+      "de": "Grönland",
+      "en": "Greenland",
+      "es": "Groenlandia",
+      "fa": "گرینلند",
+      "fr": "Groenland",
+      "hr": "Grenland",
+      "it": "Groenlandia",
+      "ja": "グリーンランド",
+      "ko": "그린란드",
+      "nl": "Groenland",
+      "pt": "Gronelândia",
+      "pt-BR": "Groelândia",
+      "tr": "Grönland",
+      "zh-CN": "格陵兰岛"
+    }
+  },
+  {
+    "iso2": "GM",
+    "iso3": "GMB",
+    "name": "Gambia",
+    "neighbours": [
+      "SN"
+    ],
+    "translations": {
+      "de": "Gambia",
+      "en": "Gambia",
+      "es": "Gambia",
+      "fa": "گامبیا",
+      "fr": "Gambie",
+      "hr": "Gambija",
+      "it": "Gambia",
+      "ja": "ガンビア",
+      "ko": "감비아",
+      "nl": "Gambia",
+      "pt": "Gâmbia",
+      "pt-BR": "Gâmbia",
+      "tr": "Gambiya",
+      "zh-CN": "冈比亚"
+    }
+  },
+  {
+    "iso2": "GN",
+    "iso3": "GIN",
+    "name": "Guinea",
+    "neighbours": [
+      "CI",
+      "GW",
+      "LR",
+      "ML",
+      "SL",
+      "SN"
+    ],
+    "translations": {
+      "de": "Guinea",
+      "en": "Guinea",
+      "es": "Guinea",
+      "fa": "گینه",
+      "fr": "Guinée",
+      "hr": "Gvineja",
+      "it": "Guinea",
+      "ja": "ギニア",
+      "ko": "기니",
+      "nl": "Guinee",
+      "pt": "Guiné",
+      "pt-BR": "Guiné",
+      "tr": "Gine",
+      "zh-CN": "几内亚"
+    }
+  },
+  {
+    "iso2": "GP",
+    "iso3": "GLP",
+    "name": "Guadeloupe",
+    "neighbours": [],
+    "translations": {
+      "de": "Guadeloupe",
+      "en": "Guadeloupe",
+      "es": "Guadalupe",
+      "fa": "جزیره گوادلوپ",
+      "fr": "Guadeloupe",
+      "hr": "Gvadalupa",
+      "it": "Guadeloupa",
+      "ja": "グアドループ",
+      "ko": "과들루프",
+      "nl": "Guadeloupe",
+      "pt": "Guadalupe",
+      "pt-BR": "Guadalupe",
+      "tr": "Guadeloupe",
+      "zh-CN": "瓜德罗普岛"
+    }
+  },
+  {
+    "iso2": "GQ",
+    "iso3": "GNQ",
+    "name": "Equatorial Guinea",
+    "neighbours": [
+      "CM",
+      "GA"
+    ],
+    "translations": {
+      "de": "Äquatorial-Guinea",
+      "en": "Equatorial Guinea",
+      "es": "Guinea Ecuatorial",
+      "fa": "گینه استوایی",
+      "fr": "Guinée-Équatoriale",
+      "hr": "Ekvatorijalna Gvineja",
+      "it": "Guinea Equatoriale",
+      "ja": "赤道ギニア",
+      "ko": "적도 기니",
+      "nl": "Equatoriaal-Guinea",
+      "pt": "Guiné Equatorial",
+      "pt-BR": "Guiné Equatorial",
+      "tr": "Ekvator Ginesi",
+      "zh-CN": "赤道几内亚"
+    }
+  },
+  {
+    "iso2": "GR",
+    "iso3": "GRC",
+    "name": "Greece",
+    "neighbours": [
+      "AL",
+      "BG",
+      "MK",
+      "TR"
+    ],
+    "translations": {
+      "de": "Griechenland",
+      "en": "Greece",
+      "es": "Grecia",
+      "fa": "یونان",
+      "fr": "Grèce",
+      "hr": "Grčka",
+      "it": "Grecia",
+      "ja": "ギリシャ",
+      "ko": "그리스",
+      "nl": "Griekenland",
+      "pt": "Grécia",
+      "pt-BR": "Grécia",
+      "tr": "Yunanistan",
+      "zh-CN": "希腊"
+    }
+  },
+  {
+    "iso2": "GS",
+    "iso3": "SGS",
+    "name": "South Georgia and the South Sandwich Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Südgeorgien und die Südlichen Sandwichinseln",
+      "en": "South Georgia and the South Sandwich Islands",
+      "es": "Islas Georgias del Sur y Sandwich del Sur",
+      "fa": "جزایر جورجیای جنوبی و ساندویچ جنوبی",
+      "fr": "Géorgie du Sud-et-les Îles Sandwich du Sud",
+      "hr": "Južna Georgija i otočje Južni Sandwich",
+      "it": "Georgia del Sud e Isole Sandwich Meridionali",
+      "ja": "サウスジョージア・サウスサンドウィッチ諸島",
+      "ko": "사우스조지아",
+      "nl": "Zuid-Georgia en Zuidelijke Sandwicheilanden",
+      "pt": "Ilhas Geórgia do Sul e Sanduíche do Sul",
+      "pt-BR": "Ilhas Geórgias do Sul e Sandwich do Sul",
+      "tr": "Güney Georgia ve Güney Sandwich Adaları",
+      "zh-CN": "南乔治亚"
+    }
+  },
+  {
+    "iso2": "GT",
+    "iso3": "GTM",
+    "name": "Guatemala",
+    "neighbours": [
+      "BZ",
+      "HN",
+      "MX",
+      "SV"
+    ],
+    "translations": {
+      "de": "Guatemala",
+      "en": "Guatemala",
+      "es": "Guatemala",
+      "fa": "گواتمالا",
+      "fr": "Guatemala",
+      "hr": "Gvatemala",
+      "it": "Guatemala",
+      "ja": "グアテマラ",
+      "ko": "과테말라",
+      "nl": "Guatemala",
+      "pt": "Guatemala",
+      "pt-BR": "Guatemala",
+      "tr": "Guatemala",
+      "zh-CN": "危地马拉"
+    }
+  },
+  {
+    "iso2": "GU",
+    "iso3": "GUM",
+    "name": "Guam",
+    "neighbours": [],
+    "translations": {
+      "de": "Guam",
+      "en": "Guam",
+      "es": "Guam",
+      "fa": "گوام",
+      "fr": "Guam",
+      "hr": "Guam",
+      "it": "Guam",
+      "ja": "グアム",
+      "ko": "괌",
+      "nl": "Guam",
+      "pt": "Guame",
+      "pt-BR": "Guam",
+      "tr": "Guam",
+      "zh-CN": "关岛"
+    }
+  },
+  {
+    "iso2": "GW",
+    "iso3": "GNB",
+    "name": "Guinea-Bissau",
+    "neighbours": [
+      "GN",
+      "SN"
+    ],
+    "translations": {
+      "de": "Guinea-Bissau",
+      "en": "Guinea-Bissau",
+      "es": "Guinea-Bisáu",
+      "fa": "گینه بیسائو",
+      "fr": "Guinée-Bissau",
+      "hr": "Gvineja Bisau",
+      "it": "Guinea-Bissau",
+      "ja": "ギニアビサウ",
+      "ko": "기니비사우",
+      "nl": "Guinee-Bissau",
+      "pt": "Guiné-Bissau",
+      "pt-BR": "Guiné-Bissau",
+      "tr": "Gine-Bissau",
+      "zh-CN": "几内亚比绍"
+    }
+  },
+  {
+    "iso2": "GY",
+    "iso3": "GUY",
+    "name": "Guyana",
+    "neighbours": [
+      "BR",
+      "SR",
+      "VE"
+    ],
+    "translations": {
+      "de": "Guyana",
+      "en": "Guyana",
+      "es": "Guyana",
+      "fa": "گویان",
+      "fr": "Guyana",
+      "hr": "Gvajana",
+      "it": "Guyana",
+      "ja": "ガイアナ",
+      "ko": "가이아나",
+      "nl": "Guyana",
+      "pt": "Guiana",
+      "pt-BR": "Guiana",
+      "tr": "Guyana",
+      "zh-CN": "圭亚那"
+    }
+  },
+  {
+    "iso2": "HK",
+    "iso3": "HKG",
+    "name": "Hong Kong S.A.R.",
+    "neighbours": [],
+    "translations": {
+      "de": "Hong Kong",
+      "en": "Hong Kong",
+      "es": "Hong Kong",
+      "fa": "هنگ‌کنگ",
+      "fr": "Hong Kong",
+      "hr": "Hong Kong",
+      "it": "Hong Kong",
+      "ja": "香港",
+      "ko": "홍콩",
+      "nl": "Hongkong",
+      "pt": "Hong Kong",
+      "pt-BR": "Hong Kong",
+      "tr": "Hong Kong",
+      "zh-CN": "中国香港"
+    }
+  },
+  {
+    "iso2": "HM",
+    "iso3": "HMD",
+    "name": "Heard Island and McDonald Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Heard und die McDonaldinseln",
+      "en": "Heard Island and McDonald Islands",
+      "es": "Islas Heard y McDonald",
+      "fa": "جزیره هرد و جزایر مک‌دونالد",
+      "fr": "Îles Heard-et-MacDonald",
+      "hr": "Otok Heard i otočje McDonald",
+      "it": "Isole Heard e McDonald",
+      "ja": "ハード島とマクドナルド諸島",
+      "ko": "허드 맥도날드 제도",
+      "nl": "Heard- en McDonaldeilanden",
+      "pt": "Ilha Heard e Ilhas McDonald",
+      "pt-BR": "Ilha Heard e Ilhas McDonald",
+      "tr": "Heard Adası ve McDonald Adaları",
+      "zh-CN": "赫德·唐纳岛及麦唐纳岛"
+    }
+  },
+  {
+    "iso2": "HN",
+    "iso3": "HND",
+    "name": "Honduras",
+    "neighbours": [
+      "GT",
+      "NI",
+      "SV"
+    ],
+    "translations": {
+      "de": "Honduras",
+      "en": "Honduras",
+      "es": "Honduras",
+      "fa": "هندوراس",
+      "fr": "Honduras",
+      "hr": "Honduras",
+      "it": "Honduras",
+      "ja": "ホンジュラス",
+      "ko": "온두라스",
+      "nl": "Honduras",
+      "pt": "Honduras",
+      "pt-BR": "Honduras",
+      "tr": "Honduras",
+      "zh-CN": "洪都拉斯"
+    }
+  },
+  {
+    "iso2": "HR",
+    "iso3": "HRV",
+    "name": "Croatia",
+    "neighbours": [
+      "BA",
+      "HU",
+      "ME",
+      "RS",
+      "SI"
+    ],
+    "translations": {
+      "de": "Kroatien",
+      "en": "Croatia",
+      "es": "Croacia",
+      "fa": "کرواسی",
+      "fr": "Croatie",
+      "hr": "Hrvatska",
+      "it": "Croazia",
+      "ja": "クロアチア",
+      "ko": "크로아티아",
+      "nl": "Kroatië",
+      "pt": "Croácia",
+      "pt-BR": "Croácia",
+      "tr": "Hırvatistan",
+      "zh-CN": "克罗地亚"
+    }
+  },
+  {
+    "iso2": "HT",
+    "iso3": "HTI",
+    "name": "Haiti",
+    "neighbours": [
+      "DO"
+    ],
+    "translations": {
+      "de": "Haiti",
+      "en": "Haiti",
+      "es": "Haiti",
+      "fa": "هائیتی",
+      "fr": "Haïti",
+      "hr": "Haiti",
+      "it": "Haiti",
+      "ja": "ハイチ",
+      "ko": "아이티",
+      "nl": "Haïti",
+      "pt": "Haiti",
+      "pt-BR": "Haiti",
+      "tr": "Haiti",
+      "zh-CN": "海地"
+    }
+  },
+  {
+    "iso2": "HU",
+    "iso3": "HUN",
+    "name": "Hungary",
+    "neighbours": [
+      "AT",
+      "HR",
+      "RO",
+      "RS",
+      "SI",
+      "SK",
+      "UA"
+    ],
+    "translations": {
+      "de": "Ungarn",
+      "en": "Hungary",
+      "es": "Hungría",
+      "fa": "مجارستان",
+      "fr": "Hongrie",
+      "hr": "Mađarska",
+      "it": "Ungheria",
+      "ja": "ハンガリー",
+      "ko": "헝가리",
+      "nl": "Hongarije",
+      "pt": "Hungria",
+      "pt-BR": "Hungria",
+      "tr": "Macaristan",
+      "zh-CN": "匈牙利"
+    }
+  },
+  {
+    "iso2": "ID",
+    "iso3": "IDN",
+    "name": "Indonesia",
+    "neighbours": [
+      "MY",
+      "PG",
+      "TL"
+    ],
+    "translations": {
+      "de": "Indonesien",
+      "en": "Indonesia",
+      "es": "Indonesia",
+      "fa": "اندونزی",
+      "fr": "Indonésie",
+      "hr": "Indonezija",
+      "it": "Indonesia",
+      "ja": "インドネシア",
+      "ko": "인도네시아",
+      "nl": "Indonesië",
+      "pt": "Indonésia",
+      "pt-BR": "Indonésia",
+      "tr": "Endonezya",
+      "zh-CN": "印度尼西亚"
+    }
+  },
+  {
+    "iso2": "IE",
+    "iso3": "IRL",
+    "name": "Ireland",
+    "neighbours": [
+      "GB"
+    ],
+    "translations": {
+      "de": "Irland",
+      "en": "Ireland",
+      "es": "Irlanda",
+      "fa": "ایرلند",
+      "fr": "Irlande",
+      "hr": "Irska",
+      "it": "Irlanda",
+      "ja": "アイルランド",
+      "ko": "아일랜드",
+      "nl": "Ierland",
+      "pt": "Irlanda",
+      "pt-BR": "Irlanda",
+      "tr": "İrlanda",
+      "zh-CN": "爱尔兰"
+    }
+  },
+  {
+    "iso2": "IL",
+    "iso3": "ISR",
+    "name": "Israel",
+    "neighbours": [
+      "EG",
+      "JO",
+      "LB",
+      "PS",
+      "SY"
+    ],
+    "translations": {
+      "de": "Israel",
+      "en": "Israel",
+      "es": "Israel",
+      "fa": "اسرائیل",
+      "fr": "Israël",
+      "hr": "Izrael",
+      "it": "Israele",
+      "ja": "イスラエル",
+      "ko": "이스라엘",
+      "nl": "Israël",
+      "pt": "Israel",
+      "pt-BR": "Israel",
+      "tr": "İsrail",
+      "zh-CN": "以色列"
+    }
+  },
+  {
+    "iso2": "IM",
+    "iso3": "IMN",
+    "name": "Isle of Man",
+    "neighbours": [],
+    "translations": {
+      "de": "Insel Man",
+      "en": "Isle of Man",
+      "es": "Isla de Man",
+      "fa": "جزیره من",
+      "fr": "Île de Man",
+      "hr": "Otok Man",
+      "it": "Isola di Man",
+      "ja": "マン島",
+      "ko": "맨 섬",
+      "nl": "Isle of Man",
+      "pt": "Ilha de Man",
+      "pt-BR": "Ilha de Man",
+      "tr": "Man Adası",
+      "zh-CN": "马恩岛"
+    }
+  },
+  {
+    "iso2": "IN",
+    "iso3": "IND",
+    "name": "India",
+    "neighbours": [
+      "BD",
+      "BT",
+      "CN",
+      "MM",
+      "NP",
+      "PK"
+    ],
+    "translations": {
+      "de": "Indien",
+      "en": "India",
+      "es": "India",
+      "fa": "هند",
+      "fr": "Inde",
+      "hr": "Indija",
+      "it": "India",
+      "ja": "インド",
+      "ko": "인도",
+      "nl": "India",
+      "pt": "Índia",
+      "pt-BR": "Índia",
+      "tr": "Hindistan",
+      "zh-CN": "印度"
+    }
+  },
+  {
+    "iso2": "IO",
+    "iso3": "IOT",
+    "name": "British Indian Ocean Territory",
+    "neighbours": [],
+    "translations": {
+      "de": "Britisches Territorium im Indischen Ozean",
+      "en": "British Indian Ocean Territory",
+      "es": "Territorio Británico del Océano Índico",
+      "fa": "قلمرو بریتانیا در اقیانوس هند",
+      "fr": "Territoire britannique de l'océan Indien",
+      "hr": "Britanski Indijskooceanski teritorij",
+      "it": "Territorio britannico dell'oceano indiano",
+      "ja": "イギリス領インド洋地域",
+      "ko": "영국령 인도양 지역",
+      "nl": "Britse Gebieden in de Indische Oceaan",
+      "pt": "Território Britânico do Oceano Índico",
+      "pt-BR": "Território Britânico do Oceano Índico",
+      "tr": "Britanya Hint Okyanusu Toprakları",
+      "zh-CN": "英属印度洋领地"
+    }
+  },
+  {
+    "iso2": "IQ",
+    "iso3": "IRQ",
+    "name": "Iraq",
+    "neighbours": [
+      "IR",
+      "JO",
+      "KW",
+      "SA",
+      "SY",
+      "TR"
+    ],
+    "translations": {
+      "de": "Irak",
+      "en": "Iraq",
+      "es": "Irak",
+      "fa": "عراق",
+      "fr": "Irak",
+      "hr": "Irak",
+      "it": "Iraq",
+      "ja": "イラク",
+      "ko": "이라크",
+      "nl": "Irak",
+      "pt": "Iraque",
+      "pt-BR": "Iraque",
+      "tr": "Irak",
+      "zh-CN": "伊拉克"
+    }
+  },
+  {
+    "iso2": "IR",
+    "iso3": "IRN",
+    "name": "Iran",
+    "neighbours": [
+      "AF",
+      "AM",
+      "AZ",
+      "IQ",
+      "PK",
+      "TM",
+      "TR"
+    ],
+    "translations": {
+      "de": "Iran",
+      "en": "Iran",
+      "es": "Iran",
+      "fa": "ایران",
+      "fr": "Iran",
+      "hr": "Iran",
+      "it": null,
+      "ja": "イラン・イスラム共和国",
+      "ko": "이란",
+      "nl": "Iran",
+      "pt": "Irão",
+      "pt-BR": "Irã",
+      "tr": "İran",
+      "zh-CN": "伊朗"
+    }
+  },
+  {
+    "iso2": "IS",
+    "iso3": "ISL",
+    "name": "Iceland",
+    "neighbours": [],
+    "translations": {
+      "de": "Island",
+      "en": "Iceland",
+      "es": "Islandia",
+      "fa": "ایسلند",
+      "fr": "Islande",
+      "hr": "Island",
+      "it": "Islanda",
+      "ja": "アイスランド",
+      "ko": "아이슬란드",
+      "nl": "IJsland",
+      "pt": "Islândia",
+      "pt-BR": "Islândia",
+      "tr": "İzlanda",
+      "zh-CN": "冰岛"
+    }
+  },
+  {
+    "iso2": "IT",
+    "iso3": "ITA",
+    "name": "Italy",
+    "neighbours": [
+      "AT",
+      "CH",
+      "FR",
+      "SI",
+      "SM",
+      "VA"
+    ],
+    "translations": {
+      "de": "Italien",
+      "en": "Italy",
+      "es": "Italia",
+      "fa": "ایتالیا",
+      "fr": "Italie",
+      "hr": "Italija",
+      "it": "Italia",
+      "ja": "イタリア",
+      "ko": "이탈리아",
+      "nl": "Italië",
+      "pt": "Itália",
+      "pt-BR": "Itália",
+      "tr": "İtalya",
+      "zh-CN": "意大利"
+    }
+  },
+  {
+    "iso2": "JE",
+    "iso3": "JEY",
+    "name": "Jersey",
+    "neighbours": [],
+    "translations": {
+      "de": "Jersey",
+      "en": "Jersey",
+      "es": "Jersey",
+      "fa": "جرزی",
+      "fr": "Jersey",
+      "hr": "Jersey",
+      "it": "Isola di Jersey",
+      "ja": "ジャージー",
+      "ko": "저지 섬",
+      "nl": "Jersey",
+      "pt": "Jersey",
+      "pt-BR": "Jersey",
+      "tr": "Jersey",
+      "zh-CN": "泽西岛"
+    }
+  },
+  {
+    "iso2": "JM",
+    "iso3": "JAM",
+    "name": "Jamaica",
+    "neighbours": [],
+    "translations": {
+      "de": "Jamaika",
+      "en": "Jamaica",
+      "es": "Jamaica",
+      "fa": "جامائیکا",
+      "fr": "Jamaïque",
+      "hr": "Jamajka",
+      "it": "Giamaica",
+      "ja": "ジャマイカ",
+      "ko": "자메이카",
+      "nl": "Jamaica",
+      "pt": "Jamaica",
+      "pt-BR": "Jamaica",
+      "tr": "Jamaika",
+      "zh-CN": "牙买加"
+    }
+  },
+  {
+    "iso2": "JO",
+    "iso3": "JOR",
+    "name": "Jordan",
+    "neighbours": [
+      "IL",
+      "IQ",
+      "PS",
+      "SA",
+      "SY"
+    ],
+    "translations": {
+      "de": "Jordanien",
+      "en": "Jordan",
+      "es": "Jordania",
+      "fa": "اردن",
+      "fr": "Jordanie",
+      "hr": "Jordan",
+      "it": "Giordania",
+      "ja": "ヨルダン",
+      "ko": "요르단",
+      "nl": "Jordanië",
+      "pt": "Jordânia",
+      "pt-BR": "Jordânia",
+      "tr": "Ürdün",
+      "zh-CN": "约旦"
+    }
+  },
+  {
+    "iso2": "JP",
+    "iso3": "JPN",
+    "name": "Japan",
+    "neighbours": [],
+    "translations": {
+      "de": "Japan",
+      "en": "Japan",
+      "es": "Japón",
+      "fa": "ژاپن",
+      "fr": "Japon",
+      "hr": "Japan",
+      "it": "Giappone",
+      "ja": "日本",
+      "ko": "일본",
+      "nl": "Japan",
+      "pt": "Japão",
+      "pt-BR": "Japão",
+      "tr": "Japonya",
+      "zh-CN": "日本"
+    }
+  },
+  {
+    "iso2": "KE",
+    "iso3": "KEN",
+    "name": "Kenya",
+    "neighbours": [
+      "ET",
+      "SO",
+      "SS",
+      "TZ",
+      "UG"
+    ],
+    "translations": {
+      "de": "Kenia",
+      "en": "Kenya",
+      "es": "Kenia",
+      "fa": "کنیا",
+      "fr": "Kenya",
+      "hr": "Kenija",
+      "it": "Kenya",
+      "ja": "ケニア",
+      "ko": "케냐",
+      "nl": "Kenia",
+      "pt": "Quénia",
+      "pt-BR": "Quênia",
+      "tr": "Kenya",
+      "zh-CN": "肯尼亚"
+    }
+  },
+  {
+    "iso2": "KG",
+    "iso3": "KGZ",
+    "name": "Kyrgyzstan",
+    "neighbours": [
+      "CN",
+      "KZ",
+      "TJ",
+      "UZ"
+    ],
+    "translations": {
+      "de": "Kirgisistan",
+      "en": "Kyrgyzstan",
+      "es": "Kirguizistán",
+      "fa": "قرقیزستان",
+      "fr": "Kirghizistan",
+      "hr": "Kirgistan",
+      "it": "Kirghizistan",
+      "ja": "キルギス",
+      "ko": "키르기스스탄",
+      "nl": "Kirgizië",
+      "pt": "Quirguizistão",
+      "pt-BR": "Quirguistão",
+      "tr": "Kırgızistan",
+      "zh-CN": "吉尔吉斯斯坦"
+    }
+  },
+  {
+    "iso2": "KH",
+    "iso3": "KHM",
+    "name": "Cambodia",
+    "neighbours": [
+      "LA",
+      "TH",
+      "VN"
+    ],
+    "translations": {
+      "de": "Kambodscha",
+      "en": "Cambodia",
+      "es": "Camboya",
+      "fa": "کامبوج",
+      "fr": "Cambodge",
+      "hr": "Kambodža",
+      "it": "Cambogia",
+      "ja": "カンボジア",
+      "ko": "캄보디아",
+      "nl": "Cambodja",
+      "pt": "Camboja",
+      "pt-BR": "Camboja",
+      "tr": "Kamboçya",
+      "zh-CN": "柬埔寨"
+    }
+  },
+  {
+    "iso2": "KI",
+    "iso3": "KIR",
+    "name": "Kiribati",
+    "neighbours": [],
+    "translations": {
+      "de": "Kiribati",
+      "en": "Kiribati",
+      "es": "Kiribati",
+      "fa": "کیریباتی",
+      "fr": "Kiribati",
+      "hr": "Kiribati",
+      "it": "Kiribati",
+      "ja": "キリバス",
+      "ko": "키리바시",
+      "nl": "Kiribati",
+      "pt": "Quiribáti",
+      "pt-BR": "Kiribati",
+      "tr": "Kiribati",
+      "zh-CN": "基里巴斯"
+    }
+  },
+  {
+    "iso2": "KM",
+    "iso3": "COM",
+    "name": "Comoros",
+    "neighbours": [],
+    "translations": {
+      "de": "Union der Komoren",
+      "en": "Comoros",
+      "es": "Comoras",
+      "fa": "کومور",
+      "fr": "Comores",
+      "hr": "Komori",
+      "it": "Comore",
+      "ja": "コモロ",
+      "ko": "코모로",
+      "nl": "Comoren",
+      "pt": "Comores",
+      "pt-BR": "Comores",
+      "tr": "Komorlar",
+      "zh-CN": "科摩罗"
+    }
+  },
+  {
+    "iso2": "KN",
+    "iso3": "KNA",
+    "name": "Saint Kitts And Nevis",
+    "neighbours": [],
+    "translations": {
+      "de": "St. Kitts und Nevis",
+      "en": "Saint Kitts and Nevis",
+      "es": "San Cristóbal y Nieves",
+      "fa": "سنت کیتس و نویس",
+      "fr": "Saint-Christophe-et-Niévès",
+      "hr": "Sveti Kristof i Nevis",
+      "it": "Saint Kitts e Nevis",
+      "ja": "セントクリストファー・ネイビス",
+      "ko": "세인트키츠 네비스",
+      "nl": "Saint Kitts en Nevis",
+      "pt": "São Cristóvão e Neves",
+      "pt-BR": "São Cristóvão e Neves",
+      "tr": "Saint Kitts ve Nevis",
+      "zh-CN": "圣基茨和尼维斯"
+    }
+  },
+  {
+    "iso2": "KP",
+    "iso3": "PRK",
+    "name": "North Korea",
+    "neighbours": [
+      "CN",
+      "KR",
+      "RU"
+    ],
+    "translations": {
+      "de": "Nordkorea",
+      "en": "North Korea",
+      "es": "Corea del Norte",
+      "fa": "کره شمالی",
+      "fr": "Corée du Nord",
+      "hr": "Sjeverna Koreja",
+      "it": "Corea del Nord",
+      "ja": "朝鮮民主主義人民共和国",
+      "ko": "조선민주주의인민공화국",
+      "nl": "Noord-Korea",
+      "pt": "Coreia do Norte",
+      "pt-BR": "Coreia do Norte",
+      "tr": "Kuzey Kore",
+      "zh-CN": "朝鲜"
+    }
+  },
+  {
+    "iso2": "KR",
+    "iso3": "KOR",
+    "name": "South Korea",
+    "neighbours": [
+      "KP"
+    ],
+    "translations": {
+      "de": "Südkorea",
+      "en": "South Korea",
+      "es": "Corea del Sur",
+      "fa": "کره جنوبی",
+      "fr": "Corée du Sud",
+      "hr": "Južna Koreja",
+      "it": "Corea del Sud",
+      "ja": "大韓民国",
+      "ko": "대한민국",
+      "nl": "Zuid-Korea",
+      "pt": "Coreia do Sul",
+      "pt-BR": "Coreia do Sul",
+      "tr": "Güney Kore",
+      "zh-CN": "韩国"
+    }
+  },
+  {
+    "iso2": "KW",
+    "iso3": "KWT",
+    "name": "Kuwait",
+    "neighbours": [
+      "IQ",
+      "SA"
+    ],
+    "translations": {
+      "de": "Kuwait",
+      "en": "Kuwait",
+      "es": "Kuwait",
+      "fa": "کویت",
+      "fr": "Koweït",
+      "hr": "Kuvajt",
+      "it": "Kuwait",
+      "ja": "クウェート",
+      "ko": "쿠웨이트",
+      "nl": "Koeweit",
+      "pt": "Kuwait",
+      "pt-BR": "Kuwait",
+      "tr": "Kuveyt",
+      "zh-CN": "科威特"
+    }
+  },
+  {
+    "iso2": "KY",
+    "iso3": "CYM",
+    "name": "Cayman Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Kaimaninseln",
+      "en": "Cayman Islands",
+      "es": "Islas Caimán",
+      "fa": "جزایر کیمن",
+      "fr": "Îles Caïmans",
+      "hr": "Kajmanski otoci",
+      "it": "Isole Cayman",
+      "ja": "ケイマン諸島",
+      "ko": "케이먼 제도",
+      "nl": "Caymaneilanden",
+      "pt": "Ilhas Caimão",
+      "pt-BR": "Ilhas Cayman",
+      "tr": "Cayman Adaları",
+      "zh-CN": "开曼群岛"
+    }
+  },
+  {
+    "iso2": "KZ",
+    "iso3": "KAZ",
+    "name": "Kazakhstan",
+    "neighbours": [
+      "CN",
+      "KG",
+      "RU",
+      "TM",
+      "UZ"
+    ],
+    "translations": {
+      "de": "Kasachstan",
+      "en": "Kazakhstan",
+      "es": "Kazajistán",
+      "fa": "قزاقستان",
+      "fr": "Kazakhstan",
+      "hr": "Kazahstan",
+      "it": "Kazakistan",
+      "ja": "カザフスタン",
+      "ko": "카자흐스탄",
+      "nl": "Kazachstan",
+      "pt": "Cazaquistão",
+      "pt-BR": "Cazaquistão",
+      "tr": "Kazakistan",
+      "zh-CN": "哈萨克斯坦"
+    }
+  },
+  {
+    "iso2": "LA",
+    "iso3": "LAO",
+    "name": "Laos",
+    "neighbours": [
+      "CN",
+      "KH",
+      "MM",
+      "TH",
+      "VN"
+    ],
+    "translations": {
+      "de": "Laos",
+      "en": "Laos",
+      "es": "Laos",
+      "fa": "لائوس",
+      "fr": "Laos",
+      "hr": "Laos",
+      "it": "Laos",
+      "ja": "ラオス人民民主共和国",
+      "ko": "라오스",
+      "nl": "Laos",
+      "pt": "Laos",
+      "pt-BR": "Laos",
+      "tr": "Laos",
+      "zh-CN": "老挝"
+    }
+  },
+  {
+    "iso2": "LB",
+    "iso3": "LBN",
+    "name": "Lebanon",
+    "neighbours": [
+      "IL",
+      "SY"
+    ],
+    "translations": {
+      "de": "Libanon",
+      "en": "Lebanon",
+      "es": "Líbano",
+      "fa": "لبنان",
+      "fr": "Liban",
+      "hr": "Libanon",
+      "it": "Libano",
+      "ja": "レバノン",
+      "ko": "레바논",
+      "nl": "Libanon",
+      "pt": "Líbano",
+      "pt-BR": "Líbano",
+      "tr": "Lübnan",
+      "zh-CN": "黎巴嫩"
+    }
+  },
+  {
+    "iso2": "LC",
+    "iso3": "LCA",
+    "name": "Saint Lucia",
+    "neighbours": [],
+    "translations": {
+      "de": "Saint Lucia",
+      "en": "Saint Lucia",
+      "es": "Santa Lucía",
+      "fa": "سنت لوسیا",
+      "fr": "Sainte-Lucie",
+      "hr": "Sveta Lucija",
+      "it": "Santa Lucia",
+      "ja": "セントルシア",
+      "ko": "세인트루시아",
+      "nl": "Saint Lucia",
+      "pt": "Santa Lúcia",
+      "pt-BR": "Santa Lúcia",
+      "tr": "Saint Lucia",
+      "zh-CN": "圣卢西亚"
+    }
+  },
+  {
+    "iso2": "LI",
+    "iso3": "LIE",
+    "name": "Liechtenstein",
+    "neighbours": [
+      "AT",
+      "CH"
+    ],
+    "translations": {
+      "de": "Liechtenstein",
+      "en": "Liechtenstein",
+      "es": "Liechtenstein",
+      "fa": "لیختن‌اشتاین",
+      "fr": "Liechtenstein",
+      "hr": "Lihtenštajn",
+      "it": "Liechtenstein",
+      "ja": "リヒテンシュタイン",
+      "ko": "리히텐슈타인",
+      "nl": "Liechtenstein",
+      "pt": "Listenstaine",
+      "pt-BR": "Liechtenstein",
+      "tr": "Lihtenştayn",
+      "zh-CN": "列支敦士登"
+    }
+  },
+  {
+    "iso2": "LK",
+    "iso3": "LKA",
+    "name": "Sri Lanka",
+    "neighbours": [],
+    "translations": {
+      "de": "Sri Lanka",
+      "en": "Sri Lanka",
+      "es": "Sri Lanka",
+      "fa": "سری‌لانکا",
+      "fr": "Sri Lanka",
+      "hr": "Šri Lanka",
+      "it": "Sri Lanka",
+      "ja": "スリランカ",
+      "ko": "스리랑카",
+      "nl": "Sri Lanka",
+      "pt": "Sri Lanka",
+      "pt-BR": "Sri Lanka",
+      "tr": "Sri Lanka",
+      "zh-CN": "斯里兰卡"
+    }
+  },
+  {
+    "iso2": "LR",
+    "iso3": "LBR",
+    "name": "Liberia",
+    "neighbours": [
+      "CI",
+      "GN",
+      "SL"
+    ],
+    "translations": {
+      "de": "Liberia",
+      "en": "Liberia",
+      "es": "Liberia",
+      "fa": "لیبریا",
+      "fr": "Liberia",
+      "hr": "Liberija",
+      "it": "Liberia",
+      "ja": "リベリア",
+      "ko": "라이베리아",
+      "nl": "Liberia",
+      "pt": "Libéria",
+      "pt-BR": "Libéria",
+      "tr": "Liberya",
+      "zh-CN": "利比里亚"
+    }
+  },
+  {
+    "iso2": "LS",
+    "iso3": "LSO",
+    "name": "Lesotho",
+    "neighbours": [
+      "ZA"
+    ],
+    "translations": {
+      "de": "Lesotho",
+      "en": "Lesotho",
+      "es": "Lesotho",
+      "fa": "لسوتو",
+      "fr": "Lesotho",
+      "hr": "Lesoto",
+      "it": "Lesotho",
+      "ja": "レソト",
+      "ko": "레소토",
+      "nl": "Lesotho",
+      "pt": "Lesoto",
+      "pt-BR": "Lesoto",
+      "tr": "Lesotho",
+      "zh-CN": "莱索托"
+    }
+  },
+  {
+    "iso2": "LT",
+    "iso3": "LTU",
+    "name": "Lithuania",
+    "neighbours": [
+      "BY",
+      "LV",
+      "PL",
+      "RU"
+    ],
+    "translations": {
+      "de": "Litauen",
+      "en": "Lithuania",
+      "es": "Lituania",
+      "fa": "لیتوانی",
+      "fr": "Lituanie",
+      "hr": "Litva",
+      "it": "Lituania",
+      "ja": "リトアニア",
+      "ko": "리투아니아",
+      "nl": "Litouwen",
+      "pt": "Lituânia",
+      "pt-BR": "Lituânia",
+      "tr": "Litvanya",
+      "zh-CN": "立陶宛"
+    }
+  },
+  {
+    "iso2": "LU",
+    "iso3": "LUX",
+    "name": "Luxembourg",
+    "neighbours": [
+      "BE",
+      "DE",
+      "FR"
+    ],
+    "translations": {
+      "de": "Luxemburg",
+      "en": "Luxembourg",
+      "es": "Luxemburgo",
+      "fa": "لوکزامبورگ",
+      "fr": "Luxembourg",
+      "hr": "Luksemburg",
+      "it": "Lussemburgo",
+      "ja": "ルクセンブルク",
+      "ko": "룩셈부르크",
+      "nl": "Luxemburg",
+      "pt": "Luxemburgo",
+      "pt-BR": "Luxemburgo",
+      "tr": "Lüksemburg",
+      "zh-CN": "卢森堡"
+    }
+  },
+  {
+    "iso2": "LV",
+    "iso3": "LVA",
+    "name": "Latvia",
+    "neighbours": [
+      "BY",
+      "EE",
+      "LT",
+      "RU"
+    ],
+    "translations": {
+      "de": "Lettland",
+      "en": "Latvia",
+      "es": "Letonia",
+      "fa": "لتونی",
+      "fr": "Lettonie",
+      "hr": "Latvija",
+      "it": "Lettonia",
+      "ja": "ラトビア",
+      "ko": "라트비아",
+      "nl": "Letland",
+      "pt": "Letónia",
+      "pt-BR": "Letônia",
+      "tr": "Letonya",
+      "zh-CN": "拉脱维亚"
+    }
+  },
+  {
+    "iso2": "LY",
+    "iso3": "LBY",
+    "name": "Libya",
+    "neighbours": [
+      "DZ",
+      "EG",
+      "NE",
+      "SD",
+      "TD",
+      "TN"
+    ],
+    "translations": {
+      "de": "Libyen",
+      "en": "Libya",
+      "es": "Libia",
+      "fa": "لیبی",
+      "fr": "Libye",
+      "hr": "Libija",
+      "it": "Libia",
+      "ja": "リビア",
+      "ko": "리비아",
+      "nl": "Libië",
+      "pt": "Líbia",
+      "pt-BR": "Líbia",
+      "tr": "Libya",
+      "zh-CN": "利比亚"
+    }
+  },
+  {
+    "iso2": "MA",
+    "iso3": "MAR",
+    "name": "Morocco",
+    "neighbours": [
+      "DZ",
+      "EH",
+      "ES"
+    ],
+    "translations": {
+      "de": "Marokko",
+      "en": "Morocco",
+      "es": "Marruecos",
+      "fa": "مراکش",
+      "fr": "Maroc",
+      "hr": "Maroko",
+      "it": "Marocco",
+      "ja": "モロッコ",
+      "ko": "모로코",
+      "nl": "Marokko",
+      "pt": "Marrocos",
+      "pt-BR": "Marrocos",
+      "tr": "Fas",
+      "zh-CN": "摩洛哥"
+    }
+  },
+  {
+    "iso2": "MC",
+    "iso3": "MCO",
+    "name": "Monaco",
+    "neighbours": [
+      "FR"
+    ],
+    "translations": {
+      "de": "Monaco",
+      "en": "Monaco",
+      "es": "Mónaco",
+      "fa": "موناکو",
+      "fr": "Monaco",
+      "hr": "Monako",
+      "it": "Principato di Monaco",
+      "ja": "モナコ",
+      "ko": "모나코",
+      "nl": "Monaco",
+      "pt": "Mónaco",
+      "pt-BR": "Mônaco",
+      "tr": "Monako",
+      "zh-CN": "摩纳哥"
+    }
+  },
+  {
+    "iso2": "MD",
+    "iso3": "MDA",
+    "name": "Moldova",
+    "neighbours": [
+      "RO",
+      "UA"
+    ],
+    "translations": {
+      "de": "Moldawie",
+      "en": "Moldova",
+      "es": "Moldavia",
+      "fa": "مولداوی",
+      "fr": "Moldavie",
+      "hr": "Moldova",
+      "it": "Moldavia",
+      "ja": "モルドバ共和国",
+      "ko": "몰도바",
+      "nl": "Moldavië",
+      "pt": "Moldávia",
+      "pt-BR": "Moldávia",
+      "tr": "Moldova",
+      "zh-CN": "摩尔多瓦"
+    }
+  },
+  {
+    "iso2": "ME",
+    "iso3": "MNE",
+    "name": "Montenegro",
+    "neighbours": [
+      "AL",
+      "BA",
+      "HR",
+      "RS",
+      "XK"
+    ],
+    "translations": {
+      "de": "Montenegro",
+      "en": "Montenegro",
+      "es": "Montenegro",
+      "fa": "مونته‌نگرو",
+      "fr": "Monténégro",
+      "hr": "Crna Gora",
+      "it": "Montenegro",
+      "ja": "モンテネグロ",
+      "ko": "몬테네그로",
+      "nl": "Montenegro",
+      "pt": "Montenegro",
+      "pt-BR": "Montenegro",
+      "tr": "Karadağ",
+      "zh-CN": "黑山"
+    }
+  },
+  {
+    "iso2": "MF",
+    "iso3": "MAF",
+    "name": "Saint-Martin (French part)",
+    "neighbours": [
+      "SX"
+    ],
+    "translations": {
+      "de": "Saint Martin",
+      "en": "Saint Martin",
+      "es": "Saint Martin",
+      "fa": "سنت مارتین",
+      "fr": "Saint-Martin",
+      "hr": "Sveti Martin",
+      "it": "Saint Martin",
+      "ja": "サン・マルタン（フランス領）",
+      "ko": "세인트마틴 섬",
+      "nl": "Saint-Martin",
+      "pt": "Ilha São Martinho",
+      "pt-BR": "Saint Martin",
+      "tr": "Saint-Martin",
+      "zh-CN": "法属圣马丁"
+    }
+  },
+  {
+    "iso2": "MG",
+    "iso3": "MDG",
+    "name": "Madagascar",
+    "neighbours": [],
+    "translations": {
+      "de": "Madagaskar",
+      "en": "Madagascar",
+      "es": "Madagascar",
+      "fa": "ماداگاسکار",
+      "fr": "Madagascar",
+      "hr": "Madagaskar",
+      "it": "Madagascar",
+      "ja": "マダガスカル",
+      "ko": "마다가스카르",
+      "nl": "Madagaskar",
+      "pt": "Madagáscar",
+      "pt-BR": "Madagascar",
+      "tr": "Madagaskar",
+      "zh-CN": "马达加斯加"
+    }
+  },
+  {
+    "iso2": "MH",
+    "iso3": "MHL",
+    "name": "Marshall Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Marshallinseln",
+      "en": "Marshall Islands",
+      "es": "Islas Marshall",
+      "fa": "جزایر مارشال",
+      "fr": "Îles Marshall",
+      "hr": "Maršalovi Otoci",
+      "it": "Isole Marshall",
+      "ja": "マーシャル諸島",
+      "ko": "마셜 제도",
+      "nl": "Marshalleilanden",
+      "pt": "Ilhas Marshall",
+      "pt-BR": "Ilhas Marshall",
+      "tr": "Marshall Adaları",
+      "zh-CN": "马绍尔群岛"
+    }
+  },
+  {
+    "iso2": "MK",
+    "iso3": "MKD",
+    "name": "North Macedonia",
+    "neighbours": [
+      "AL",
+      "BG",
+      "GR",
+      "RS",
+      "XK"
+    ],
+    "translations": {
+      "de": "Nordmazedonien",
+      "en": "North Macedonia",
+      "es": "Macedonia del Norte",
+      "fa": "",
+      "fr": "Macédoine du Nord",
+      "hr": "Sjeverna Makedonija",
+      "it": "Macedonia del Nord",
+      "ja": "北マケドニア",
+      "ko": "북마케도니아",
+      "nl": "Noord-Macedonië",
+      "pt": "Macedónia do Norte",
+      "pt-BR": "Macedônia do Norte",
+      "tr": "Kuzey Makedonya",
+      "zh-CN": "北马其顿"
+    }
+  },
+  {
+    "iso2": "ML",
+    "iso3": "MLI",
+    "name": "Mali",
+    "neighbours": [
+      "BF",
+      "CI",
+      "DZ",
+      "GN",
+      "MR",
+      "NE",
+      "SN"
+    ],
+    "translations": {
+      "de": "Mali",
+      "en": "Mali",
+      "es": "Mali",
+      "fa": "مالی",
+      "fr": "Mali",
+      "hr": "Mali",
+      "it": "Mali",
+      "ja": "マリ",
+      "ko": "말리",
+      "nl": "Mali",
+      "pt": "Mali",
+      "pt-BR": "Mali",
+      "tr": "Mali",
+      "zh-CN": "马里"
+    }
+  },
+  {
+    "iso2": "MM",
+    "iso3": "MMR",
+    "name": "Myanmar",
+    "neighbours": [
+      "BD",
+      "CN",
+      "IN",
+      "LA",
+      "TH"
+    ],
+    "translations": {
+      "de": "Myanmar",
+      "en": "Myanmar",
+      "es": "Myanmar",
+      "fa": "میانمار",
+      "fr": "Myanmar",
+      "hr": "Mijanmar",
+      "it": "Birmania",
+      "ja": "ミャンマー",
+      "ko": "미얀마",
+      "nl": "Myanmar",
+      "pt": "Myanmar",
+      "pt-BR": "Myanmar",
+      "tr": "Myanmar",
+      "zh-CN": "缅甸"
+    }
+  },
+  {
+    "iso2": "MN",
+    "iso3": "MNG",
+    "name": "Mongolia",
+    "neighbours": [
+      "CN",
+      "RU"
+    ],
+    "translations": {
+      "de": "Mongolei",
+      "en": "Mongolia",
+      "es": "Mongolia",
+      "fa": "مغولستان",
+      "fr": "Mongolie",
+      "hr": "Mongolija",
+      "it": "Mongolia",
+      "ja": "モンゴル",
+      "ko": "몽골",
+      "nl": "Mongolië",
+      "pt": "Mongólia",
+      "pt-BR": "Mongólia",
+      "tr": "Moğolistan",
+      "zh-CN": "蒙古"
+    }
+  },
+  {
+    "iso2": "MO",
+    "iso3": "MAC",
+    "name": "Macau S.A.R.",
+    "neighbours": [],
+    "translations": {
+      "de": "Macao",
+      "en": "Macau",
+      "es": "Macao",
+      "fa": "مکائو",
+      "fr": "Macao",
+      "hr": "Makao",
+      "it": "Macao",
+      "ja": "マカオ",
+      "ko": "마카오",
+      "nl": "Macao",
+      "pt": "Macau",
+      "pt-BR": "Macau",
+      "tr": "Makao",
+      "zh-CN": "中国澳门"
+    }
+  },
+  {
+    "iso2": "MP",
+    "iso3": "MNP",
+    "name": "Northern Mariana Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Nördliche Marianen",
+      "en": "Northern Mariana Islands",
+      "es": "Islas Marianas del Norte",
+      "fa": "جزایر ماریانای شمالی",
+      "fr": "Îles Mariannes du Nord",
+      "hr": "Sjevernomarijanski otoci",
+      "it": "Isole Marianne Settentrionali",
+      "ja": "北マリアナ諸島",
+      "ko": "북마리아나 제도",
+      "nl": "Noordelijke Marianeneilanden",
+      "pt": "Ilhas Marianas",
+      "pt-BR": "Ilhas Marianas",
+      "tr": "Kuzey Mariana Adaları",
+      "zh-CN": "北马里亚纳群岛"
+    }
+  },
+  {
+    "iso2": "MQ",
+    "iso3": "MTQ",
+    "name": "Martinique",
+    "neighbours": [],
+    "translations": {
+      "de": "Martinique",
+      "en": "Martinique",
+      "es": "Martinica",
+      "fa": "مارتینیک",
+      "fr": "Martinique",
+      "hr": "Martinique",
+      "it": "Martinica",
+      "ja": "マルティニーク",
+      "ko": "마르티니크",
+      "nl": "Martinique",
+      "pt": "Martinica",
+      "pt-BR": "Martinica",
+      "tr": "Martinik",
+      "zh-CN": "马提尼克岛"
+    }
+  },
+  {
+    "iso2": "MR",
+    "iso3": "MRT",
+    "name": "Mauritania",
+    "neighbours": [
+      "DZ",
+      "EH",
+      "ML",
+      "SN"
+    ],
+    "translations": {
+      "de": "Mauretanien",
+      "en": "Mauritania",
+      "es": "Mauritania",
+      "fa": "موریتانی",
+      "fr": "Mauritanie",
+      "hr": "Mauritanija",
+      "it": "Mauritania",
+      "ja": "モーリタニア",
+      "ko": "모리타니",
+      "nl": "Mauritanië",
+      "pt": "Mauritânia",
+      "pt-BR": "Mauritânia",
+      "tr": "Moritanya",
+      "zh-CN": "毛里塔尼亚"
+    }
+  },
+  {
+    "iso2": "MS",
+    "iso3": "MSR",
+    "name": "Montserrat",
+    "neighbours": [],
+    "translations": {
+      "de": "Montserrat",
+      "en": "Montserrat",
+      "es": "Montserrat",
+      "fa": "مونت‌سرات",
+      "fr": "Montserrat",
+      "hr": "Montserrat",
+      "it": "Montserrat",
+      "ja": "モントセラト",
+      "ko": "몬트세랫",
+      "nl": "Montserrat",
+      "pt": "Monserrate",
+      "pt-BR": "Montserrat",
+      "tr": "Montserrat",
+      "zh-CN": "蒙特塞拉特"
+    }
+  },
+  {
+    "iso2": "MT",
+    "iso3": "MLT",
+    "name": "Malta",
+    "neighbours": [],
+    "translations": {
+      "de": "Malta",
+      "en": "Malta",
+      "es": "Malta",
+      "fa": "مالت",
+      "fr": "Malte",
+      "hr": "Malta",
+      "it": "Malta",
+      "ja": "マルタ",
+      "ko": "몰타",
+      "nl": "Malta",
+      "pt": "Malta",
+      "pt-BR": "Malta",
+      "tr": "Malta",
+      "zh-CN": "马耳他"
+    }
+  },
+  {
+    "iso2": "MU",
+    "iso3": "MUS",
+    "name": "Mauritius",
+    "neighbours": [],
+    "translations": {
+      "de": "Mauritius",
+      "en": "Mauritius",
+      "es": "Mauricio",
+      "fa": "موریس",
+      "fr": "Île Maurice",
+      "hr": "Mauricijus",
+      "it": "Mauritius",
+      "ja": "モーリシャス",
+      "ko": "모리셔스",
+      "nl": "Mauritius",
+      "pt": "Maurícia",
+      "pt-BR": "Maurício",
+      "tr": "Mauritius",
+      "zh-CN": "毛里求斯"
+    }
+  },
+  {
+    "iso2": "MV",
+    "iso3": "MDV",
+    "name": "Maldives",
+    "neighbours": [],
+    "translations": {
+      "de": "Malediven",
+      "en": "Maldives",
+      "es": "Maldivas",
+      "fa": "مالدیو",
+      "fr": "Maldives",
+      "hr": "Maldivi",
+      "it": "Maldive",
+      "ja": "モルディブ",
+      "ko": "몰디브",
+      "nl": "Maldiven",
+      "pt": "Maldivas",
+      "pt-BR": "Maldivas",
+      "tr": "Maldivler",
+      "zh-CN": "马尔代夫"
+    }
+  },
+  {
+    "iso2": "MW",
+    "iso3": "MWI",
+    "name": "Malawi",
+    "neighbours": [
+      "MZ",
+      "TZ",
+      "ZM"
+    ],
+    "translations": {
+      "de": "Malawi",
+      "en": "Malawi",
+      "es": "Malawi",
+      "fa": "مالاوی",
+      "fr": "Malawi",
+      "hr": "Malavi",
+      "it": "Malawi",
+      "ja": "マラウイ",
+      "ko": "말라위",
+      "nl": "Malawi",
+      "pt": "Malávi",
+      "pt-BR": "Malawi",
+      "tr": "Malavi",
+      "zh-CN": "马拉维"
+    }
+  },
+  {
+    "iso2": "MX",
+    "iso3": "MEX",
+    "name": "Mexico",
+    "neighbours": [
+      "BZ",
+      "GT",
+      "US"
+    ],
+    "translations": {
+      "de": "Mexiko",
+      "en": "Mexico",
+      "es": "México",
+      "fa": "مکزیک",
+      "fr": "Mexique",
+      "hr": "Meksiko",
+      "it": "Messico",
+      "ja": "メキシコ",
+      "ko": "멕시코",
+      "nl": "Mexico",
+      "pt": "México",
+      "pt-BR": "México",
+      "tr": "Meksika",
+      "zh-CN": "墨西哥"
+    }
+  },
+  {
+    "iso2": "MY",
+    "iso3": "MYS",
+    "name": "Malaysia",
+    "neighbours": [
+      "BN",
+      "ID",
+      "TH"
+    ],
+    "translations": {
+      "de": "Malaysia",
+      "en": "Malaysia",
+      "es": "Malasia",
+      "fa": "مالزی",
+      "fr": "Malaisie",
+      "hr": "Malezija",
+      "it": "Malesia",
+      "ja": "マレーシア",
+      "ko": "말레이시아",
+      "nl": "Maleisië",
+      "pt": "Malásia",
+      "pt-BR": "Malásia",
+      "tr": "Malezya",
+      "zh-CN": "马来西亚"
+    }
+  },
+  {
+    "iso2": "MZ",
+    "iso3": "MOZ",
+    "name": "Mozambique",
+    "neighbours": [
+      "MW",
+      "SZ",
+      "TZ",
+      "ZA",
+      "ZM",
+      "ZW"
+    ],
+    "translations": {
+      "de": "Mosambik",
+      "en": "Mozambique",
+      "es": "Mozambique",
+      "fa": "موزامبیک",
+      "fr": "Mozambique",
+      "hr": "Mozambik",
+      "it": "Mozambico",
+      "ja": "モザンビーク",
+      "ko": "모잠비크",
+      "nl": "Mozambique",
+      "pt": "Moçambique",
+      "pt-BR": "Moçambique",
+      "tr": "Mozambik",
+      "zh-CN": "莫桑比克"
+    }
+  },
+  {
+    "iso2": "NA",
+    "iso3": "NAM",
+    "name": "Namibia",
+    "neighbours": [
+      "AO",
+      "BW",
+      "ZA",
+      "ZM"
+    ],
+    "translations": {
+      "de": "Namibia",
+      "en": "Namibia",
+      "es": "Namibia",
+      "fa": "نامیبیا",
+      "fr": "Namibie",
+      "hr": "Namibija",
+      "it": "Namibia",
+      "ja": "ナミビア",
+      "ko": "나미비아",
+      "nl": "Namibië",
+      "pt": "Namíbia",
+      "pt-BR": "Namíbia",
+      "tr": "Namibya",
+      "zh-CN": "纳米比亚"
+    }
+  },
+  {
+    "iso2": "NC",
+    "iso3": "NCL",
+    "name": "New Caledonia",
+    "neighbours": [],
+    "translations": {
+      "de": "Neukaledonien",
+      "en": "New Caledonia",
+      "es": "Nueva Caledonia",
+      "fa": "کالدونیای جدید",
+      "fr": "Nouvelle-Calédonie",
+      "hr": "Nova Kaledonija",
+      "it": "Nuova Caledonia",
+      "ja": "ニューカレドニア",
+      "ko": "누벨칼레도니",
+      "nl": "Nieuw-Caledonië",
+      "pt": "Nova Caledónia",
+      "pt-BR": "Nova Caledônia",
+      "tr": "Yeni Kaledonya",
+      "zh-CN": "新喀里多尼亚"
+    }
+  },
+  {
+    "iso2": "NE",
+    "iso3": "NER",
+    "name": "Niger",
+    "neighbours": [
+      "BF",
+      "BJ",
+      "DZ",
+      "LY",
+      "ML",
+      "NG",
+      "TD"
+    ],
+    "translations": {
+      "de": "Niger",
+      "en": "Niger",
+      "es": "Níger",
+      "fa": "نیجر",
+      "fr": "Niger",
+      "hr": "Niger",
+      "it": "Niger",
+      "ja": "ニジェール",
+      "ko": "니제르",
+      "nl": "Niger",
+      "pt": "Níger",
+      "pt-BR": "Níger",
+      "tr": "Nijer",
+      "zh-CN": "尼日尔"
+    }
+  },
+  {
+    "iso2": "NF",
+    "iso3": "NFK",
+    "name": "Norfolk Island",
+    "neighbours": [],
+    "translations": {
+      "de": "Norfolkinsel",
+      "en": "Norfolk Island",
+      "es": "Isla de Norfolk",
+      "fa": "جزیره نورفک",
+      "fr": "Île de Norfolk",
+      "hr": "Otok Norfolk",
+      "it": "Isola Norfolk",
+      "ja": "ノーフォーク島",
+      "ko": "노퍽 섬",
+      "nl": "Norfolkeiland",
+      "pt": "Ilha Norfolk",
+      "pt-BR": "Ilha Norfolk",
+      "tr": "Norfolk Adası",
+      "zh-CN": "诺福克岛"
+    }
+  },
+  {
+    "iso2": "NG",
+    "iso3": "NGA",
+    "name": "Nigeria",
+    "neighbours": [
+      "BJ",
+      "CM",
+      "NE",
+      "TD"
+    ],
+    "translations": {
+      "de": "Nigeria",
+      "en": "Nigeria",
+      "es": "Nigeria",
+      "fa": "نیجریه",
+      "fr": "Nigéria",
+      "hr": "Nigerija",
+      "it": "Nigeria",
+      "ja": "ナイジェリア",
+      "ko": "나이지리아",
+      "nl": "Nigeria",
+      "pt": "Nigéria",
+      "pt-BR": "Nigéria",
+      "tr": "Nijerya",
+      "zh-CN": "尼日利亚"
+    }
+  },
+  {
+    "iso2": "NI",
+    "iso3": "NIC",
+    "name": "Nicaragua",
+    "neighbours": [
+      "CR",
+      "HN"
+    ],
+    "translations": {
+      "de": "Nicaragua",
+      "en": "Nicaragua",
+      "es": "Nicaragua",
+      "fa": "نیکاراگوئه",
+      "fr": "Nicaragua",
+      "hr": "Nikaragva",
+      "it": "Nicaragua",
+      "ja": "ニカラグア",
+      "ko": "니카라과",
+      "nl": "Nicaragua",
+      "pt": "Nicarágua",
+      "pt-BR": "Nicarágua",
+      "tr": "Nikaragua",
+      "zh-CN": "尼加拉瓜"
+    }
+  },
+  {
+    "iso2": "NL",
+    "iso3": "NLD",
+    "name": "Netherlands",
+    "neighbours": [
+      "BE",
+      "DE"
+    ],
+    "translations": {
+      "de": "Niederlande",
+      "en": "Netherlands",
+      "es": "Países Bajos",
+      "fa": "پادشاهی هلند",
+      "fr": "Pays-Bas",
+      "hr": "Nizozemska",
+      "it": "Paesi Bassi",
+      "ja": "オランダ",
+      "ko": "네덜란드 ",
+      "nl": "Nederland",
+      "pt": "Países Baixos",
+      "pt-BR": "Holanda",
+      "tr": "Hollanda",
+      "zh-CN": "荷兰"
+    }
+  },
+  {
+    "iso2": "NO",
+    "iso3": "NOR",
+    "name": "Norway",
+    "neighbours": [
+      "FI",
+      "RU",
+      "SE"
+    ],
+    "translations": {
+      "de": "Norwegen",
+      "en": "Norway",
+      "es": "Noruega",
+      "fa": "نروژ",
+      "fr": "Norvège",
+      "hr": "Norveška",
+      "it": "Norvegia",
+      "ja": "ノルウェー",
+      "ko": "노르웨이",
+      "nl": "Noorwegen",
+      "pt": "Noruega",
+      "pt-BR": "Noruega",
+      "tr": "Norveç",
+      "zh-CN": "挪威"
+    }
+  },
+  {
+    "iso2": "NP",
+    "iso3": "NPL",
+    "name": "Nepal",
+    "neighbours": [
+      "CN",
+      "IN"
+    ],
+    "translations": {
+      "de": "Népal",
+      "en": "Nepal",
+      "es": "Nepal",
+      "fa": "نپال",
+      "fr": "Népal",
+      "hr": "Nepal",
+      "it": "Nepal",
+      "ja": "ネパール",
+      "ko": "네팔",
+      "nl": "Nepal",
+      "pt": "Nepal",
+      "pt-BR": "Nepal",
+      "tr": "Nepal",
+      "zh-CN": "尼泊尔"
+    }
+  },
+  {
+    "iso2": "NR",
+    "iso3": "NRU",
+    "name": "Nauru",
+    "neighbours": [],
+    "translations": {
+      "de": "Nauru",
+      "en": "Nauru",
+      "es": "Nauru",
+      "fa": "نائورو",
+      "fr": "Nauru",
+      "hr": "Nauru",
+      "it": "Nauru",
+      "ja": "ナウル",
+      "ko": "나우루",
+      "nl": "Nauru",
+      "pt": "Nauru",
+      "pt-BR": "Nauru",
+      "tr": "Nauru",
+      "zh-CN": "瑙鲁"
+    }
+  },
+  {
+    "iso2": "NU",
+    "iso3": "NIU",
+    "name": "Niue",
+    "neighbours": [],
+    "translations": {
+      "de": "Niue",
+      "en": "Niue",
+      "es": "Niue",
+      "fa": "نیووی",
+      "fr": "Niue",
+      "hr": "Niue",
+      "it": "Niue",
+      "ja": "ニウエ",
+      "ko": "니우에",
+      "nl": "Niue",
+      "pt": "Niue",
+      "pt-BR": "Niue",
+      "tr": "Niue",
+      "zh-CN": "纽埃"
+    }
+  },
+  {
+    "iso2": "NZ",
+    "iso3": "NZL",
+    "name": "New Zealand",
+    "neighbours": [],
+    "translations": {
+      "de": "Neuseeland",
+      "en": "New Zealand",
+      "es": "Nueva Zelanda",
+      "fa": "نیوزیلند",
+      "fr": "Nouvelle-Zélande",
+      "hr": "Novi Zeland",
+      "it": "Nuova Zelanda",
+      "ja": "ニュージーランド",
+      "ko": "뉴질랜드",
+      "nl": "Nieuw-Zeeland",
+      "pt": "Nova Zelândia",
+      "pt-BR": "Nova Zelândia",
+      "tr": "Yeni Zelanda",
+      "zh-CN": "新西兰"
+    }
+  },
+  {
+    "iso2": "OM",
+    "iso3": "OMN",
+    "name": "Oman",
+    "neighbours": [
+      "AE",
+      "SA",
+      "YE"
+    ],
+    "translations": {
+      "de": "Oman",
+      "en": "Oman",
+      "es": "Omán",
+      "fa": "عمان",
+      "fr": "Oman",
+      "hr": "Oman",
+      "it": "oman",
+      "ja": "オマーン",
+      "ko": "오만",
+      "nl": "Oman",
+      "pt": "Omã",
+      "pt-BR": "Omã",
+      "tr": "Umman",
+      "zh-CN": "阿曼"
+    }
+  },
+  {
+    "iso2": "PA",
+    "iso3": "PAN",
+    "name": "Panama",
+    "neighbours": [
+      "CO",
+      "CR"
+    ],
+    "translations": {
+      "de": "Panama",
+      "en": "Panama",
+      "es": "Panamá",
+      "fa": "پاناما",
+      "fr": "Panama",
+      "hr": "Panama",
+      "it": "Panama",
+      "ja": "パナマ",
+      "ko": "파나마",
+      "nl": "Panama",
+      "pt": "Panamá",
+      "pt-BR": "Panamá",
+      "tr": "Panama",
+      "zh-CN": "巴拿马"
+    }
+  },
+  {
+    "iso2": "PE",
+    "iso3": "PER",
+    "name": "Peru",
+    "neighbours": [
+      "BO",
+      "BR",
+      "CL",
+      "CO",
+      "EC"
+    ],
+    "translations": {
+      "de": "Peru",
+      "en": "Peru",
+      "es": "Perú",
+      "fa": "پرو",
+      "fr": "Pérou",
+      "hr": "Peru",
+      "it": "Perù",
+      "ja": "ペルー",
+      "ko": "페루",
+      "nl": "Peru",
+      "pt": "Peru",
+      "pt-BR": "Peru",
+      "tr": "Peru",
+      "zh-CN": "秘鲁"
+    }
+  },
+  {
+    "iso2": "PF",
+    "iso3": "PYF",
+    "name": "French Polynesia",
+    "neighbours": [],
+    "translations": {
+      "de": "Französisch-Polynesien",
+      "en": "French Polynesia",
+      "es": "Polinesia Francesa",
+      "fa": "پلی‌نزی فرانسه",
+      "fr": "Polynésie française",
+      "hr": "Francuska Polinezija",
+      "it": "Polinesia Francese",
+      "ja": "フランス領ポリネシア",
+      "ko": "프랑스령 폴리네시아",
+      "nl": "Frans-Polynesië",
+      "pt": "Polinésia Francesa",
+      "pt-BR": "Polinésia Francesa",
+      "tr": "Fransız Polinezyası",
+      "zh-CN": "法属波利尼西亚"
+    }
+  },
+  {
+    "iso2": "PG",
+    "iso3": "PNG",
+    "name": "Papua New Guinea",
+    "neighbours": [
+      "ID"
+    ],
+    "translations": {
+      "de": "Papua-Neuguinea",
+      "en": "Papua New Guinea",
+      "es": "Papúa Nueva Guinea",
+      "fa": "پاپوآ گینه نو",
+      "fr": "Papouasie-Nouvelle-Guinée",
+      "hr": "Papua Nova Gvineja",
+      "it": "Papua Nuova Guinea",
+      "ja": "パプアニューギニア",
+      "ko": "파푸아뉴기니",
+      "nl": "Papoea-Nieuw-Guinea",
+      "pt": "Papua Nova Guiné",
+      "pt-BR": "Papua Nova Guiné",
+      "tr": "Papua Yeni Gine",
+      "zh-CN": "巴布亚新几内亚"
+    }
+  },
+  {
+    "iso2": "PH",
+    "iso3": "PHL",
+    "name": "Philippines",
+    "neighbours": [],
+    "translations": {
+      "de": "Philippinen",
+      "en": "Philippines",
+      "es": "Filipinas",
+      "fa": "فیلیپین",
+      "fr": "Philippines",
+      "hr": "Filipini",
+      "it": "Filippine",
+      "ja": "フィリピン",
+      "ko": "필리핀",
+      "nl": "Filipijnen",
+      "pt": "Filipinas",
+      "pt-BR": "Filipinas",
+      "tr": "Filipinler",
+      "zh-CN": "菲律宾"
+    }
+  },
+  {
+    "iso2": "PK",
+    "iso3": "PAK",
+    "name": "Pakistan",
+    "neighbours": [
+      "AF",
+      "CN",
+      "IN",
+      "IR"
+    ],
+    "translations": {
+      "de": "Pakistan",
+      "en": "Pakistan",
+      "es": "Pakistán",
+      "fa": "پاکستان",
+      "fr": "Pakistan",
+      "hr": "Pakistan",
+      "it": "Pakistan",
+      "ja": "パキスタン",
+      "ko": "파키스탄",
+      "nl": "Pakistan",
+      "pt": "Paquistão",
+      "pt-BR": "Paquistão",
+      "tr": "Pakistan",
+      "zh-CN": "巴基斯坦"
+    }
+  },
+  {
+    "iso2": "PL",
+    "iso3": "POL",
+    "name": "Poland",
+    "neighbours": [
+      "BY",
+      "CZ",
+      "DE",
+      "LT",
+      "RU",
+      "SK",
+      "UA"
+    ],
+    "translations": {
+      "de": "Polen",
+      "en": "Poland",
+      "es": "Polonia",
+      "fa": "لهستان",
+      "fr": "Pologne",
+      "hr": "Poljska",
+      "it": "Polonia",
+      "ja": "ポーランド",
+      "ko": "폴란드",
+      "nl": "Polen",
+      "pt": "Polónia",
+      "pt-BR": "Polônia",
+      "tr": "Polonya",
+      "zh-CN": "波兰"
+    }
+  },
+  {
+    "iso2": "PM",
+    "iso3": "SPM",
+    "name": "Saint Pierre and Miquelon",
+    "neighbours": [],
+    "translations": {
+      "de": "Saint-Pierre und Miquelon",
+      "en": "Saint Pierre and Miquelon",
+      "es": "San Pedro y Miquelón",
+      "fa": "سن پیر و میکلن",
+      "fr": "Saint-Pierre-et-Miquelon",
+      "hr": "Sveti Petar i Mikelon",
+      "it": "Saint-Pierre e Miquelon",
+      "ja": "サンピエール島・ミクロン島",
+      "ko": "생피에르 미클롱",
+      "nl": "Saint Pierre en Miquelon",
+      "pt": "São Pedro e Miquelon",
+      "pt-BR": "Saint-Pierre e Miquelon",
+      "tr": "Saint Pierre ve Miquelon",
+      "zh-CN": "圣皮埃尔和密克隆"
+    }
+  },
+  {
+    "iso2": "PN",
+    "iso3": "PCN",
+    "name": "Pitcairn Island",
+    "neighbours": [],
+    "translations": {
+      "de": "Pitcairn",
+      "en": "Pitcairn Islands",
+      "es": "Islas Pitcairn",
+      "fa": "پیتکرن",
+      "fr": "Îles Pitcairn",
+      "hr": "Pitcairnovo otočje",
+      "it": "Isole Pitcairn",
+      "ja": "ピトケアン",
+      "ko": "핏케언 제도",
+      "nl": "Pitcairneilanden",
+      "pt": "Ilhas Picárnia",
+      "pt-BR": "Ilhas Pitcairn",
+      "tr": "Pitcairn Adaları",
+      "zh-CN": "皮特凯恩群岛"
+    }
+  },
+  {
+    "iso2": "PR",
+    "iso3": "PRI",
+    "name": "Puerto Rico",
+    "neighbours": [],
+    "translations": {
+      "de": "Puerto Rico",
+      "en": "Puerto Rico",
+      "es": "Puerto Rico",
+      "fa": "پورتو ریکو",
+      "fr": "Porto Rico",
+      "hr": "Portoriko",
+      "it": "Porto Rico",
+      "ja": "プエルトリコ",
+      "ko": "푸에르토리코",
+      "nl": "Puerto Rico",
+      "pt": "Porto Rico",
+      "pt-BR": "Porto Rico",
+      "tr": "Porto Riko",
+      "zh-CN": "波多黎各"
+    }
+  },
+  {
+    "iso2": "PS",
+    "iso3": "PSE",
+    "name": "Palestine",
+    "neighbours": [
+      "EG",
+      "IL",
+      "JO"
+    ],
+    "translations": {
+      "de": "Palästina",
+      "en": "Palestine",
+      "es": "Palestina",
+      "fa": "فلسطین",
+      "fr": "Palestine",
+      "hr": "Palestina",
+      "it": "Palestina",
+      "ja": "パレスチナ",
+      "ko": "팔레스타인 영토",
+      "nl": "Palestijnse gebieden",
+      "pt": "Palestina",
+      "pt-BR": "Palestina",
+      "tr": "Filistin",
+      "zh-CN": "巴勒斯坦"
+    }
+  },
+  {
+    "iso2": "PT",
+    "iso3": "PRT",
+    "name": "Portugal",
+    "neighbours": [
+      "ES"
+    ],
+    "translations": {
+      "de": "Portugal",
+      "en": "Portugal",
+      "es": "Portugal",
+      "fa": "پرتغال",
+      "fr": "Portugal",
+      "hr": "Portugal",
+      "it": "Portogallo",
+      "ja": "ポルトガル",
+      "ko": "포르투갈",
+      "nl": "Portugal",
+      "pt": "Portugal",
+      "pt-BR": "Portugal",
+      "tr": "Portekiz",
+      "zh-CN": "葡萄牙"
+    }
+  },
+  {
+    "iso2": "PW",
+    "iso3": "PLW",
+    "name": "Palau",
+    "neighbours": [],
+    "translations": {
+      "de": "Palau",
+      "en": "Palau",
+      "es": "Palau",
+      "fa": "پالائو",
+      "fr": "Palaos",
+      "hr": "Palau",
+      "it": "Palau",
+      "ja": "パラオ",
+      "ko": "팔라우",
+      "nl": "Palau",
+      "pt": "Palau",
+      "pt-BR": "Palau",
+      "tr": "Palau",
+      "zh-CN": "帕劳"
+    }
+  },
+  {
+    "iso2": "PY",
+    "iso3": "PRY",
+    "name": "Paraguay",
+    "neighbours": [
+      "AR",
+      "BO",
+      "BR"
+    ],
+    "translations": {
+      "de": "Paraguay",
+      "en": "Paraguay",
+      "es": "Paraguay",
+      "fa": "پاراگوئه",
+      "fr": "Paraguay",
+      "hr": "Paragvaj",
+      "it": "Paraguay",
+      "ja": "パラグアイ",
+      "ko": "파라과이",
+      "nl": "Paraguay",
+      "pt": "Paraguai",
+      "pt-BR": "Paraguai",
+      "tr": "Paraguay",
+      "zh-CN": "巴拉圭"
+    }
+  },
+  {
+    "iso2": "QA",
+    "iso3": "QAT",
+    "name": "Qatar",
+    "neighbours": [
+      "SA"
+    ],
+    "translations": {
+      "de": "Katar",
+      "en": "Qatar",
+      "es": "Catar",
+      "fa": "قطر",
+      "fr": "Qatar",
+      "hr": "Katar",
+      "it": "Qatar",
+      "ja": "カタール",
+      "ko": "카타르",
+      "nl": "Qatar",
+      "pt": "Catar",
+      "pt-BR": "Catar",
+      "tr": "Katar",
+      "zh-CN": "卡塔尔"
+    }
+  },
+  {
+    "iso2": "RE",
+    "iso3": "REU",
+    "name": "Reunion",
+    "neighbours": [],
+    "translations": {
+      "de": "Réunion",
+      "en": "Reunion",
+      "es": "Reunión",
+      "fa": "رئونیون",
+      "fr": "Réunion",
+      "hr": "Réunion",
+      "it": "Riunione",
+      "ja": "レユニオン",
+      "ko": "레위니옹",
+      "nl": "Réunion",
+      "pt": "Reunião",
+      "pt-BR": "Reunião",
+      "tr": "Reunion",
+      "zh-CN": "留尼汪岛"
+    }
+  },
+  {
+    "iso2": "RO",
+    "iso3": "ROU",
+    "name": "Romania",
+    "neighbours": [
+      "BG",
+      "HU",
+      "MD",
+      "RS",
+      "UA"
+    ],
+    "translations": {
+      "de": "Rumänien",
+      "en": "Romania",
+      "es": "Rumania",
+      "fa": "رومانی",
+      "fr": "Roumanie",
+      "hr": "Rumunjska",
+      "it": "Romania",
+      "ja": "ルーマニア",
+      "ko": "루마니아",
+      "nl": "Roemenië",
+      "pt": "Roménia",
+      "pt-BR": "Romênia",
+      "tr": "Romanya",
+      "zh-CN": "罗马尼亚"
+    }
+  },
+  {
+    "iso2": "RS",
+    "iso3": "SRB",
+    "name": "Serbia",
+    "neighbours": [
+      "AL",
+      "BA",
+      "BG",
+      "HR",
+      "HU",
+      "ME",
+      "MK",
+      "RO",
+      "XK"
+    ],
+    "translations": {
+      "de": "Serbien",
+      "en": "Serbia",
+      "es": "Serbia",
+      "fa": "صربستان",
+      "fr": "Serbie",
+      "hr": "Srbija",
+      "it": "Serbia",
+      "ja": "セルビア",
+      "ko": "세르비아",
+      "nl": "Servië",
+      "pt": "Sérvia",
+      "pt-BR": "Sérvia",
+      "tr": "Sırbistan",
+      "zh-CN": "塞尔维亚"
+    }
+  },
+  {
+    "iso2": "RU",
+    "iso3": "RUS",
+    "name": "Russia",
+    "neighbours": [
+      "AZ",
+      "BY",
+      "CN",
+      "EE",
+      "FI",
+      "GE",
+      "KP",
+      "KZ",
+      "LT",
+      "LV",
+      "MN",
+      "NO",
+      "PL",
+      "UA"
+    ],
+    "translations": {
+      "de": "Russland",
+      "en": "Russia",
+      "es": "Rusia",
+      "fa": "روسیه",
+      "fr": "Russie",
+      "hr": "Rusija",
+      "it": "Russia",
+      "ja": "ロシア連邦",
+      "ko": "러시아",
+      "nl": "Rusland",
+      "pt": "Rússia",
+      "pt-BR": "Rússia",
+      "tr": "Rusya",
+      "zh-CN": "俄罗斯联邦"
+    }
+  },
+  {
+    "iso2": "RW",
+    "iso3": "RWA",
+    "name": "Rwanda",
+    "neighbours": [
+      "BI",
+      "CD",
+      "TZ",
+      "UG"
+    ],
+    "translations": {
+      "de": "Ruanda",
+      "en": "Rwanda",
+      "es": "Ruanda",
+      "fa": "رواندا",
+      "fr": "Rwanda",
+      "hr": "Ruanda",
+      "it": "Ruanda",
+      "ja": "ルワンダ",
+      "ko": "르완다",
+      "nl": "Rwanda",
+      "pt": "Ruanda",
+      "pt-BR": "Ruanda",
+      "tr": "Ruanda",
+      "zh-CN": "卢旺达"
+    }
+  },
+  {
+    "iso2": "SA",
+    "iso3": "SAU",
+    "name": "Saudi Arabia",
+    "neighbours": [
+      "AE",
+      "IQ",
+      "JO",
+      "KW",
+      "OM",
+      "QA",
+      "YE"
+    ],
+    "translations": {
+      "de": "Saudi-Arabien",
+      "en": "Saudi Arabia",
+      "es": "Arabia Saudí",
+      "fa": "عربستان سعودی",
+      "fr": "Arabie Saoudite",
+      "hr": "Saudijska Arabija",
+      "it": "Arabia Saudita",
+      "ja": "サウジアラビア",
+      "ko": "사우디아라비아",
+      "nl": "Saoedi-Arabië",
+      "pt": "Arábia Saudita",
+      "pt-BR": "Arábia Saudita",
+      "tr": "Suudi Arabistan",
+      "zh-CN": "沙特阿拉伯"
+    }
+  },
+  {
+    "iso2": "SB",
+    "iso3": "SLB",
+    "name": "Solomon Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Salomonen",
+      "en": "Solomon Islands",
+      "es": "Islas Salomón",
+      "fa": "جزایر سلیمان",
+      "fr": "Îles Salomon",
+      "hr": "Solomonski Otoci",
+      "it": "Isole Salomone",
+      "ja": "ソロモン諸島",
+      "ko": "솔로몬 제도",
+      "nl": "Salomonseilanden",
+      "pt": "Ilhas Salomão",
+      "pt-BR": "Ilhas Salomão",
+      "tr": "Solomon Adaları",
+      "zh-CN": "所罗门群岛"
+    }
+  },
+  {
+    "iso2": "SC",
+    "iso3": "SYC",
+    "name": "Seychelles",
+    "neighbours": [],
+    "translations": {
+      "de": "Seychellen",
+      "en": "Seychelles",
+      "es": "Seychelles",
+      "fa": "سیشل",
+      "fr": "Seychelles",
+      "hr": "Sejšeli",
+      "it": "Seychelles",
+      "ja": "セーシェル",
+      "ko": "세이셸",
+      "nl": "Seychellen",
+      "pt": "Seicheles",
+      "pt-BR": "Seicheles",
+      "tr": "Seyşeller",
+      "zh-CN": "塞舌尔"
+    }
+  },
+  {
+    "iso2": "SD",
+    "iso3": "SDN",
+    "name": "Sudan",
+    "neighbours": [
+      "CF",
+      "EG",
+      "ER",
+      "ET",
+      "LY",
+      "SS",
+      "TD"
+    ],
+    "translations": {
+      "de": "Sudan",
+      "en": "Sudan",
+      "es": "Sudán",
+      "fa": "سودان",
+      "fr": "Soudan",
+      "hr": "Sudan",
+      "it": "Sudan",
+      "ja": "スーダン",
+      "ko": "수단",
+      "nl": "Soedan",
+      "pt": "Sudão",
+      "pt-BR": "Sudão",
+      "tr": "Sudan",
+      "zh-CN": "苏丹"
+    }
+  },
+  {
+    "iso2": "SE",
+    "iso3": "SWE",
+    "name": "Sweden",
+    "neighbours": [
+      "FI",
+      "NO"
+    ],
+    "translations": {
+      "de": "Schweden",
+      "en": "Sweden",
+      "es": "Suecia",
+      "fa": "سوئد",
+      "fr": "Suède",
+      "hr": "Švedska",
+      "it": "Svezia",
+      "ja": "スウェーデン",
+      "ko": "스웨덴",
+      "nl": "Zweden",
+      "pt": "Suécia",
+      "pt-BR": "Suécia",
+      "tr": "İsveç",
+      "zh-CN": "瑞典"
+    }
+  },
+  {
+    "iso2": "SG",
+    "iso3": "SGP",
+    "name": "Singapore",
+    "neighbours": [],
+    "translations": {
+      "de": "Singapur",
+      "en": "Singapore",
+      "es": "Singapur",
+      "fa": "سنگاپور",
+      "fr": "Singapour",
+      "hr": "Singapur",
+      "it": "Singapore",
+      "ja": "シンガポール",
+      "ko": "싱가포르",
+      "nl": "Singapore",
+      "pt": "Singapura",
+      "pt-BR": "Singapura",
+      "tr": "Singapur",
+      "zh-CN": "新加坡"
+    }
+  },
+  {
+    "iso2": "SH",
+    "iso3": "SHN",
+    "name": "Saint Helena",
+    "neighbours": [],
+    "translations": {
+      "de": "Sankt Helena",
+      "en": "Saint Helena",
+      "es": "Santa Helena",
+      "fa": "سنت هلنا، اسنشن و تریستان دا کونا",
+      "fr": "Sainte-Hélène",
+      "hr": "Sveta Helena",
+      "it": "Sant'Elena",
+      "ja": "セントヘレナ・アセンションおよびトリスタンダクーニャ",
+      "ko": "세인트헬레나",
+      "nl": "Sint-Helena",
+      "pt": "Santa Helena",
+      "pt-BR": "Santa Helena",
+      "tr": "Saint Helena",
+      "zh-CN": "圣赫勒拿"
+    }
+  },
+  {
+    "iso2": "SI",
+    "iso3": "SVN",
+    "name": "Slovenia",
+    "neighbours": [
+      "AT",
+      "HR",
+      "HU",
+      "IT"
+    ],
+    "translations": {
+      "de": "Slowenien",
+      "en": "Slovenia",
+      "es": "Eslovenia",
+      "fa": "اسلوونی",
+      "fr": "Slovénie",
+      "hr": "Slovenija",
+      "it": "Slovenia",
+      "ja": "スロベニア",
+      "ko": "슬로베니아",
+      "nl": "Slovenië",
+      "pt": "Eslovénia",
+      "pt-BR": "Eslovênia",
+      "tr": "Slovenya",
+      "zh-CN": "斯洛文尼亚"
+    }
+  },
+  {
+    "iso2": "SJ",
+    "iso3": "SJM",
+    "name": "Svalbard And Jan Mayen Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Svalbard und Jan Mayen",
+      "en": "Svalbard and Jan Mayen",
+      "es": "Islas Svalbard y Jan Mayen",
+      "fa": "سوالبارد و یان ماین",
+      "fr": "Svalbard et Jan Mayen",
+      "hr": "Svalbard i Jan Mayen",
+      "it": "Svalbard e Jan Mayen",
+      "ja": "スヴァールバル諸島およびヤンマイエン島",
+      "ko": "스발바르 얀마옌 제도",
+      "nl": "Svalbard en Jan Mayen",
+      "pt": "Svalbard",
+      "pt-BR": "Svalbard",
+      "tr": "Svalbard ve Jan Mayen",
+      "zh-CN": "斯瓦尔巴和扬马延群岛"
+    }
+  },
+  {
+    "iso2": "SK",
+    "iso3": "SVK",
+    "name": "Slovakia",
+    "neighbours": [
+      "AT",
+      "CZ",
+      "HU",
+      "PL",
+      "UA"
+    ],
+    "translations": {
+      "de": "Slowakei",
+      "en": "Slovakia",
+      "es": "República Eslovaca",
+      "fa": "اسلواکی",
+      "fr": "Slovaquie",
+      "hr": "Slovačka",
+      "it": "Slovacchia",
+      "ja": "スロバキア",
+      "ko": "슬로바키아",
+      "nl": "Slowakije",
+      "pt": "Eslováquia",
+      "pt-BR": "Eslováquia",
+      "tr": "Slovakya",
+      "zh-CN": "斯洛伐克"
+    }
+  },
+  {
+    "iso2": "SL",
+    "iso3": "SLE",
+    "name": "Sierra Leone",
+    "neighbours": [
+      "GN",
+      "LR"
+    ],
+    "translations": {
+      "de": "Sierra Leone",
+      "en": "Sierra Leone",
+      "es": "Sierra Leone",
+      "fa": "سیرالئون",
+      "fr": "Sierra Leone",
+      "hr": "Sijera Leone",
+      "it": "Sierra Leone",
+      "ja": "シエラレオネ",
+      "ko": "시에라리온",
+      "nl": "Sierra Leone",
+      "pt": "Serra Leoa",
+      "pt-BR": "Serra Leoa",
+      "tr": "Sierra Leone",
+      "zh-CN": "塞拉利昂"
+    }
+  },
+  {
+    "iso2": "SM",
+    "iso3": "SMR",
+    "name": "San Marino",
+    "neighbours": [
+      "IT"
+    ],
+    "translations": {
+      "de": "San Marino",
+      "en": "San Marino",
+      "es": "San Marino",
+      "fa": "سان مارینو",
+      "fr": "Saint-Marin",
+      "hr": "San Marino",
+      "it": "San Marino",
+      "ja": "サンマリノ",
+      "ko": "산마리노",
+      "nl": "San Marino",
+      "pt": "São Marinho",
+      "pt-BR": "San Marino",
+      "tr": "San Marino",
+      "zh-CN": "圣马力诺"
+    }
+  },
+  {
+    "iso2": "SN",
+    "iso3": "SEN",
+    "name": "Senegal",
+    "neighbours": [
+      "GM",
+      "GN",
+      "GW",
+      "ML",
+      "MR"
+    ],
+    "translations": {
+      "de": "Senegal",
+      "en": "Senegal",
+      "es": "Senegal",
+      "fa": "سنگال",
+      "fr": "Sénégal",
+      "hr": "Senegal",
+      "it": "Senegal",
+      "ja": "セネガル",
+      "ko": "세네갈",
+      "nl": "Senegal",
+      "pt": "Senegal",
+      "pt-BR": "Senegal",
+      "tr": "Senegal",
+      "zh-CN": "塞内加尔"
+    }
+  },
+  {
+    "iso2": "SO",
+    "iso3": "SOM",
+    "name": "Somalia",
+    "neighbours": [
+      "DJ",
+      "ET",
+      "KE"
+    ],
+    "translations": {
+      "de": "Somalia",
+      "en": "Somalia",
+      "es": "Somalia",
+      "fa": "سومالی",
+      "fr": "Somalie",
+      "hr": "Somalija",
+      "it": "Somalia",
+      "ja": "ソマリア",
+      "ko": "소말리아",
+      "nl": "Somalië",
+      "pt": "Somália",
+      "pt-BR": "Somália",
+      "tr": "Somali",
+      "zh-CN": "索马里"
+    }
+  },
+  {
+    "iso2": "SR",
+    "iso3": "SUR",
+    "name": "Suriname",
+    "neighbours": [
+      "BR",
+      "GF",
+      "GY"
+    ],
+    "translations": {
+      "de": "Suriname",
+      "en": "Suriname",
+      "es": "Surinam",
+      "fa": "سورینام",
+      "fr": "Surinam",
+      "hr": "Surinam",
+      "it": "Suriname",
+      "ja": "スリナム",
+      "ko": "수리남",
+      "nl": "Suriname",
+      "pt": "Suriname",
+      "pt-BR": "Suriname",
+      "tr": "Surinam",
+      "zh-CN": "苏里南"
+    }
+  },
+  {
+    "iso2": "SS",
+    "iso3": "SSD",
+    "name": "South Sudan",
+    "neighbours": [
+      "CD",
+      "CF",
+      "ET",
+      "KE",
+      "SD",
+      "UG"
+    ],
+    "translations": {
+      "de": "Südsudan",
+      "en": "South Sudan",
+      "es": "Sudán del Sur",
+      "fa": "سودان جنوبی",
+      "fr": "Soudan du Sud",
+      "hr": "Južni Sudan",
+      "it": "Sudan del sud",
+      "ja": "南スーダン",
+      "ko": "남수단",
+      "nl": "Zuid-Soedan",
+      "pt": "Sudão do Sul",
+      "pt-BR": "Sudão do Sul",
+      "tr": "Güney Sudan",
+      "zh-CN": "南苏丹"
+    }
+  },
+  {
+    "iso2": "ST",
+    "iso3": "STP",
+    "name": "Sao Tome and Principe",
+    "neighbours": [],
+    "translations": {
+      "de": "São Tomé und Príncipe",
+      "en": "Sao Tome and Principe",
+      "es": "Santo Tomé y Príncipe",
+      "fa": "سائوتومه و پرینسیپ",
+      "fr": "Sao Tomé-et-Principe",
+      "hr": "Sveti Toma i Princip",
+      "it": "São Tomé e Príncipe",
+      "ja": "サントメ・プリンシペ",
+      "ko": "상투메 프린시페",
+      "nl": "Sao Tomé en Principe",
+      "pt": "São Tomé e Príncipe",
+      "pt-BR": "São Tomé e Príncipe",
+      "tr": "São Tomé ve Príncipe",
+      "zh-CN": "圣多美和普林西比"
+    }
+  },
+  {
+    "iso2": "SV",
+    "iso3": "SLV",
+    "name": "El Salvador",
+    "neighbours": [
+      "GT",
+      "HN"
+    ],
+    "translations": {
+      "de": "El Salvador",
+      "en": "El Salvador",
+      "es": "El Salvador",
+      "fa": "السالوادور",
+      "fr": "Salvador",
+      "hr": "Salvador",
+      "it": "El Salvador",
+      "ja": "エルサルバドル",
+      "ko": "엘살바도르",
+      "nl": "El Salvador",
+      "pt": "El Salvador",
+      "pt-BR": "El Salvador",
+      "tr": "El Salvador",
+      "zh-CN": "萨尔瓦多"
+    }
+  },
+  {
+    "iso2": "SX",
+    "iso3": "SXM",
+    "name": "Sint Maarten (Dutch part)",
+    "neighbours": [
+      "MF"
+    ],
+    "translations": {
+      "de": "Sint Maarten (niederl. Teil)",
+      "en": "Sint Maarten (Dutch part)",
+      "es": null,
+      "fa": "سنت مارتن",
+      "fr": "Saint Martin (partie néerlandaise)",
+      "hr": null,
+      "it": "Sint Maarten",
+      "ja": null,
+      "ko": "신트마르턴",
+      "nl": "Sint Maarten",
+      "pt": "Sint Maarten",
+      "pt-BR": "Sint Maarten",
+      "tr": "Sint Maarten",
+      "zh-CN": "圣马丁岛（荷兰部分）"
+    }
+  },
+  {
+    "iso2": "SY",
+    "iso3": "SYR",
+    "name": "Syria",
+    "neighbours": [
+      "IL",
+      "IQ",
+      "JO",
+      "LB",
+      "TR"
+    ],
+    "translations": {
+      "de": "Syrien",
+      "en": "Syria",
+      "es": "Siria",
+      "fa": "سوریه",
+      "fr": "Syrie",
+      "hr": "Sirija",
+      "it": "Siria",
+      "ja": "シリア・アラブ共和国",
+      "ko": "시리아",
+      "nl": "Syrië",
+      "pt": "Síria",
+      "pt-BR": "Síria",
+      "tr": "Suriye",
+      "zh-CN": "叙利亚"
+    }
+  },
+  {
+    "iso2": "SZ",
+    "iso3": "SWZ",
+    "name": "Eswatini",
+    "neighbours": [
+      "MZ",
+      "ZA"
+    ],
+    "translations": {
+      "de": "Eswatini",
+      "en": "Eswatini",
+      "es": "Esuatini",
+      "fa": "اسواتینی",
+      "fr": "Eswatini",
+      "hr": "Esvatini",
+      "it": "Eswatini",
+      "ja": "エスワティニ",
+      "ko": "에스와티니",
+      "nl": "Eswatini",
+      "pt": "Essuatíni",
+      "pt-BR": "Essuatíni",
+      "tr": "Esvatini",
+      "zh-CN": "斯威士兰"
+    }
+  },
+  {
+    "iso2": "TC",
+    "iso3": "TCA",
+    "name": "Turks And Caicos Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Turks- und Caicosinseln",
+      "en": "Turks and Caicos Islands",
+      "es": "Islas Turks y Caicos",
+      "fa": "جزایر تورکس و کایکوس",
+      "fr": "Îles Turques-et-Caïques",
+      "hr": "Otoci Turks i Caicos",
+      "it": "Isole Turks e Caicos",
+      "ja": "タークス・カイコス諸島",
+      "ko": "터크스 케이커스 제도",
+      "nl": "Turks- en Caicoseilanden",
+      "pt": "Ilhas Turcas e Caicos",
+      "pt-BR": "Ilhas Turcas e Caicos",
+      "tr": "Turks ve Caicos Adaları",
+      "zh-CN": "特克斯和凯科斯群岛"
+    }
+  },
+  {
+    "iso2": "TD",
+    "iso3": "TCD",
+    "name": "Chad",
+    "neighbours": [
+      "CF",
+      "CM",
+      "LY",
+      "NE",
+      "NG",
+      "SD"
+    ],
+    "translations": {
+      "de": "Tschad",
+      "en": "Chad",
+      "es": "Chad",
+      "fa": "چاد",
+      "fr": "Tchad",
+      "hr": "Čad",
+      "it": "Ciad",
+      "ja": "チャド",
+      "ko": "차드",
+      "nl": "Tsjaad",
+      "pt": "Chade",
+      "pt-BR": "Chade",
+      "tr": "Çad",
+      "zh-CN": "乍得"
+    }
+  },
+  {
+    "iso2": "TF",
+    "iso3": "ATF",
+    "name": "French Southern Territories",
+    "neighbours": [],
+    "translations": {
+      "de": "Französische Süd- und Antarktisgebiete",
+      "en": "French Southern Territories",
+      "es": "Tierras Australes y Antárticas Francesas",
+      "fa": "سرزمین‌های جنوبی و جنوبگانی فرانسه",
+      "fr": "Terres australes et antarctiques françaises",
+      "hr": "Francuski južni i antarktički teritoriji",
+      "it": "Territori Francesi del Sud",
+      "ja": "フランス領南方・南極地域",
+      "ko": "프랑스령 남방 및 남극",
+      "nl": "Franse Gebieden in de zuidelijke Indische Oceaan",
+      "pt": "Terras Austrais e Antárticas Francesas",
+      "pt-BR": "Terras Austrais e Antárticas Francesas",
+      "tr": "Fransız Güney Toprakları",
+      "zh-CN": "法属南部领地"
+    }
+  },
+  {
+    "iso2": "TG",
+    "iso3": "TGO",
+    "name": "Togo",
+    "neighbours": [
+      "BF",
+      "BJ",
+      "GH"
+    ],
+    "translations": {
+      "de": "Togo",
+      "en": "Togo",
+      "es": "Togo",
+      "fa": "توگو",
+      "fr": "Togo",
+      "hr": "Togo",
+      "it": "Togo",
+      "ja": "トーゴ",
+      "ko": "토고",
+      "nl": "Togo",
+      "pt": "Togo",
+      "pt-BR": "Togo",
+      "tr": "Togo",
+      "zh-CN": "多哥"
+    }
+  },
+  {
+    "iso2": "TH",
+    "iso3": "THA",
+    "name": "Thailand",
+    "neighbours": [
+      "KH",
+      "LA",
+      "MM",
+      "MY"
+    ],
+    "translations": {
+      "de": "Thailand",
+      "en": "Thailand",
+      "es": "Tailandia",
+      "fa": "تایلند",
+      "fr": "Thaïlande",
+      "hr": "Tajland",
+      "it": "Tailandia",
+      "ja": "タイ",
+      "ko": "태국",
+      "nl": "Thailand",
+      "pt": "Tailândia",
+      "pt-BR": "Tailândia",
+      "tr": "Tayland",
+      "zh-CN": "泰国"
+    }
+  },
+  {
+    "iso2": "TJ",
+    "iso3": "TJK",
+    "name": "Tajikistan",
+    "neighbours": [
+      "AF",
+      "CN",
+      "KG",
+      "UZ"
+    ],
+    "translations": {
+      "de": "Tadschikistan",
+      "en": "Tajikistan",
+      "es": "Tayikistán",
+      "fa": "تاجیکستان",
+      "fr": "Tadjikistan",
+      "hr": "Tađikistan",
+      "it": "Tagikistan",
+      "ja": "タジキスタン",
+      "ko": "타지키스탄",
+      "nl": "Tadzjikistan",
+      "pt": "Tajiquistão",
+      "pt-BR": "Tajiquistão",
+      "tr": "Tacikistan",
+      "zh-CN": "塔吉克斯坦"
+    }
+  },
+  {
+    "iso2": "TK",
+    "iso3": "TKL",
+    "name": "Tokelau",
+    "neighbours": [],
+    "translations": {
+      "de": "Tokelau",
+      "en": "Tokelau",
+      "es": "Islas Tokelau",
+      "fa": "توکلائو",
+      "fr": "Tokelau",
+      "hr": "Tokelau",
+      "it": "Isole Tokelau",
+      "ja": "トケラウ",
+      "ko": "토켈라우",
+      "nl": "Tokelau",
+      "pt": "Toquelau",
+      "pt-BR": "Tokelau",
+      "tr": "Tokelau",
+      "zh-CN": "托克劳"
+    }
+  },
+  {
+    "iso2": "TL",
+    "iso3": "TLS",
+    "name": "Timor-Leste",
+    "neighbours": [
+      "ID"
+    ],
+    "translations": {
+      "de": "Timor-Leste",
+      "en": "Timor-Leste",
+      "es": "Timor Oriental",
+      "fa": "تیمور شرقی",
+      "fr": "Timor oriental",
+      "hr": "Istočni Timor",
+      "it": "Timor Est",
+      "ja": "東ティモール",
+      "ko": "동티모르",
+      "nl": "Oost-Timor",
+      "pt": "Timor Leste",
+      "pt-BR": "Timor Leste",
+      "tr": "Doğu Timor",
+      "zh-CN": "东帝汶"
+    }
+  },
+  {
+    "iso2": "TM",
+    "iso3": "TKM",
+    "name": "Turkmenistan",
+    "neighbours": [
+      "AF",
+      "IR",
+      "KZ",
+      "UZ"
+    ],
+    "translations": {
+      "de": "Turkmenistan",
+      "en": "Turkmenistan",
+      "es": "Turkmenistán",
+      "fa": "ترکمنستان",
+      "fr": "Turkménistan",
+      "hr": "Turkmenistan",
+      "it": "Turkmenistan",
+      "ja": "トルクメニスタン",
+      "ko": "투르크메니스탄",
+      "nl": "Turkmenistan",
+      "pt": "Turquemenistão",
+      "pt-BR": "Turcomenistão",
+      "tr": "Türkmenistan",
+      "zh-CN": "土库曼斯坦"
+    }
+  },
+  {
+    "iso2": "TN",
+    "iso3": "TUN",
+    "name": "Tunisia",
+    "neighbours": [
+      "DZ",
+      "LY"
+    ],
+    "translations": {
+      "de": "Tunesien",
+      "en": "Tunisia",
+      "es": "Túnez",
+      "fa": "تونس",
+      "fr": "Tunisie",
+      "hr": "Tunis",
+      "it": "Tunisia",
+      "ja": "チュニジア",
+      "ko": "튀니지",
+      "nl": "Tunesië",
+      "pt": "Tunísia",
+      "pt-BR": "Tunísia",
+      "tr": "Tunus",
+      "zh-CN": "突尼斯"
+    }
+  },
+  {
+    "iso2": "TO",
+    "iso3": "TON",
+    "name": "Tonga",
+    "neighbours": [],
+    "translations": {
+      "de": "Tonga",
+      "en": "Tonga",
+      "es": "Tonga",
+      "fa": "تونگا",
+      "fr": "Tonga",
+      "hr": "Tonga",
+      "it": "Tonga",
+      "ja": "トンガ",
+      "ko": "통가",
+      "nl": "Tonga",
+      "pt": "Tonga",
+      "pt-BR": "Tonga",
+      "tr": "Tonga",
+      "zh-CN": "汤加"
+    }
+  },
+  {
+    "iso2": "TR",
+    "iso3": "TUR",
+    "name": "Türkiye",
+    "neighbours": [
+      "AM",
+      "AZ",
+      "BG",
+      "GE",
+      "GR",
+      "IQ",
+      "IR",
+      "SY"
+    ],
+    "translations": {
+      "de": "Türkei",
+      "en": "Turkey",
+      "es": "Turquía",
+      "fa": "ترکیه",
+      "fr": "Turquie",
+      "hr": "Turska",
+      "it": "Turchia",
+      "ja": "トルコ",
+      "ko": "터키",
+      "nl": "Turkije",
+      "pt": "Turquia",
+      "pt-BR": "Turquia",
+      "tr": "Türkiye",
+      "zh-CN": "土耳其"
+    }
+  },
+  {
+    "iso2": "TT",
+    "iso3": "TTO",
+    "name": "Trinidad And Tobago",
+    "neighbours": [],
+    "translations": {
+      "de": "Trinidad und Tobago",
+      "en": "Trinidad and Tobago",
+      "es": "Trinidad y Tobago",
+      "fa": "ترینیداد و توباگو",
+      "fr": "Trinité et Tobago",
+      "hr": "Trinidad i Tobago",
+      "it": "Trinidad e Tobago",
+      "ja": "トリニダード・トバゴ",
+      "ko": "트리니다드 토바고",
+      "nl": "Trinidad en Tobago",
+      "pt": "Trindade e Tobago",
+      "pt-BR": "Trinidad e Tobago",
+      "tr": "Trinidad ve Tobago",
+      "zh-CN": "特立尼达和多巴哥"
+    }
+  },
+  {
+    "iso2": "TV",
+    "iso3": "TUV",
+    "name": "Tuvalu",
+    "neighbours": [],
+    "translations": {
+      "de": "Tuvalu",
+      "en": "Tuvalu",
+      "es": "Tuvalu",
+      "fa": "تووالو",
+      "fr": "Tuvalu",
+      "hr": "Tuvalu",
+      "it": "Tuvalu",
+      "ja": "ツバル",
+      "ko": "투발루",
+      "nl": "Tuvalu",
+      "pt": "Tuvalu",
+      "pt-BR": "Tuvalu",
+      "tr": "Tuvalu",
+      "zh-CN": "图瓦卢"
+    }
+  },
+  {
+    "iso2": "TW",
+    "iso3": "TWN",
+    "name": "Taiwan",
+    "neighbours": [],
+    "translations": {
+      "de": "Taiwan",
+      "en": "Taiwan",
+      "es": "Taiwán",
+      "fa": "تایوان",
+      "fr": "Taïwan",
+      "hr": "Tajvan",
+      "it": "Taiwan",
+      "ja": "台湾（中華民国）",
+      "ko": "대만",
+      "nl": "Taiwan",
+      "pt": "Taiwan",
+      "pt-BR": "Taiwan",
+      "tr": "Tayvan",
+      "zh-CN": "中国台湾"
+    }
+  },
+  {
+    "iso2": "TZ",
+    "iso3": "TZA",
+    "name": "Tanzania",
+    "neighbours": [
+      "BI",
+      "CD",
+      "KE",
+      "MW",
+      "MZ",
+      "RW",
+      "UG",
+      "ZM"
+    ],
+    "translations": {
+      "de": "Tansania",
+      "en": "Tanzania",
+      "es": "Tanzania",
+      "fa": "تانزانیا",
+      "fr": "Tanzanie",
+      "hr": "Tanzanija",
+      "it": "Tanzania",
+      "ja": "タンザニア",
+      "ko": "탄자니아",
+      "nl": "Tanzania",
+      "pt": "Tanzânia",
+      "pt-BR": "Tanzânia",
+      "tr": "Tanzanya",
+      "zh-CN": "坦桑尼亚"
+    }
+  },
+  {
+    "iso2": "UA",
+    "iso3": "UKR",
+    "name": "Ukraine",
+    "neighbours": [
+      "BY",
+      "HU",
+      "MD",
+      "PL",
+      "RO",
+      "RU",
+      "SK"
+    ],
+    "translations": {
+      "de": "Ukraine",
+      "en": "Ukraine",
+      "es": "Ucrania",
+      "fa": "اوکراین",
+      "fr": "Ukraine",
+      "hr": "Ukrajina",
+      "it": "Ucraina",
+      "ja": "ウクライナ",
+      "ko": "우크라이나",
+      "nl": "Oekraïne",
+      "pt": "Ucrânia",
+      "pt-BR": "Ucrânia",
+      "tr": "Ukrayna",
+      "zh-CN": "乌克兰"
+    }
+  },
+  {
+    "iso2": "UG",
+    "iso3": "UGA",
+    "name": "Uganda",
+    "neighbours": [
+      "CD",
+      "KE",
+      "RW",
+      "SS",
+      "TZ"
+    ],
+    "translations": {
+      "de": "Uganda",
+      "en": "Uganda",
+      "es": "Uganda",
+      "fa": "اوگاندا",
+      "fr": "Ouganda",
+      "hr": "Uganda",
+      "it": "Uganda",
+      "ja": "ウガンダ",
+      "ko": "우간다",
+      "nl": "Oeganda",
+      "pt": "Uganda",
+      "pt-BR": "Uganda",
+      "tr": "Uganda",
+      "zh-CN": "乌干达"
+    }
+  },
+  {
+    "iso2": "UM",
+    "iso3": "UMI",
+    "name": "United States Minor Outlying Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Kleinere Inselbesitzungen der Vereinigten Staaten",
+      "en": "United States Minor Outlying Islands",
+      "es": "Islas Ultramarinas Menores de Estados Unidos",
+      "fa": "جزایر کوچک حاشیه‌ای ایالات متحده آمریکا",
+      "fr": "Îles mineures éloignées des États-Unis",
+      "hr": "Mali udaljeni otoci SAD-a",
+      "it": "Isole minori esterne degli Stati Uniti d'America",
+      "ja": "合衆国領有小離島",
+      "ko": "미국령 군소 제도",
+      "nl": "Kleine afgelegen eilanden van de Verenigde Staten",
+      "pt": "Ilhas Menores Distantes dos Estados Unidos",
+      "pt-BR": "Ilhas Menores Distantes dos Estados Unidos",
+      "tr": "ABD Küçük Harici Adaları",
+      "zh-CN": "美国本土外小岛屿"
+    }
+  },
+  {
+    "iso2": "US",
+    "iso3": "USA",
+    "name": "United States",
+    "neighbours": [
+      "CA",
+      "CU",
+      "MX"
+    ],
+    "translations": {
+      "de": "Vereinigte Staaten von Amerika",
+      "en": "United States",
+      "es": "Estados Unidos",
+      "fa": "ایالات متحده آمریکا",
+      "fr": "États-Unis",
+      "hr": "Sjedinjene Američke Države",
+      "it": "Stati Uniti D'America",
+      "ja": "アメリカ合衆国",
+      "ko": "미국",
+      "nl": "Verenigde Staten",
+      "pt": "Estados Unidos",
+      "pt-BR": "Estados Unidos",
+      "tr": "Amerika Birleşik Devletleri",
+      "zh-CN": "美国"
+    }
+  },
+  {
+    "iso2": "UY",
+    "iso3": "URY",
+    "name": "Uruguay",
+    "neighbours": [
+      "AR",
+      "BR"
+    ],
+    "translations": {
+      "de": "Uruguay",
+      "en": "Uruguay",
+      "es": "Uruguay",
+      "fa": "اروگوئه",
+      "fr": "Uruguay",
+      "hr": "Urugvaj",
+      "it": "Uruguay",
+      "ja": "ウルグアイ",
+      "ko": "우루과이",
+      "nl": "Uruguay",
+      "pt": "Uruguai",
+      "pt-BR": "Uruguai",
+      "tr": "Uruguay",
+      "zh-CN": "乌拉圭"
+    }
+  },
+  {
+    "iso2": "UZ",
+    "iso3": "UZB",
+    "name": "Uzbekistan",
+    "neighbours": [
+      "AF",
+      "KG",
+      "KZ",
+      "TJ",
+      "TM"
+    ],
+    "translations": {
+      "de": "Usbekistan",
+      "en": "Uzbekistan",
+      "es": "Uzbekistán",
+      "fa": "ازبکستان",
+      "fr": "Ouzbékistan",
+      "hr": "Uzbekistan",
+      "it": "Uzbekistan",
+      "ja": "ウズベキスタン",
+      "ko": "우즈베키스탄",
+      "nl": "Oezbekistan",
+      "pt": "Usbequistão",
+      "pt-BR": "Uzbequistão",
+      "tr": "Özbekistan",
+      "zh-CN": "乌兹别克斯坦"
+    }
+  },
+  {
+    "iso2": "VA",
+    "iso3": "VAT",
+    "name": "Vatican City",
+    "neighbours": [
+      "IT"
+    ],
+    "translations": {
+      "de": "Heiliger Stuhl",
+      "en": "Vatican City",
+      "es": "Santa Sede",
+      "fa": "سریر مقدس",
+      "fr": "État de la Cité du Vatican",
+      "hr": "Sveta Stolica",
+      "it": "Santa Sede",
+      "ja": "聖座",
+      "ko": "바티칸 시국",
+      "nl": "Heilige Stoel",
+      "pt": "Vaticano",
+      "pt-BR": "Vaticano",
+      "tr": "Vatikan",
+      "zh-CN": "梵蒂冈"
+    }
+  },
+  {
+    "iso2": "VC",
+    "iso3": "VCT",
+    "name": "Saint Vincent And the Grenadines",
+    "neighbours": [],
+    "translations": {
+      "de": "Saint Vincent und die Grenadinen",
+      "en": "Saint Vincent and the Grenadines",
+      "es": "San Vicente y Granadinas",
+      "fa": "سنت وینسنت و گرنادین‌ها",
+      "fr": "Saint-Vincent-et-les-Grenadines",
+      "hr": "Sveti Vincent i Grenadini",
+      "it": "Saint Vincent e Grenadine",
+      "ja": "セントビンセントおよびグレナディーン諸島",
+      "ko": "세인트빈센트 그레나딘",
+      "nl": "Saint Vincent en de Grenadines",
+      "pt": "São Vicente e Granadinas",
+      "pt-BR": "São Vicente e Granadinas",
+      "tr": "Saint Vincent ve Grenadinler",
+      "zh-CN": "圣文森特和格林纳丁斯"
+    }
+  },
+  {
+    "iso2": "VE",
+    "iso3": "VEN",
+    "name": "Venezuela",
+    "neighbours": [
+      "BR",
+      "CO",
+      "GY"
+    ],
+    "translations": {
+      "de": "Venezuela",
+      "en": "Venezuela",
+      "es": "Venezuela",
+      "fa": "ونزوئلا",
+      "fr": "Venezuela",
+      "hr": "Venezuela",
+      "it": "Venezuela",
+      "ja": "ベネズエラ・ボリバル共和国",
+      "ko": "베네수엘라",
+      "nl": "Venezuela",
+      "pt": "Venezuela",
+      "pt-BR": "Venezuela",
+      "tr": "Venezuela",
+      "zh-CN": "委内瑞拉"
+    }
+  },
+  {
+    "iso2": "VG",
+    "iso3": "VGB",
+    "name": "British Virgin Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Britische Jungferninseln",
+      "en": "British Virgin Islands",
+      "es": "Islas Vírgenes del Reino Unido",
+      "fa": "جزایر ویرجین بریتانیا",
+      "fr": "Îles Vierges britanniques",
+      "hr": "Britanski Djevičanski Otoci",
+      "it": "Isole Vergini Britanniche",
+      "ja": "イギリス領ヴァージン諸島",
+      "ko": "영국령 버진아일랜드",
+      "nl": "Britse Maagdeneilanden",
+      "pt": "Ilhas Virgens Britânicas",
+      "pt-BR": "Ilhas Virgens Britânicas",
+      "tr": "Britanya Virjin Adaları",
+      "zh-CN": "英属维尔京群岛"
+    }
+  },
+  {
+    "iso2": "VI",
+    "iso3": "VIR",
+    "name": "U.S. Virgin Islands",
+    "neighbours": [],
+    "translations": {
+      "de": "Amerikanische Jungferninseln",
+      "en": "U.S. Virgin Islands",
+      "es": "Islas Vírgenes de los Estados Unidos",
+      "fa": "جزایر ویرجین آمریکا",
+      "fr": "Îles Vierges des États-Unis",
+      "hr": null,
+      "it": "Isole Vergini americane",
+      "ja": "アメリカ領ヴァージン諸島",
+      "ko": "미국령 버진아일랜드",
+      "nl": "Verenigde Staten Maagdeneilanden",
+      "pt": "Ilhas Virgens Americanas",
+      "pt-BR": "Ilhas Virgens Americanas",
+      "tr": "ABD Virjin Adaları",
+      "zh-CN": "维尔京群岛（美国）"
+    }
+  },
+  {
+    "iso2": "VN",
+    "iso3": "VNM",
+    "name": "Vietnam",
+    "neighbours": [
+      "CN",
+      "KH",
+      "LA"
+    ],
+    "translations": {
+      "de": "Vietnam",
+      "en": "Vietnam",
+      "es": "Vietnam",
+      "fa": "ویتنام",
+      "fr": "Viêt Nam",
+      "hr": "Vijetnam",
+      "it": "Vietnam",
+      "ja": "ベトナム",
+      "ko": "베트남",
+      "nl": "Vietnam",
+      "pt": "Vietname",
+      "pt-BR": "Vietnã",
+      "tr": "Vietnam",
+      "zh-CN": "越南"
+    }
+  },
+  {
+    "iso2": "VU",
+    "iso3": "VUT",
+    "name": "Vanuatu",
+    "neighbours": [],
+    "translations": {
+      "de": "Vanuatu",
+      "en": "Vanuatu",
+      "es": "Vanuatu",
+      "fa": "وانواتو",
+      "fr": "Vanuatu",
+      "hr": "Vanuatu",
+      "it": "Vanuatu",
+      "ja": "バヌアツ",
+      "ko": "바누아투",
+      "nl": "Vanuatu",
+      "pt": "Vanuatu",
+      "pt-BR": "Vanuatu",
+      "tr": "Vanuatu",
+      "zh-CN": "瓦努阿图"
+    }
+  },
+  {
+    "iso2": "WF",
+    "iso3": "WLF",
+    "name": "Wallis And Futuna",
+    "neighbours": [],
+    "translations": {
+      "de": "Wallis und Futuna",
+      "en": "Wallis and Futuna",
+      "es": "Wallis y Futuna",
+      "fa": "والیس و فوتونا",
+      "fr": "Wallis-et-Futuna",
+      "hr": "Wallis i Fortuna",
+      "it": "Wallis e Futuna",
+      "ja": "ウォリス・フツナ",
+      "ko": "왈리스 푸투나",
+      "nl": "Wallis en Futuna",
+      "pt": "Wallis e Futuna",
+      "pt-BR": "Wallis e Futuna",
+      "tr": "Wallis ve Futuna",
+      "zh-CN": "瓦利斯群岛和富图纳群岛"
+    }
+  },
+  {
+    "iso2": "WS",
+    "iso3": "WSM",
+    "name": "Samoa",
+    "neighbours": [],
+    "translations": {
+      "de": "Samoa",
+      "en": "Samoa",
+      "es": "Samoa",
+      "fa": "ساموآ",
+      "fr": "Samoa",
+      "hr": "Samoa",
+      "it": "Samoa",
+      "ja": "サモア",
+      "ko": "사모아",
+      "nl": "Samoa",
+      "pt": "Samoa",
+      "pt-BR": "Samoa",
+      "tr": "Samoa",
+      "zh-CN": "萨摩亚"
+    }
+  },
+  {
+    "iso2": "XK",
+    "iso3": "XKX",
+    "name": "Kosovo",
+    "neighbours": [
+      "AL",
+      "ME",
+      "MK",
+      "RS"
+    ],
+    "translations": {
+      "de": null,
+      "en": "Kosovo",
+      "es": null,
+      "fa": null,
+      "fr": null,
+      "hr": null,
+      "it": null,
+      "ja": null,
+      "ko": "코소보",
+      "nl": null,
+      "pt": null,
+      "pt-BR": null,
+      "tr": "Kosova",
+      "zh-CN": "科索沃"
+    }
+  },
+  {
+    "iso2": "YE",
+    "iso3": "YEM",
+    "name": "Yemen",
+    "neighbours": [
+      "OM",
+      "SA"
+    ],
+    "translations": {
+      "de": "Jemen",
+      "en": "Yemen",
+      "es": "Yemen",
+      "fa": "یمن",
+      "fr": "Yémen",
+      "hr": "Jemen",
+      "it": "Yemen",
+      "ja": "イエメン",
+      "ko": "예멘",
+      "nl": "Jemen",
+      "pt": "Iémen",
+      "pt-BR": "Iêmen",
+      "tr": "Yemen",
+      "zh-CN": "也门"
+    }
+  },
+  {
+    "iso2": "YT",
+    "iso3": "MYT",
+    "name": "Mayotte",
+    "neighbours": [],
+    "translations": {
+      "de": "Mayotte",
+      "en": "Mayotte",
+      "es": "Mayotte",
+      "fa": "مایوت",
+      "fr": "Mayotte",
+      "hr": "Mayotte",
+      "it": "Mayotte",
+      "ja": "マヨット",
+      "ko": "마요트",
+      "nl": "Mayotte",
+      "pt": "Mayotte",
+      "pt-BR": "Mayotte",
+      "tr": "Mayotte",
+      "zh-CN": "马约特"
+    }
+  },
+  {
+    "iso2": "ZA",
+    "iso3": "ZAF",
+    "name": "South Africa",
+    "neighbours": [
+      "BW",
+      "LS",
+      "MZ",
+      "NA",
+      "SZ",
+      "ZW"
+    ],
+    "translations": {
+      "de": "Republik Südafrika",
+      "en": "South Africa",
+      "es": "República de Sudáfrica",
+      "fa": "آفریقای جنوبی",
+      "fr": "Afrique du Sud",
+      "hr": "Južnoafrička Republika",
+      "it": "Sud Africa",
+      "ja": "南アフリカ",
+      "ko": "남아프리카 공화국",
+      "nl": "Zuid-Afrika",
+      "pt": "República Sul-Africana",
+      "pt-BR": "República Sul-Africana",
+      "tr": "Güney Afrika",
+      "zh-CN": "南非"
+    }
+  },
+  {
+    "iso2": "ZM",
+    "iso3": "ZMB",
+    "name": "Zambia",
+    "neighbours": [
+      "AO",
+      "CD",
+      "MW",
+      "MZ",
+      "NA",
+      "TZ",
+      "ZW"
+    ],
+    "translations": {
+      "de": "Sambia",
+      "en": "Zambia",
+      "es": "Zambia",
+      "fa": "زامبیا",
+      "fr": "Zambie",
+      "hr": "Zambija",
+      "it": "Zambia",
+      "ja": "ザンビア",
+      "ko": "잠비아",
+      "nl": "Zambia",
+      "pt": "Zâmbia",
+      "pt-BR": "Zâmbia",
+      "tr": "Zambiya",
+      "zh-CN": "赞比亚"
+    }
+  },
+  {
+    "iso2": "ZW",
+    "iso3": "ZWE",
+    "name": "Zimbabwe",
+    "neighbours": [
+      "BW",
+      "MZ",
+      "ZA",
+      "ZM"
+    ],
+    "translations": {
+      "de": "Simbabwe",
+      "en": "Zimbabwe",
+      "es": "Zimbabue",
+      "fa": "زیمبابوه",
+      "fr": "Zimbabwe",
+      "hr": "Zimbabve",
+      "it": "Zimbabwe",
+      "ja": "ジンバブエ",
+      "ko": "짐바브웨",
+      "nl": "Zimbabwe",
+      "pt": "Zimbabué",
+      "pt-BR": "Zimbabwe",
+      "tr": "Zimbabve",
+      "zh-CN": "津巴布韦"
+    }
+  }
+]

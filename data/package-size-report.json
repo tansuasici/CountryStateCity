@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
   "policyVersion": "core-package:v2",
-  "packageVersion": "4.1.0",
+  "packageVersion": "4.2.0",
   "measuredAt": "2026-08-08T00:00:00.000Z",
   "passed": true,
   "measurement": {
-    "packedBytes": 2303554,
-    "unpackedBytes": 11430121,
-    "files": 26,
-    "browserEntrypointBytes": 40539
+    "packedBytes": 2366930,
+    "unpackedBytes": 11670286,
+    "files": 28,
+    "browserEntrypointBytes": 81419
   },
   "budgets": {
     "maximumPackedBytes": 2500000,
     "maximumUnpackedBytes": 12500000,
-    "maximumBrowserEntrypointBytes": 45000,
+    "maximumBrowserEntrypointBytes": 90000,
     "maximumFiles": 32
   },
   "reductionBaseline": {
     "previousUnpackedBytes": 165785789,
-    "currentUnpackedBytes": 11430121,
-    "bytesRemoved": 154355668,
-    "reductionPercent": 93.11
+    "currentUnpackedBytes": 11670286,
+    "bytesRemoved": 154115503,
+    "reductionPercent": 92.96
   },
   "largestFiles": [
     {
@@ -44,20 +44,24 @@
       "bytes": 552471
     },
     {
-      "file": "data/production-manifest.json",
-      "bytes": 74225
-    },
-    {
       "file": "countrystatecity-npm/dist/index.node.cjs",
-      "bytes": 68091
+      "bytes": 122434
     },
     {
       "file": "countrystatecity-npm/dist/index.node.mjs",
-      "bytes": 66338
+      "bytes": 121322
+    },
+    {
+      "file": "countrystatecity-npm/dist/countries-lite.js",
+      "bytes": 84966
     },
     {
       "file": "countrystatecity-npm/dist/index.browser.js",
-      "bytes": 40539
+      "bytes": 81419
+    },
+    {
+      "file": "data/production-manifest.json",
+      "bytes": 74225
     },
     {
       "file": "data/README.md",
@@ -65,29 +69,27 @@
     },
     {
       "file": "README.md",
-      "bytes": 16015
+      "bytes": 16719
     },
     {
       "file": "countrystatecity-npm/README.md",
-      "bytes": 12649
+      "bytes": 13412
     },
     {
       "file": "package.json",
-      "bytes": 11452
+      "bytes": 11735
     },
     {
       "file": "countrystatecity-npm/dist/types.d.ts",
       "bytes": 9575
-    },
-    {
-      "file": "countrystatecity-npm/dist/index.d.ts",
-      "bytes": 5710
     }
   ],
   "violations": [],
   "decisions": {
     "node": "The Node entrypoint reconstructs full City objects lazily from the single column-oriented city asset instead of publishing the 89 MB canonical city source.",
     "browser": "The browser entrypoint references package JSON assets with import attributes; it no longer embeds a second copy of country, state, city, district, or coverage data.",
+    "dependencies": "Since 4.2 the package has no runtime dependencies: XML is written by the package itself and the js-yaml dump code is bundled into each entrypoint (about 40 kB of the browser entrypoint), so installs no longer pull js-yaml, argparse, xml-js and sax.",
+    "countriesLite": "The countries-lite entrypoint inlines the 250 country rows (ISO codes, name, neighbours, translations) into one self-contained ES module that needs no JSON import attributes and never loads states, cities or the formatters.",
     "mcp": "Since 4.0 the MCP server is the separate @tansuasici/country-state-city-mcp package, which depends on this package and reads its data files.",
     "countryShards": "Per-country shards remain deterministic repository/CDN artifacts but are excluded from the core npm package because shipping them beside the all-city asset would duplicate the dataset. A future optional shards package can publish them without changing the core API.",
     "auditEvidence": "Large verification evidence such as the 39 MB per-city Wikidata QID report remains available in the source repository and release artifacts, not in the runtime package."

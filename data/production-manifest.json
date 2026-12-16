@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "dataVersion": "sha256:592a1fbc8f9df996465bd5dc2ca572772a177ea24fcfec4b9b7812e258c33144",
-  "packageVersion": "4.1.0",
-  "generatedAt": "2026-12-16T00:12:15.205Z",
+  "dataVersion": "sha256:6b9da519a73cff8cd84e82f9fd0b25475743d58cae15b00043a2db80fa8b5c16",
+  "packageVersion": "4.2.0",
+  "generatedAt": "2026-12-16T01:11:37.522Z",
   "counts": {
     "countries": 250,
     "states": 4963,
@@ -1786,7 +1786,7 @@
     }
   },
   "digestAlgorithm": "sha256(file-path + NUL + file-sha256 + LF)",
-  "digest": "592a1fbc8f9df996465bd5dc2ca572772a177ea24fcfec4b9b7812e258c33144",
+  "digest": "6b9da519a73cff8cd84e82f9fd0b25475743d58cae15b00043a2db80fa8b5c16",
   "files": [
     {
       "file": "countrystatecity-npm/data/cities/ad.json",
@@ -2761,7 +2761,7 @@
     {
       "file": "countrystatecity-npm/data/country.json",
       "bytes": 556886,
-      "sha256": "afbfcb7a8e736730f46e7e5649f081db93b41fcae59f2a8dc64027270b131b32"
+      "sha256": "601daae746787619872ff505676907f903f7b919bce334ce42d85ba64c43904e"
     },
     {
       "file": "countrystatecity-npm/data/state.json",
@@ -2791,7 +2791,7 @@
     {
       "file": "data/country.json",
       "bytes": 556886,
-      "sha256": "afbfcb7a8e736730f46e7e5649f081db93b41fcae59f2a8dc64027270b131b32"
+      "sha256": "601daae746787619872ff505676907f903f7b919bce334ce42d85ba64c43904e"
     },
     {
       "file": "data/coverage-policy.json",
@@ -2805,8 +2805,8 @@
     },
     {
       "file": "data/distribution-manifest.json",
-      "bytes": 38030,
-      "sha256": "932019b8766cba617939b80ed9b0afee2ce690af5d945a4e2df4c191316001f9"
+      "bytes": 38201,
+      "sha256": "7fbba756273e58322caba93d1894f950f7339b412568dbd413819d7bb98cdeee"
     },
     {
       "file": "data/entity-level-policy.json",

@@ -46,7 +46,7 @@ interface Country {
   postalCodeFormat: string | null; // "#####" (# digit, @ letter)
   postalCodeRegex: string | null; // "^(\\d{5})$"
   languages: string[]; // ["tr-TR", "ku", "diq", "az", "av"], most spoken first
-  neighbours: string[]; // ISO2 codes of land neighbours: ["SY", "GE", ...]
+  neighbours: string[]; // ISO2 codes of land neighbours, sorted: ["AM", "AZ", ...]
 }
 ```
 
@@ -57,7 +57,9 @@ interface Country {
 [countryInfo](https://download.geonames.org/export/dump/countryInfo.txt) file
 (`data/sources/geonames-countryinfo-2026-12-15.json`, CC BY 4.0). The population figure has no
 reference year; treat it as approximate. Postal code fields are `null` for countries without
-postal codes. `getNeighbouringCountries(code)` returns the neighbours as `Country` objects. CSV
+postal codes. Since 4.2 `neighbours` is sorted by code. `getNeighbouringCountries(code)` returns
+the neighbours as `Country` objects; the `countries-lite` entry has the same lists without the rest
+of the package. CSV
 exports leave out the two list fields, as they do `timezones`.
 
 `XK` is a user-assigned code, not an officially assigned ISO 3166 code. Country name and currency changes, aliases, effective dates, and sources are versioned in `data/country-metadata-policy.json`.
@@ -97,7 +99,7 @@ exports leave out the two list fields, as they do `timezones`.
   "postalCodeFormat": "#####",
   "postalCodeRegex": "^(\\d{5})$",
   "languages": ["tr-TR", "ku", "diq", "az", "av"],
-  "neighbours": ["SY", "GE", "IQ", "IR", "GR", "AM", "AZ", "BG"]
+  "neighbours": ["AM", "AZ", "BG", "GE", "GR", "IQ", "IR", "SY"]
 }
 ```
 

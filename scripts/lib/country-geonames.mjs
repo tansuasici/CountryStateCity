@@ -70,9 +70,12 @@ export function applyGeonamesCountryFields(countries, snapshot) {
     const row = snapshot.countries[country.iso2];
     if (!row) throw new Error(`GeoNames snapshot has no row for ${country.iso2}`);
     for (const field of GEONAMES_COUNTRY_FIELDS) {
-      if (JSON.stringify(country[field]) === JSON.stringify(row[field])) continue;
-      changes.push({ id: country.id, field, before: country[field] ?? null, after: row[field] });
-      country[field] = row[field];
+      // Neighbours are stored sorted so consumers get a stable order (GeoNames lists them by
+      // border length); languages keep the GeoNames most-spoken-first order.
+      const value = field === 'neighbours' ? [...row.neighbours].sort() : row[field];
+      if (JSON.stringify(country[field]) === JSON.stringify(value)) continue;
+      changes.push({ id: country.id, field, before: country[field] ?? null, after: value });
+      country[field] = value;
     }
   }
   return changes;
@@ -105,6 +108,9 @@ export function validateGeonamesCountryFields(countries, snapshot) {
       throw new Error(`${where}: postal code format and pattern must both be set or both be null`);
     }
     if (country.postalCodeRegex !== null) new RegExp(country.postalCodeRegex);
+    if (country.neighbours.join() !== [...country.neighbours].sort().join()) {
+      throw new Error(`${where}: neighbours must be sorted`);
+    }
     for (const neighbour of country.neighbours) {
       if (!codes.has(neighbour)) throw new Error(`${where}: unknown neighbour ${neighbour}`);
       const back = countries.find((other) => other.iso2 === neighbour);

@@ -1,6 +1,6 @@
 {
   "name": "@tansuasici/country-state-city-mcp",
-  "version": "4.1.0",
+  "version": "4.2.0",
   "description": "MCP server for the Country State City world location database (250 countries, 4,963 states, 147,737 cities).",
   "type": "module",
   "bin": {
@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.30.0",
-    "@tansuasici/country-state-city": "^4.1.0",
+    "@tansuasici/country-state-city": "^4.2.0",
     "zod": "^4.4.3"
   },
   "keywords": [

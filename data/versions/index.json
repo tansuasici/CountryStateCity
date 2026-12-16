@@ -2,6 +2,20 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "releaseId": "4.1.0...4.2.0",
+      "fromVersion": "4.1.0",
+      "toVersion": "4.2.0",
+      "fromDataVersion": "sha256:287ad7a68f643d7d3872070dfd969883ccb53fd444dbffdb3437d8cb01897308",
+      "toDataVersion": "sha256:6b9da519a73cff8cd84e82f9fd0b25475743d58cae15b00043a2db80fa8b5c16",
+      "generatedAt": "2026-08-08T00:00:00.000Z",
+      "totals": {
+        "total": 0,
+        "breakingIdentity": 0,
+        "changeTypes": {}
+      },
+      "summaryUrl": "/data/versions/4.1.0...4.2.0/summary.json"
+    },
+    {
       "releaseId": "4.0.0...4.1.0",
       "fromVersion": "4.0.0",
       "toVersion": "4.1.0",

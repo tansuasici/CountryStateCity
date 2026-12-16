@@ -5,7 +5,7 @@
   "budgets": {
     "maximumPackedBytes": 2500000,
     "maximumUnpackedBytes": 12500000,
-    "maximumBrowserEntrypointBytes": 45000,
+    "maximumBrowserEntrypointBytes": 90000,
     "maximumFiles": 32
   },
   "requiredFiles": [
@@ -14,6 +14,8 @@
     "countrystatecity-npm/dist/index.node.mjs",
     "countrystatecity-npm/dist/index.d.ts",
     "countrystatecity-npm/dist/city-columns.d.ts",
+    "countrystatecity-npm/dist/countries-lite.js",
+    "countrystatecity-npm/dist/countries-lite.d.ts",
     "data/country.json",
     "data/state.json",
     "data/cities.columnar.json",
@@ -41,6 +43,8 @@
   "distributionDecisions": {
     "node": "The Node entrypoint reconstructs full City objects lazily from the single column-oriented city asset instead of publishing the 89 MB canonical city source.",
     "browser": "The browser entrypoint references package JSON assets with import attributes; it no longer embeds a second copy of country, state, city, district, or coverage data.",
+    "dependencies": "Since 4.2 the package has no runtime dependencies: XML is written by the package itself and the js-yaml dump code is bundled into each entrypoint (about 40 kB of the browser entrypoint), so installs no longer pull js-yaml, argparse, xml-js and sax.",
+    "countriesLite": "The countries-lite entrypoint inlines the 250 country rows (ISO codes, name, neighbours, translations) into one self-contained ES module that needs no JSON import attributes and never loads states, cities or the formatters.",
     "mcp": "Since 4.0 the MCP server is the separate @tansuasici/country-state-city-mcp package, which depends on this package and reads its data files.",
     "countryShards": "Per-country shards remain deterministic repository/CDN artifacts but are excluded from the core npm package because shipping them beside the all-city asset would duplicate the dataset. A future optional shards package can publish them without changing the core API.",
     "auditEvidence": "Large verification evidence such as the 39 MB per-city Wikidata QID report remains available in the source repository and release artifacts, not in the runtime package."
