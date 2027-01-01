@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "policyVersion": "core-package:v2",
-  "packageVersion": "4.2.0",
+  "packageVersion": "4.3.0",
   "measuredAt": "2026-08-08T00:00:00.000Z",
   "passed": true,
   "measurement": {
-    "packedBytes": 2366930,
-    "unpackedBytes": 11670286,
+    "packedBytes": 2372849,
+    "unpackedBytes": 11741606,
     "files": 28,
     "browserEntrypointBytes": 81419
   },
@@ -18,14 +18,14 @@
   },
   "reductionBaseline": {
     "previousUnpackedBytes": 165785789,
-    "currentUnpackedBytes": 11670286,
-    "bytesRemoved": 154115503,
-    "reductionPercent": 92.96
+    "currentUnpackedBytes": 11741606,
+    "bytesRemoved": 154044183,
+    "reductionPercent": 92.92
   },
   "largestFiles": [
     {
       "file": "data/cities.columnar.json",
-      "bytes": 4751709
+      "bytes": 4751703
     },
     {
       "file": "data/state.json",
@@ -33,7 +33,7 @@
     },
     {
       "file": "data/admin/districts/tr.json",
-      "bytes": 753596
+      "bytes": 822471
     },
     {
       "file": "data/country.json",
@@ -65,7 +65,7 @@
     },
     {
       "file": "data/README.md",
-      "bytes": 20192
+      "bytes": 21547
     },
     {
       "file": "README.md",
@@ -77,11 +77,11 @@
     },
     {
       "file": "package.json",
-      "bytes": 11735
+      "bytes": 11874
     },
     {
       "file": "countrystatecity-npm/dist/types.d.ts",
-      "bytes": 9575
+      "bytes": 9765
     }
   ],
   "violations": [],

@@ -2,7 +2,7 @@
 
 Status: **PASS**
 
-Data version: `sha256:6b9da519a73cff8cd84e82f9fd0b25475743d58cae15b00043a2db80fa8b5c16`
+Data version: `sha256:b5085ced349b058629e0fdc6d3e08bd8707ea5ff011df0705c96f4ba409d5eee`
 
 Records: 250 countries, 4963 states, 147737 cities, 973 districts.
 
@@ -263,7 +263,7 @@ Records: 250 countries, 4963 states, 147737 cities, 973 districts.
 | TO — Tonga | 5 | 8 | 0 | 0 | 0 |
 | TT — Trinidad And Tobago | 16 | 25 | 0 | 0 | 0 |
 | TN — Tunisia | 23 | 134 | 0 | 0 | 0 |
-| TR — Türkiye | 81 | 1026 | 0 | 0 | 8 |
+| TR — Türkiye | 81 | 1026 | 0 | 0 | 0 |
 | TM — Turkmenistan | 6 | 30 | 0 | 0 | 0 |
 | TC — Turks And Caicos Islands | 0 | 0 | 2 | 0 | 0 |
 | TV — Tuvalu | 8 | 9 | 0 | 0 | 0 |

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "dataVersion": "sha256:6b9da519a73cff8cd84e82f9fd0b25475743d58cae15b00043a2db80fa8b5c16",
-  "packageVersion": "4.2.0",
-  "generatedAt": "2026-12-16T01:11:37.522Z",
+  "dataVersion": "sha256:b5085ced349b058629e0fdc6d3e08bd8707ea5ff011df0705c96f4ba409d5eee",
+  "packageVersion": "4.3.0",
+  "generatedAt": "2027-01-01T11:09:48.418Z",
   "counts": {
     "countries": 250,
     "states": 4963,
@@ -1786,7 +1786,7 @@
     }
   },
   "digestAlgorithm": "sha256(file-path + NUL + file-sha256 + LF)",
-  "digest": "6b9da519a73cff8cd84e82f9fd0b25475743d58cae15b00043a2db80fa8b5c16",
+  "digest": "b5085ced349b058629e0fdc6d3e08bd8707ea5ff011df0705c96f4ba409d5eee",
   "files": [
     {
       "file": "countrystatecity-npm/data/cities/ad.json",
@@ -2186,7 +2186,7 @@
     {
       "file": "countrystatecity-npm/data/cities/index.json",
       "bytes": 8365,
-      "sha256": "66ff39fd9c9aab2c605c4aa387d4f42283ddd569faae512925eadc031d694a33"
+      "sha256": "75a4b71b3c8ec9311e5883149e9740ac521bc849b93c49068ded8a740919f3e6"
     },
     {
       "file": "countrystatecity-npm/data/cities/iq.json",
@@ -2660,8 +2660,8 @@
     },
     {
       "file": "countrystatecity-npm/data/cities/tr.json",
-      "bytes": 67563,
-      "sha256": "8b8520ef9614eec4a8048bc819e89fba13da652c58b11f98b9e41ca2902b1109"
+      "bytes": 67599,
+      "sha256": "239b25cde90231c669d0130351406036830e3df945842c19517de66aae5a40aa"
     },
     {
       "file": "countrystatecity-npm/data/cities/tt.json",
@@ -2755,8 +2755,8 @@
     },
     {
       "file": "countrystatecity-npm/data/city.json",
-      "bytes": 12002372,
-      "sha256": "195c7cf1de71fd6d9dd18471477deff67881131ceb816aa447f49bea6199a10d"
+      "bytes": 12002408,
+      "sha256": "f3cf692b009aa69b4ffdaf28be7b11041e09312241ff5e8ffd5fcbd5ebed7de5"
     },
     {
       "file": "countrystatecity-npm/data/country.json",
@@ -2770,18 +2770,18 @@
     },
     {
       "file": "data/admin/districts/tr.json",
-      "bytes": 753596,
-      "sha256": "112437b95bfb1b503de79ebb0bf066f0566a1dd581c44cf9fbdb55e21a4a7989"
+      "bytes": 822471,
+      "sha256": "42dd506a82ea4f520c21a4f2d703afb80c6602191b842072762417fe0ca82258"
     },
     {
       "file": "data/cities.columnar.json",
-      "bytes": 4751709,
-      "sha256": "2632fa205111ff75b4e4b94dab66c1c1dad3c77460a93869d611da02dbf5cb13"
+      "bytes": 4751703,
+      "sha256": "50fc97f17c80d6748064c8b0f042528b07a6067cdf136b77425f1aae2d2c7fdb"
     },
     {
       "file": "data/city.json",
-      "bytes": 89312135,
-      "sha256": "3bfd922b903e71b7b2892fb897a0543ad5506eda2a729f5422d898d5ad998168"
+      "bytes": 89312138,
+      "sha256": "cf4f5cbf4e8c2d153640a452c99ca7bbbdc5809536758b330fbe06f9648489ab"
     },
     {
       "file": "data/country-metadata-policy.json",
@@ -2806,7 +2806,7 @@
     {
       "file": "data/distribution-manifest.json",
       "bytes": 38201,
-      "sha256": "7fbba756273e58322caba93d1894f950f7339b412568dbd413819d7bb98cdeee"
+      "sha256": "6c7001ba8d44cdbd52a1aa1fb6868d8269089fe4ff707beca94c96b69128cb2a"
     },
     {
       "file": "data/entity-level-policy.json",
@@ -2820,8 +2820,8 @@
     },
     {
       "file": "data/geography/city-coordinate-policy.json",
-      "bytes": 12751,
-      "sha256": "ed951e63c10dea4af58310323d691938c3efdaa600838614e0708e85ae5a1731"
+      "bytes": 64246,
+      "sha256": "2e3e51a459af0e7a7f0e51a6d47273c3ee9471ec93df2db8c13c6c2c315776d8"
     },
     {
       "file": "data/geography/state-coordinate-policy.json",
@@ -2840,8 +2840,8 @@
     },
     {
       "file": "data/identity/wikidata-qid-verification.json",
-      "bytes": 39511527,
-      "sha256": "6f7e777d4eec88b950e6c3f94f777bc718c05e8496784a58574ea6aa12d86ec1"
+      "bytes": 39511732,
+      "sha256": "2e00db060e0e9949d49fc556f972feed1b6a7cf29ffe26b97636b60ee04c178c"
     },
     {
       "file": "data/location-display.json",
@@ -2860,13 +2860,13 @@
     },
     {
       "file": "data/migrations/tr-city-to-district.json",
-      "bytes": 350779,
-      "sha256": "2f4d732820c2860c6fc4de998e840877cb5f124683c6853d726ea7be4b0fdb8b"
+      "bytes": 350781,
+      "sha256": "f646e044b600f1819a7095556a049eecf2058713e11925f62a68ce54d2b9fbab"
     },
     {
       "file": "data/provenance.json",
-      "bytes": 17549,
-      "sha256": "1d15b133490a6cc053b8b4b2753274763f4138f08341c65a61f599d13e487f03"
+      "bytes": 20193,
+      "sha256": "34040e1b87a879370c39d0fc4acf666fcab0d74555cb0bbc456ea6b6941d3d13"
     },
     {
       "file": "data/quality-exceptions.json",

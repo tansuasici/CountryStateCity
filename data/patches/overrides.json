@@ -1461,6 +1461,895 @@
       "reason": "Use the official Turkish spelling, matching the subdivision display metadata",
       "sourceUrl": "https://www.icisleri.gov.tr",
       "license": "ISO-3166-reference"
+    },
+    {
+      "entity": "city",
+      "id": 108901,
+      "operation": "merge",
+      "changes": {
+        "name": "İnegöl"
+      },
+      "reason": "Restore the Turkish spelling used by GeoNames and the official district list",
+      "sourceUrl": "https://www.geonames.org/7732332",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "entity": "city",
+      "id": 108631,
+      "operation": "merge",
+      "changes": {
+        "name": "Ümraniye"
+      },
+      "reason": "Restore the Turkish spelling used by GeoNames and the official district list",
+      "sourceUrl": "https://www.geonames.org/7732588",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "entity": "city",
+      "id": 107170,
+      "operation": "merge",
+      "changes": {
+        "latitude": "37.42472222",
+        "longitude": "37.69277778"
+      },
+      "reason": "The previous point for Araban (Gaziantep) was 8.42 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q623678.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107171,
+      "operation": "merge",
+      "changes": {
+        "latitude": "40.93582140",
+        "longitude": "40.05804060"
+      },
+      "reason": "The previous point for Araklı (Trabzon) was 23.63 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q764830.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107191,
+      "operation": "merge",
+      "changes": {
+        "latitude": "40.95000000",
+        "longitude": "39.93333333"
+      },
+      "reason": "The previous point for Arsin (Trabzon) was 9.6 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2248665.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107257,
+      "operation": "merge",
+      "changes": {
+        "latitude": "41.56541944",
+        "longitude": "35.89524167"
+      },
+      "reason": "The previous point for Bafra (Samsun) was 12.96 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q799805.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107292,
+      "operation": "merge",
+      "changes": {
+        "latitude": "38.42277778",
+        "longitude": "38.36555556"
+      },
+      "reason": "The previous point for Battalgazi (Malatya) was 8.76 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q810916.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107309,
+      "operation": "merge",
+      "changes": {
+        "latitude": "37.91666667",
+        "longitude": "40.18333333"
+      },
+      "reason": "The previous point for Bağlar (Diyarbakır) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q812731.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107314,
+      "operation": "merge",
+      "changes": {
+        "latitude": "40.71292760",
+        "longitude": "29.92869750"
+      },
+      "reason": "The previous point for Başiskele (Kocaeli) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2670796.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107399,
+      "operation": "merge",
+      "changes": {
+        "latitude": "38.38861111",
+        "longitude": "27.17194444"
+      },
+      "reason": "The previous point for Buca (İzmir) was 8.48 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2672826.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107442,
+      "operation": "merge",
+      "changes": {
+        "latitude": "36.76583333",
+        "longitude": "28.80277778"
+      },
+      "reason": "The previous point for Dalaman (Muğla) was 8.23 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q847295.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107458,
+      "operation": "merge",
+      "changes": {
+        "latitude": "36.19972229",
+        "longitude": "36.15416718"
+      },
+      "reason": "The previous point for Defne (Hatay) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16834782.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107475,
+      "operation": "merge",
+      "changes": {
+        "latitude": "40.73886460",
+        "longitude": "38.44911210"
+      },
+      "reason": "The previous point for Dereli (Giresun) was 14.82 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2670799.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107485,
+      "operation": "merge",
+      "changes": {
+        "latitude": "38.39055556",
+        "longitude": "35.49222222"
+      },
+      "reason": "The previous point for Develi (Kayseri) was 16.11 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1012921.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107529,
+      "operation": "merge",
+      "changes": {
+        "latitude": "37.58333333",
+        "longitude": "36.93333333"
+      },
+      "reason": "The previous point for Dulkadiroğlu (Kahramanmaraş) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16836177.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107583,
+      "operation": "merge",
+      "changes": {
+        "latitude": "39.03111111",
+        "longitude": "43.35972222"
+      },
+      "reason": "The previous point for Erciş (Van) was 13.85 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q695365.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107590,
+      "operation": "merge",
+      "changes": {
+        "latitude": "41.27955160",
+        "longitude": "31.42296720"
+      },
+      "reason": "The previous point for Karadeniz Ereğli (Zonguldak) was 15.94 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1012887.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107594,
+      "operation": "merge",
+      "changes": {
+        "latitude": "41.18773550",
+        "longitude": "27.76777960"
+      },
+      "reason": "The previous point for Ergene (Tekirdağ) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16957420.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107621,
+      "operation": "merge",
+      "changes": {
+        "latitude": "37.14831850",
+        "longitude": "38.78299520"
+      },
+      "reason": "The previous point for Eyyübiye (Şanlıurfa) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16957471.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107641,
+      "operation": "merge",
+      "changes": {
+        "latitude": "36.30169444",
+        "longitude": "30.14550000"
+      },
+      "reason": "The previous point for Finike (Antalya) was 15.65 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1012894.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107660,
+      "operation": "merge",
+      "changes": {
+        "latitude": "40.43083333",
+        "longitude": "29.15972222"
+      },
+      "reason": "The previous point for Gemlik (Bursa) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q753752.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107665,
+      "operation": "merge",
+      "changes": {
+        "latitude": "40.80055556",
+        "longitude": "32.19861111"
+      },
+      "reason": "The previous point for Gerede (Bolu) was 13.81 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q290634.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107666,
+      "operation": "merge",
+      "changes": {
+        "latitude": "38.02861111",
+        "longitude": "39.03277778"
+      },
+      "reason": "The previous point for Gerger (Adıyaman) was 8.95 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q963493.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107690,
+      "operation": "merge",
+      "changes": {
+        "latitude": "40.71692470",
+        "longitude": "29.81958800"
+      },
+      "reason": "The previous point for Gölcük (Kocaeli) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.openstreetmap.org/node/251431533",
+      "license": "ODbL-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107777,
+      "operation": "merge",
+      "changes": {
+        "latitude": "37.16748690",
+        "longitude": "38.79555970"
+      },
+      "reason": "The previous point for Haliliye (Şanlıurfa) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16841546.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107870,
+      "operation": "merge",
+      "changes": {
+        "latitude": "38.41611111",
+        "longitude": "38.76666667"
+      },
+      "reason": "The previous point for Kale (Malatya) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1027176.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107899,
+      "operation": "merge",
+      "changes": {
+        "latitude": "39.97250000",
+        "longitude": "44.17277778"
+      },
+      "reason": "The previous point for Karakoyunlu (Iğdır) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1023272.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107903,
+      "operation": "merge",
+      "changes": {
+        "latitude": "37.20465200",
+        "longitude": "38.79585110"
+      },
+      "reason": "The previous point for Karaköprü (Şanlıurfa) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.openstreetmap.org/node/2291050947",
+      "license": "ODbL-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107917,
+      "operation": "merge",
+      "changes": {
+        "latitude": "37.86805556",
+        "longitude": "32.52888889"
+      },
+      "reason": "The previous point for Karatay (Konya) was 40.93 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q3123558.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108010,
+      "operation": "merge",
+      "changes": {
+        "latitude": "38.73555556",
+        "longitude": "35.47972222"
+      },
+      "reason": "The previous point for Kocasinan (Kayseri) was 19.96 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2355838.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108051,
+      "operation": "merge",
+      "changes": {
+        "latitude": "36.36666667",
+        "longitude": "30.28333333"
+      },
+      "reason": "The previous point for Kumluca (Antalya) was 23.23 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1004471.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108095,
+      "operation": "merge",
+      "changes": {
+        "latitude": "41.02194444",
+        "longitude": "28.77722222"
+      },
+      "reason": "The previous point for Küçükçekmece (İstanbul) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q639240.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108165,
+      "operation": "merge",
+      "changes": {
+        "latitude": "40.81204240",
+        "longitude": "39.61271530"
+      },
+      "reason": "The previous point for Maçka (Trabzon) was 9.97 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q938562.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108169,
+      "operation": "merge",
+      "changes": {
+        "latitude": "38.72027778",
+        "longitude": "35.50027778"
+      },
+      "reason": "The previous point for Melikgazi (Kayseri) was 15.29 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2670975.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108204,
+      "operation": "merge",
+      "changes": {
+        "latitude": "36.75000000",
+        "longitude": "34.53333333"
+      },
+      "reason": "The previous point for Mezitli (Mersin) was 17.87 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1367930.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108217,
+      "operation": "merge",
+      "changes": {
+        "latitude": "40.37527778",
+        "longitude": "28.88388889"
+      },
+      "reason": "The previous point for Mudanya (Bursa) was 10.84 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q856171.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108232,
+      "operation": "merge",
+      "changes": {
+        "latitude": "36.64583333",
+        "longitude": "33.43750000"
+      },
+      "reason": "The previous point for Mut (Mersin) was 9.69 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q94637.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108282,
+      "operation": "merge",
+      "changes": {
+        "latitude": "41.00000000",
+        "longitude": "39.71670000"
+      },
+      "reason": "The previous point for Ortahisar (Trabzon) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16258125.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108293,
+      "operation": "merge",
+      "changes": {
+        "latitude": "40.21916667",
+        "longitude": "29.04138889"
+      },
+      "reason": "The previous point for Osmangazi (Bursa) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1023140.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108427,
+      "operation": "merge",
+      "changes": {
+        "latitude": "37.88138900",
+        "longitude": "32.49222200"
+      },
+      "reason": "The previous point for Selçuklu (Konya) was 20.21 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2674097.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108441,
+      "operation": "merge",
+      "changes": {
+        "latitude": "36.91666667",
+        "longitude": "31.10000000"
+      },
+      "reason": "The previous point for Serik (Antalya) was 19.73 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1012849.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108452,
+      "operation": "merge",
+      "changes": {
+        "latitude": "36.98305556",
+        "longitude": "35.33277778"
+      },
+      "reason": "The previous point for Seyhan (Adana) was 10.79 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q524349.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108460,
+      "operation": "merge",
+      "changes": {
+        "latitude": "41.07388889",
+        "longitude": "28.24638889"
+      },
+      "reason": "The previous point for Silivri (İstanbul) was 12.55 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q732028.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108495,
+      "operation": "merge",
+      "changes": {
+        "latitude": "41.10371000",
+        "longitude": "28.87217000"
+      },
+      "reason": "The previous point for Sultangazi (İstanbul) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q268747.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108505,
+      "operation": "merge",
+      "changes": {
+        "latitude": "40.16100000",
+        "longitude": "34.37700000"
+      },
+      "reason": "The previous point for Sungurlu (Çorum) was 8.29 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1012915.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108522,
+      "operation": "merge",
+      "changes": {
+        "latitude": "40.98330000",
+        "longitude": "27.51670000"
+      },
+      "reason": "The previous point for Süleymanpaşa (Tekirdağ) was 17.91 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16897309.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108604,
+      "operation": "merge",
+      "changes": {
+        "latitude": "38.46277778",
+        "longitude": "39.86277778"
+      },
+      "reason": "The previous point for Alacakaya (Elazığ) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1019868.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108613,
+      "operation": "merge",
+      "changes": {
+        "latitude": "38.52117800",
+        "longitude": "43.34909300"
+      },
+      "reason": "The previous point for Tuşba (Van) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16968873.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108628,
+      "operation": "merge",
+      "changes": {
+        "latitude": "37.54666667",
+        "longitude": "34.48444444"
+      },
+      "reason": "The previous point for Ulukışla (Niğde) was 9.23 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1018537.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108663,
+      "operation": "merge",
+      "changes": {
+        "latitude": "39.90500000",
+        "longitude": "41.27305556"
+      },
+      "reason": "The previous point for Yakutiye (Erzurum) was 9.72 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2577943.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108703,
+      "operation": "merge",
+      "changes": {
+        "latitude": "39.96614450",
+        "longitude": "32.80875180"
+      },
+      "reason": "The previous point for Yenimahalle (Ankara) was 10.23 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1865363.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108716,
+      "operation": "merge",
+      "changes": {
+        "latitude": "37.93333333",
+        "longitude": "40.23333333"
+      },
+      "reason": "The previous point for Yenişehir (Diyarbakır) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q990218.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108745,
+      "operation": "merge",
+      "changes": {
+        "latitude": "36.98555556",
+        "longitude": "35.33722222"
+      },
+      "reason": "The previous point for Yüreğir (Adana) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q765123.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108746,
+      "operation": "merge",
+      "changes": {
+        "latitude": "40.19009880",
+        "longitude": "29.09765300"
+      },
+      "reason": "The previous point for Yıldırım İlçesi (Bursa) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2598734.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108788,
+      "operation": "merge",
+      "changes": {
+        "latitude": "41.14250000",
+        "longitude": "28.45833333"
+      },
+      "reason": "The previous point for Çatalca (İstanbul) was 16.95 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q272681.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108840,
+      "operation": "merge",
+      "changes": {
+        "latitude": "38.49666667",
+        "longitude": "27.06388889"
+      },
+      "reason": "The previous point for Çiğli (İzmir) was 8.59 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1908058.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108848,
+      "operation": "merge",
+      "changes": {
+        "latitude": "37.04939000",
+        "longitude": "35.27102000"
+      },
+      "reason": "The previous point for Çukurova (Adana) was 12.93 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q272948.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108908,
+      "operation": "merge",
+      "changes": {
+        "latitude": "38.49026400",
+        "longitude": "43.39730700"
+      },
+      "reason": "The previous point for İpekyolu (Van) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16848468.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108912,
+      "operation": "merge",
+      "changes": {
+        "latitude": "38.86222222",
+        "longitude": "30.75500000"
+      },
+      "reason": "The previous point for İscehisar (Afyonkarahisar) was 8.67 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1947477.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108917,
+      "operation": "merge",
+      "changes": {
+        "latitude": "37.02638889",
+        "longitude": "36.63222222"
+      },
+      "reason": "The previous point for İslahiye (Gaziantep) was 9.32 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q344115.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108946,
+      "operation": "merge",
+      "changes": {
+        "latitude": "37.07472222",
+        "longitude": "37.39750000"
+      },
+      "reason": "The previous point for Şehitkamil (Gaziantep) was 11.39 km from the district centre. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q388703.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108963,
+      "operation": "merge",
+      "changes": {
+        "latitude": "41.05944444",
+        "longitude": "28.98694444"
+      },
+      "reason": "The previous point for Şişli (İstanbul) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q390637.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 153355,
+      "operation": "merge",
+      "changes": {
+        "latitude": "37.08125300",
+        "longitude": "44.31198100"
+      },
+      "reason": "The previous point for Derecik (Hakkâri) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1199986.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 900004,
+      "operation": "merge",
+      "changes": {
+        "latitude": "41.04583333",
+        "longitude": "41.00527778"
+      },
+      "reason": "The previous point for Çamlıhemşin (Rize) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2670821.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 900006,
+      "operation": "merge",
+      "changes": {
+        "latitude": "41.02472222",
+        "longitude": "40.42555556"
+      },
+      "reason": "The previous point for Derepazarı (Rize) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2670684.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 900100,
+      "operation": "merge",
+      "changes": {
+        "latitude": "41.94657190",
+        "longitude": "34.58787290"
+      },
+      "reason": "The previous point for Ayancık (Sinop) fell outside its own district boundary. The corrected point is inside the district polygon.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q792769.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 999001,
+      "operation": "merge",
+      "changes": {
+        "wikiDataId": "Q16836589"
+      },
+      "reason": "Replace Q170457 with the district item tagged on the matching OpenStreetMap relation",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16836589.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107233,
+      "operation": "merge",
+      "changes": {
+        "wikiDataId": "Q793383"
+      },
+      "reason": "Replace Q793377 with the district item tagged on the matching OpenStreetMap relation",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q793383.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 999002,
+      "operation": "merge",
+      "changes": {
+        "wikiDataId": "Q16852358"
+      },
+      "reason": "Replace Q5000000 with the district item tagged on the matching OpenStreetMap relation",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16852358.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 153355,
+      "operation": "merge",
+      "changes": {
+        "wikiDataId": "Q1199986"
+      },
+      "reason": "Replace Q1894031 with the district item tagged on the matching OpenStreetMap relation",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1199986.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 999003,
+      "operation": "merge",
+      "changes": {
+        "wikiDataId": "Q840957"
+      },
+      "reason": "Replace Q1022699 with the district item tagged on the matching OpenStreetMap relation",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q840957.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107767,
+      "operation": "merge",
+      "changes": {
+        "wikiDataId": "Q785077"
+      },
+      "reason": "Replace Q736588 with the district item tagged on the matching OpenStreetMap relation",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q785077.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 107910,
+      "operation": "merge",
+      "changes": {
+        "wikiDataId": "Q1728980"
+      },
+      "reason": "Replace Q2248693 with the district item tagged on the matching OpenStreetMap relation",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1728980.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 108055,
+      "operation": "merge",
+      "changes": {
+        "wikiDataId": "Q1004659"
+      },
+      "reason": "Replace Q1792040 with the district item tagged on the matching OpenStreetMap relation",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1004659.json",
+      "license": "CC0-1.0"
+    },
+    {
+      "entity": "city",
+      "id": 900100,
+      "operation": "merge",
+      "changes": {
+        "wikiDataId": "Q792769"
+      },
+      "reason": "Replace Q1018822 with the district item tagged on the matching OpenStreetMap relation",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q792769.json",
+      "license": "CC0-1.0"
     }
   ]
 }
