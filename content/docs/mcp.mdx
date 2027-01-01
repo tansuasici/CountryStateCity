@@ -4,7 +4,7 @@ description: Connect Country State City data to Claude Desktop and other AI assi
 ---
 
 import { Callout } from 'fumadocs-ui/components/callout';
-import { Steps, Step } from 'fumadocs-ui/components/steps';
+import { Tab, Tabs } from 'fumadocs-ui/components/tabs';
 
 ## Overview
 
@@ -16,13 +16,27 @@ The **Model Context Protocol (MCP)** integration allows you to connect location 
   name as shown below. The command installed globally is still `country-state-city-mcp`.
 </Callout>
 
-## Setup
+## Requirements
 
-<Steps>
+- Node.js 22 or newer (`node -v`). `npx` comes with Node.
+- An MCP client: Claude Desktop, Claude Code, Cursor, VS Code, Windsurf or any client that runs
+  local stdio servers.
 
-### Add to Claude Desktop
+The server is the npm package `@tansuasici/country-state-city-mcp`. It installs the core package
+`@tansuasici/country-state-city` with the same version and reads the data from it, so no API key
+or network service is needed.
 
-Open your Claude Desktop configuration file and add:
+## Install
+
+<Tabs items={['Claude Desktop', 'Claude Code', 'Cursor', 'VS Code', 'Windsurf']}>
+<Tab value="Claude Desktop">
+
+Open **Settings → Developer → Edit Config**, or open the file directly:
+
+- macOS: `~/Library/Application Support/Claude/claude_desktop_config.json`
+- Windows: `%APPDATA%\Claude\claude_desktop_config.json`
+
+Add the server and restart Claude Desktop:
 
 ```json title="claude_desktop_config.json"
 {
@@ -35,19 +49,112 @@ Open your Claude Desktop configuration file and add:
 }
 ```
 
-### Restart Claude Desktop
+</Tab>
+<Tab value="Claude Code">
 
-After saving the config, restart Claude Desktop to load the MCP server.
+```bash
+claude mcp add country-state-city -- npx -y @tansuasici/country-state-city-mcp
+```
 
-### Start querying
+Add `--scope project` to write it to the project's `.mcp.json` and share it with your team.
+`claude mcp list` shows whether the server is connected.
 
-Ask Claude questions like:
+</Tab>
+<Tab value="Cursor">
+
+Add the server to `~/.cursor/mcp.json` (all projects) or `.cursor/mcp.json` (one project):
+
+```json title="mcp.json"
+{
+  "mcpServers": {
+    "country-state-city": {
+      "command": "npx",
+      "args": ["-y", "@tansuasici/country-state-city-mcp"]
+    }
+  }
+}
+```
+
+</Tab>
+<Tab value="VS Code">
+
+Add the server to `.vscode/mcp.json` in your workspace and start it from the file or the
+**MCP: List Servers** command:
+
+```json title=".vscode/mcp.json"
+{
+  "servers": {
+    "country-state-city": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@tansuasici/country-state-city-mcp"]
+    }
+  }
+}
+```
+
+</Tab>
+<Tab value="Windsurf">
+
+Add the server to `~/.codeium/windsurf/mcp_config.json` and refresh the MCP servers list:
+
+```json title="mcp_config.json"
+{
+  "mcpServers": {
+    "country-state-city": {
+      "command": "npx",
+      "args": ["-y", "@tansuasici/country-state-city-mcp"]
+    }
+  }
+}
+```
+
+</Tab>
+</Tabs>
+
+### Global install
+
+If you prefer not to run `npx` on every start, install the command once and point the client at it:
+
+```bash
+npm install -g @tansuasici/country-state-city-mcp
+```
+
+```json
+{
+  "mcpServers": {
+    "country-state-city": { "command": "country-state-city-mcp" }
+  }
+}
+```
+
+### Pin a version
+
+The data changes between releases. To keep answers reproducible, pin the version in `args`, for
+example `"@tansuasici/country-state-city-mcp@4.3.0"`. The `country-state-city://snapshot` resource
+reports the exact package version and data digest the server is using.
+
+## Try it
+
+Ask your assistant questions like:
 
 - _"What are the top 5 countries in Europe by number of states?"_
 - _"Show me all cities in Istanbul"_
 - _"What currency does Japan use?"_
 
-</Steps>
+## Troubleshooting
+
+- **The server does not appear.** Restart the client after editing its config and check the JSON
+  is valid. The first start downloads the packages, so it can take a few seconds.
+- **`npx` is not found on Windows.** Use `"command": "cmd"` with
+  `"args": ["/c", "npx", "-y", "@tansuasici/country-state-city-mcp"]`.
+- **Errors about the Node version.** The server needs Node.js 22 or newer. Clients start `npx` from
+  your login `PATH`, so check which Node that resolves to.
+- **Test it outside a client.** The MCP Inspector lists the tools and lets you call them:
+
+  ```bash
+  npx @modelcontextprotocol/inspector npx -y @tansuasici/country-state-city-mcp
+  ```
 
 ## Available Tools
 

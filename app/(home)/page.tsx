@@ -51,7 +51,8 @@ const capabilityRows = [
   {
     index: '03',
     title: 'Natural-language access',
-    description: 'Use the included MCP server from compatible AI assistants and developer tools.',
+    description:
+      'Connect Claude, Cursor, VS Code and other AI assistants through the MCP server package.',
     icon: Sparkles,
   },
 ];

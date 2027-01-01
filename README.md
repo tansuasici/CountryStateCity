@@ -35,7 +35,7 @@ Country State City provides a versioned dataset of 250 countries and territories
 - **Ranked location search** — Canonical names, aliases, transliterations, typo tolerance, match reasons, and stable IDs
 - **Nearest-centre lookup** — Lazy spatial indexes, batch queries, antimeridian handling, distance, and confidence metadata
 - **Timezone utilities** — Observe IANA timezone offsets for a specific instant instead of relying on stale stored offsets
-- **Explicit Türkiye districts** — 973 current districts with province parents, legacy aliases, open source IDs, and centre-coordinate review status
+- **Explicit Türkiye districts** — 973 current districts with province parents, legacy aliases, open source IDs, HDX COD-AB P-codes, and centres checked against the district boundaries
 - **Optional boundary layers** — Versioned Türkiye admin-1/admin-2 GeoJSON downloads and a lazy overview TopoJSON export
 - **Auditable quality** — Machine-readable coverage, provenance, normalization, package-budget, and migration reports
 - **Interactive Playground** — Test the API at the live demo

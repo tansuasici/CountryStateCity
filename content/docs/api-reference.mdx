@@ -17,11 +17,11 @@ Collection methods return typed objects when `format` is omitted and a serialize
 `json`, `csv`, `xml`, or `yaml`. Methods that accept `options` pass `FormatOptions` to the formatter.
 
 <Callout title="City data loads on first use (4.0)">
-  Methods that read cities return a `Promise`: `getAllCities`, `getCityById`,
-  `getCitiesByStateId`, `getCitiesByCountryId`, `searchCities`, `getAdministrativeAreas`,
-  `getSettlements`, `searchLocations`, `nearestCenters`, `nearestCentersBatch`, and `exportData`.
-  The city file is fetched and decoded once, on the first of these calls; code that only uses
-  countries, states, or districts never downloads it. `getStats()` stays synchronous.
+  Methods that read cities return a `Promise`: `getAllCities`, `getCityById`, `getCitiesByStateId`,
+  `getCitiesByCountryId`, `searchCities`, `getAdministrativeAreas`, `getSettlements`,
+  `searchLocations`, `nearestCenters`, `nearestCentersBatch`, and `exportData`. The city file is
+  fetched and decoded once, on the first of these calls; code that only uses countries, states, or
+  districts never downloads it. `getStats()` stays synchronous.
 </Callout>
 
 ## Countries
@@ -152,6 +152,19 @@ province is not already clear from context.
 
 `officialDistrictCode` remains `null` because the validation source does not publish an
 authoritative national district code.
+
+Since 4.3 each district also carries `hdxPcode` (for example `TUR.001.001`) and
+`hdxProvincePcode` (`TUR.001`), the P-codes of the OCHA HDX administrative boundaries for Türkiye
+(CC BY-IGO 3.0). Use them to join the layer with HDX and other humanitarian datasets:
+
+```typescript
+const districts = CountryStateCity.getDistrictsByCountryCode('TR');
+const byPcode = new Map(districts.map((district) => [district.hdxPcode, district]));
+byPcode.get('TUR.034.037')?.name; // 'Ümraniye'
+```
+
+Every district centre lies inside its own district boundary. 4.3 corrected 64 centres that were
+outside their district or far from the district seat, and the district `wikiDataId` values.
 
 ## Ranked location search
 
