@@ -182,8 +182,12 @@
         "query": {
           "description": "DuckDB queries over the generated machine-readable audit; each statement produces one visible report dataset.",
           "language": "sql",
-          "tables_used": ["analysis/city_coordinate_quality_report.json"],
-          "filters": ["no sampling"],
+          "tables_used": [
+            "analysis/city_coordinate_quality_report.json"
+          ],
+          "filters": [
+            "no sampling"
+          ],
           "metric_definitions": [
             "Major outlier = a city point more than 25 geodesic kilometres from its assigned Natural Earth country polygon.",
             "Resolved = corrected production coordinate or exactly one accepted reason-code exception."
@@ -203,7 +207,10 @@
             "data/geography/city-coordinate-policy.json",
             "Natural Earth ne_10m_admin_0_countries 5.1.1"
           ],
-          "filters": ["major outlier distance > 25 km", "no sampling"],
+          "filters": [
+            "major outlier distance > 25 km",
+            "no sampling"
+          ],
           "metric_definitions": [
             "Major outlier = a city point more than 25 geodesic kilometres from its assigned Natural Earth country polygon.",
             "Resolved = corrected production coordinate or exactly one accepted reason-code exception."
@@ -241,7 +248,12 @@
       {
         "id": "headline-metrics",
         "type": "metric-strip",
-        "cardIds": ["baseline-card", "corrected-card", "exception-card", "unresolved-card"]
+        "cardIds": [
+          "baseline-card",
+          "corrected-card",
+          "exception-card",
+          "unresolved-card"
+        ]
       },
       {
         "id": "resolution-finding",
@@ -1009,8 +1021,12 @@
       "query": {
         "description": "DuckDB queries over the generated machine-readable audit; each statement produces one visible report dataset.",
         "language": "sql",
-        "tables_used": ["analysis/city_coordinate_quality_report.json"],
-        "filters": ["no sampling"],
+        "tables_used": [
+          "analysis/city_coordinate_quality_report.json"
+        ],
+        "filters": [
+          "no sampling"
+        ],
         "metric_definitions": [
           "Major outlier = a city point more than 25 geodesic kilometres from its assigned Natural Earth country polygon.",
           "Resolved = corrected production coordinate or exactly one accepted reason-code exception."
@@ -1030,7 +1046,10 @@
           "data/geography/city-coordinate-policy.json",
           "Natural Earth ne_10m_admin_0_countries 5.1.1"
         ],
-        "filters": ["major outlier distance > 25 km", "no sampling"],
+        "filters": [
+          "major outlier distance > 25 km",
+          "no sampling"
+        ],
         "metric_definitions": [
           "Major outlier = a city point more than 25 geodesic kilometres from its assigned Natural Earth country polygon.",
           "Resolved = corrected production coordinate or exactly one accepted reason-code exception."

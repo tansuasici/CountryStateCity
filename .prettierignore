@@ -6,3 +6,4 @@
 # Byte-compared generated audit reports
 /analysis/city_coordinate_quality_report.json
 /analysis/city_coordinate_quality_report.md
+/analysis/city_coordinate_quality_artifact.json
