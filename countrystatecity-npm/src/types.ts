@@ -252,6 +252,10 @@ export interface District {
   officialDistrictCode: null;
   officialDistrictCodeStatus: 'not-published-by-validation-source';
   sourceSnapshotDate: string;
+  /** HDX COD-AB ADM2 P-code, e.g. "TUR.001.001" (CC BY-IGO 3.0). */
+  hdxPcode: string;
+  /** HDX COD-AB ADM1 P-code of the province, e.g. "TUR.001". */
+  hdxProvincePcode: string;
 }
 
 export interface Timezone {

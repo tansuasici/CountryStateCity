@@ -182,12 +182,8 @@
         "query": {
           "description": "DuckDB queries over the generated machine-readable audit; each statement produces one visible report dataset.",
           "language": "sql",
-          "tables_used": [
-            "analysis/city_coordinate_quality_report.json"
-          ],
-          "filters": [
-            "no sampling"
-          ],
+          "tables_used": ["analysis/city_coordinate_quality_report.json"],
+          "filters": ["no sampling"],
           "metric_definitions": [
             "Major outlier = a city point more than 25 geodesic kilometres from its assigned Natural Earth country polygon.",
             "Resolved = corrected production coordinate or exactly one accepted reason-code exception."
@@ -207,10 +203,7 @@
             "data/geography/city-coordinate-policy.json",
             "Natural Earth ne_10m_admin_0_countries 5.1.1"
           ],
-          "filters": [
-            "major outlier distance > 25 km",
-            "no sampling"
-          ],
+          "filters": ["major outlier distance > 25 km", "no sampling"],
           "metric_definitions": [
             "Major outlier = a city point more than 25 geodesic kilometres from its assigned Natural Earth country polygon.",
             "Resolved = corrected production coordinate or exactly one accepted reason-code exception."
@@ -248,12 +241,7 @@
       {
         "id": "headline-metrics",
         "type": "metric-strip",
-        "cardIds": [
-          "baseline-card",
-          "corrected-card",
-          "exception-card",
-          "unresolved-card"
-        ]
+        "cardIds": ["baseline-card", "corrected-card", "exception-card", "unresolved-card"]
       },
       {
         "id": "resolution-finding",
@@ -313,7 +301,7 @@
       "headline": [
         {
           "baselineMajorOutliers": 636,
-          "correctedCoordinates": 5,
+          "correctedCoordinates": 69,
           "classifiedExceptions": 632,
           "unresolvedMajorOutliers": 0
         }
@@ -395,6 +383,582 @@
           "after": "40.98109600, 29.06514473",
           "source": "openstreetmap-relation-1276548-point-on-surface",
           "status": "Corrected"
+        },
+        {
+          "cityId": 107170,
+          "name": "Araban",
+          "countryCode": "TR",
+          "before": "37.42559000, 37.78175000",
+          "after": "37.42472222, 37.69277778",
+          "source": "wikidata-Q623678",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107171,
+          "name": "Araklı",
+          "countryCode": "TR",
+          "before": "40.74000000, 39.96000000",
+          "after": "40.93582140, 40.05804060",
+          "source": "wikidata-Q764830",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107191,
+          "name": "Arsin",
+          "countryCode": "TR",
+          "before": "40.86743000, 39.92938000",
+          "after": "40.95000000, 39.93333333",
+          "source": "wikidata-Q2248665",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107257,
+          "name": "Bafra",
+          "countryCode": "TR",
+          "before": "41.46082000, 35.84435000",
+          "after": "41.56541944, 35.89524167",
+          "source": "wikidata-Q799805",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107292,
+          "name": "Battalgazi",
+          "countryCode": "TR",
+          "before": "38.43932000, 38.45764000",
+          "after": "38.42277778, 38.36555556",
+          "source": "wikidata-Q810916",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107309,
+          "name": "Bağlar",
+          "countryCode": "TR",
+          "before": "37.91068000, 40.22627000",
+          "after": "37.91666667, 40.18333333",
+          "source": "wikidata-Q812731",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107314,
+          "name": "Başiskele",
+          "countryCode": "TR",
+          "before": "40.64574000, 29.90015000",
+          "after": "40.71292760, 29.92869750",
+          "source": "wikidata-Q2670796",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107399,
+          "name": "Buca",
+          "countryCode": "TR",
+          "before": "38.34813000, 27.25053000",
+          "after": "38.38861111, 27.17194444",
+          "source": "wikidata-Q2672826",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107442,
+          "name": "Dalaman",
+          "countryCode": "TR",
+          "before": "36.81691000, 28.87815000",
+          "after": "36.76583333, 28.80277778",
+          "source": "wikidata-Q847295",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107458,
+          "name": "Defne",
+          "countryCode": "TR",
+          "before": "36.23739000, 36.16364000",
+          "after": "36.19972229, 36.15416718",
+          "source": "wikidata-Q16834782",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107475,
+          "name": "Dereli",
+          "countryCode": "TR",
+          "before": "40.61300000, 38.39000000",
+          "after": "40.73886460, 38.44911210",
+          "source": "wikidata-Q2670799",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107485,
+          "name": "Develi",
+          "countryCode": "TR",
+          "before": "38.26789000, 35.59161000",
+          "after": "38.39055556, 35.49222222",
+          "source": "wikidata-Q1012921",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107529,
+          "name": "Dulkadiroğlu",
+          "countryCode": "TR",
+          "before": "37.58254000, 36.91973000",
+          "after": "37.58333333, 36.93333333",
+          "source": "wikidata-Q16836177",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107583,
+          "name": "Erciş",
+          "countryCode": "TR",
+          "before": "39.15123000, 43.33705000",
+          "after": "39.03111111, 43.35972222",
+          "source": "wikidata-Q695365",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107590,
+          "name": "Karadeniz Ereğli",
+          "countryCode": "TR",
+          "before": "41.23807000, 31.60581000",
+          "after": "41.27955160, 31.42296720",
+          "source": "wikidata-Q1012887",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107594,
+          "name": "Ergene",
+          "countryCode": "TR",
+          "before": "40.85953000, 27.27081000",
+          "after": "41.18773550, 27.76777960",
+          "source": "wikidata-Q16957420",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107621,
+          "name": "Eyyübiye",
+          "countryCode": "TR",
+          "before": "37.21434000, 38.79358000",
+          "after": "37.14831850, 38.78299520",
+          "source": "wikidata-Q16957471",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107641,
+          "name": "Finike",
+          "countryCode": "TR",
+          "before": "36.42355000, 30.06645000",
+          "after": "36.30169444, 30.14550000",
+          "source": "wikidata-Q1012894",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107660,
+          "name": "Gemlik",
+          "countryCode": "TR",
+          "before": "40.43510000, 29.14943000",
+          "after": "40.43083333, 29.15972222",
+          "source": "wikidata-Q753752",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107665,
+          "name": "Gerede",
+          "countryCode": "TR",
+          "before": "40.71364000, 32.31263000",
+          "after": "40.80055556, 32.19861111",
+          "source": "wikidata-Q290634",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107666,
+          "name": "Gerger",
+          "countryCode": "TR",
+          "before": "37.95000000, 39.01667000",
+          "after": "38.02861111, 39.03277778",
+          "source": "wikidata-Q963493",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107690,
+          "name": "Gölcük",
+          "countryCode": "TR",
+          "before": "40.70323000, 29.87216000",
+          "after": "40.71692470, 29.81958800",
+          "source": "openstreetmap-node-251431533",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107777,
+          "name": "Haliliye",
+          "countryCode": "TR",
+          "before": "37.14144000, 38.79599000",
+          "after": "37.16748690, 38.79555970",
+          "source": "wikidata-Q16841546",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107870,
+          "name": "Kale",
+          "countryCode": "TR",
+          "before": "39.03333000, 38.00000000",
+          "after": "38.41611111, 38.76666667",
+          "source": "wikidata-Q1027176",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107899,
+          "name": "Karakoyunlu",
+          "countryCode": "TR",
+          "before": "39.87036000, 43.63014000",
+          "after": "39.97250000, 44.17277778",
+          "source": "wikidata-Q1023272",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107903,
+          "name": "Karaköprü",
+          "countryCode": "TR",
+          "before": "37.18029000, 38.81109000",
+          "after": "37.20465200, 38.79585110",
+          "source": "openstreetmap-node-2291050947",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 107917,
+          "name": "Karatay",
+          "countryCode": "TR",
+          "before": "37.94001000, 32.99828000",
+          "after": "37.86805556, 32.52888889",
+          "source": "wikidata-Q3123558",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108010,
+          "name": "Kocasinan",
+          "countryCode": "TR",
+          "before": "38.87959000, 35.35540000",
+          "after": "38.73555556, 35.47972222",
+          "source": "wikidata-Q2355838",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108051,
+          "name": "Kumluca",
+          "countryCode": "TR",
+          "before": "36.58000000, 30.30000000",
+          "after": "36.36666667, 30.28333333",
+          "source": "wikidata-Q1004471",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108095,
+          "name": "Küçükçekmece",
+          "countryCode": "TR",
+          "before": "41.06947000, 28.76983000",
+          "after": "41.02194444, 28.77722222",
+          "source": "wikidata-Q639240",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108165,
+          "name": "Maçka",
+          "countryCode": "TR",
+          "before": "40.72127000, 39.59786000",
+          "after": "40.81204240, 39.61271530",
+          "source": "wikidata-Q938562",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108169,
+          "name": "Melikgazi",
+          "countryCode": "TR",
+          "before": "38.77933000, 35.66076000",
+          "after": "38.72027778, 35.50027778",
+          "source": "wikidata-Q2670975",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108204,
+          "name": "Mezitli",
+          "countryCode": "TR",
+          "before": "36.89400000, 34.42987000",
+          "after": "36.75000000, 34.53333333",
+          "source": "wikidata-Q1367930",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108217,
+          "name": "Mudanya",
+          "countryCode": "TR",
+          "before": "40.33342000, 28.77218000",
+          "after": "40.37527778, 28.88388889",
+          "source": "wikidata-Q856171",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108232,
+          "name": "Mut",
+          "countryCode": "TR",
+          "before": "36.71842000, 33.38718000",
+          "after": "36.64583333, 33.43750000",
+          "source": "wikidata-Q94637",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108282,
+          "name": "Ortahisar",
+          "countryCode": "TR",
+          "before": "40.88029000, 39.88998000",
+          "after": "41.00000000, 39.71670000",
+          "source": "wikidata-Q16258125",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108293,
+          "name": "Osmangazi",
+          "countryCode": "TR",
+          "before": "40.15644000, 29.08753000",
+          "after": "40.21916667, 29.04138889",
+          "source": "wikidata-Q1023140",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108427,
+          "name": "Selçuklu",
+          "countryCode": "TR",
+          "before": "38.05761000, 32.54088000",
+          "after": "37.88138900, 32.49222200",
+          "source": "wikidata-Q2674097",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108441,
+          "name": "Serik",
+          "countryCode": "TR",
+          "before": "37.07743000, 31.00677000",
+          "after": "36.91666667, 31.10000000",
+          "source": "wikidata-Q1012849",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108452,
+          "name": "Seyhan",
+          "countryCode": "TR",
+          "before": "36.95540000, 35.21637000",
+          "after": "36.98305556, 35.33277778",
+          "source": "wikidata-Q524349",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108460,
+          "name": "Silivri",
+          "countryCode": "TR",
+          "before": "41.18116000, 28.19890000",
+          "after": "41.07388889, 28.24638889",
+          "source": "wikidata-Q732028",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108495,
+          "name": "Sultangazi",
+          "countryCode": "TR",
+          "before": "41.21792000, 28.71740000",
+          "after": "41.10371000, 28.87217000",
+          "source": "wikidata-Q268747",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108505,
+          "name": "Sungurlu",
+          "countryCode": "TR",
+          "before": "40.18213000, 34.28217000",
+          "after": "40.16100000, 34.37700000",
+          "source": "wikidata-Q1012915",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108522,
+          "name": "Süleymanpaşa",
+          "countryCode": "TR",
+          "before": "40.97990000, 27.30377000",
+          "after": "40.98330000, 27.51670000",
+          "source": "wikidata-Q16897309",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108604,
+          "name": "Alacakaya",
+          "countryCode": "TR",
+          "before": "38.70000000, 39.50000000",
+          "after": "38.46277778, 39.86277778",
+          "source": "wikidata-Q1019868",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108613,
+          "name": "Tuşba",
+          "countryCode": "TR",
+          "before": "38.48423000, 43.40218000",
+          "after": "38.52117800, 43.34909300",
+          "source": "wikidata-Q16968873",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108628,
+          "name": "Ulukışla",
+          "countryCode": "TR",
+          "before": "37.54592000, 34.58737000",
+          "after": "37.54666667, 34.48444444",
+          "source": "wikidata-Q1018537",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108663,
+          "name": "Yakutiye",
+          "countryCode": "TR",
+          "before": "40.00132000, 41.30997000",
+          "after": "39.90500000, 41.27305556",
+          "source": "wikidata-Q2577943",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108703,
+          "name": "Yenimahalle",
+          "countryCode": "TR",
+          "before": "39.99043000, 32.69555000",
+          "after": "39.96614450, 32.80875180",
+          "source": "wikidata-Q1865363",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108716,
+          "name": "Yenişehir",
+          "countryCode": "TR",
+          "before": "37.91373000, 40.20610000",
+          "after": "37.93333333, 40.23333333",
+          "source": "wikidata-Q990218",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108745,
+          "name": "Yüreğir",
+          "countryCode": "TR",
+          "before": "36.99205000, 35.45402000",
+          "after": "36.98555556, 35.33722222",
+          "source": "wikidata-Q765123",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108746,
+          "name": "Yıldırım İlçesi",
+          "countryCode": "TR",
+          "before": "40.19567000, 29.03640000",
+          "after": "40.19009880, 29.09765300",
+          "source": "wikidata-Q2598734",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108788,
+          "name": "Çatalca",
+          "countryCode": "TR",
+          "before": "41.29651000, 28.45419000",
+          "after": "41.14250000, 28.45833333",
+          "source": "wikidata-Q272681",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108840,
+          "name": "Çiğli",
+          "countryCode": "TR",
+          "before": "38.48802000, 26.96596000",
+          "after": "38.49666667, 27.06388889",
+          "source": "wikidata-Q1908058",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108848,
+          "name": "Çukurova",
+          "countryCode": "TR",
+          "before": "37.05627000, 35.13119000",
+          "after": "37.04939000, 35.27102000",
+          "source": "wikidata-Q272948",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108908,
+          "name": "İpekyolu",
+          "countryCode": "TR",
+          "before": "38.49041000, 43.34690000",
+          "after": "38.49026400, 43.39730700",
+          "source": "wikidata-Q16848468",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108912,
+          "name": "İscehisar",
+          "countryCode": "TR",
+          "before": "38.93900000, 30.75002000",
+          "after": "38.86222222, 30.75500000",
+          "source": "wikidata-Q1947477",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108917,
+          "name": "İslahiye",
+          "countryCode": "TR",
+          "before": "36.96528000, 36.70972000",
+          "after": "37.02638889, 36.63222222",
+          "source": "wikidata-Q344115",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108946,
+          "name": "Şehitkamil",
+          "countryCode": "TR",
+          "before": "37.17217000, 37.36974000",
+          "after": "37.07472222, 37.39750000",
+          "source": "wikidata-Q388703",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 108963,
+          "name": "Şişli",
+          "countryCode": "TR",
+          "before": "41.12514000, 29.00013000",
+          "after": "41.05944444, 28.98694444",
+          "source": "wikidata-Q390637",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 153355,
+          "name": "Derecik",
+          "countryCode": "TR",
+          "before": "37.38000000, 44.72000000",
+          "after": "37.08125300, 44.31198100",
+          "source": "wikidata-Q1199986",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 900004,
+          "name": "Çamlıhemşin",
+          "countryCode": "TR",
+          "before": "41.02000000, 40.52000000",
+          "after": "41.04583333, 41.00527778",
+          "source": "wikidata-Q2670821",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 900006,
+          "name": "Derepazarı",
+          "countryCode": "TR",
+          "before": "41.02000000, 40.52000000",
+          "after": "41.02472222, 40.42555556",
+          "source": "wikidata-Q2670684",
+          "status": "Corrected"
+        },
+        {
+          "cityId": 900100,
+          "name": "Ayancık",
+          "countryCode": "TR",
+          "before": "41.95000000, 34.58333000",
+          "after": "41.94657190, 34.58787290",
+          "source": "wikidata-Q792769",
+          "status": "Corrected"
         }
       ],
       "exception-groups": [
@@ -445,12 +1009,8 @@
       "query": {
         "description": "DuckDB queries over the generated machine-readable audit; each statement produces one visible report dataset.",
         "language": "sql",
-        "tables_used": [
-          "analysis/city_coordinate_quality_report.json"
-        ],
-        "filters": [
-          "no sampling"
-        ],
+        "tables_used": ["analysis/city_coordinate_quality_report.json"],
+        "filters": ["no sampling"],
         "metric_definitions": [
           "Major outlier = a city point more than 25 geodesic kilometres from its assigned Natural Earth country polygon.",
           "Resolved = corrected production coordinate or exactly one accepted reason-code exception."
@@ -470,10 +1030,7 @@
           "data/geography/city-coordinate-policy.json",
           "Natural Earth ne_10m_admin_0_countries 5.1.1"
         ],
-        "filters": [
-          "major outlier distance > 25 km",
-          "no sampling"
-        ],
+        "filters": ["major outlier distance > 25 km", "no sampling"],
         "metric_definitions": [
           "Major outlier = a city point more than 25 geodesic kilometres from its assigned Natural Earth country polygon.",
           "Resolved = corrected production coordinate or exactly one accepted reason-code exception."

@@ -2,12 +2,26 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 
 const readJson = async (path) => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
-const [source, reconciliation, aliases, districtLayer, migration] = await Promise.all([
+const [
+  source,
+  reconciliation,
+  aliases,
+  districtLayer,
+  migration,
+  corrections,
+  districtBoundaries,
+  provinceBoundaries,
+  cities,
+] = await Promise.all([
   readJson('../data/sources/tr-admin-2026-08-05.json'),
   readJson('../analysis/turkey_admin_reconciliation_report.json'),
   readJson('../analysis/turkey_admin_reviewed_aliases.json'),
   readJson('../data/admin/districts/tr.json'),
   readJson('../data/migrations/tr-city-to-district.json'),
+  readJson('../analysis/turkey_district_corrections.json'),
+  readJson('../data/boundaries/tr/turkey-districts.geojson'),
+  readJson('../data/boundaries/tr/turkey-provinces.geojson'),
+  readJson('../data/city.json'),
 ]);
 
 assert.equal(source.schemaVersion, 1);
@@ -53,8 +67,8 @@ assert.equal(districtLayer.schemaVersion, 1);
 assert.equal(districtLayer.countryCode, 'TR');
 assert.equal(districtLayer.counts.provinces, 81);
 assert.equal(districtLayer.counts.districts, 973);
-assert.equal(districtLayer.counts.coordinateCorroborated, 11);
-assert.equal(districtLayer.counts.coordinateCorrected, 2);
+assert.equal(districtLayer.counts.coordinateCorroborated, 10);
+assert.equal(districtLayer.counts.coordinateCorrected, 2 + corrections.coordinates.length);
 assert.equal(districtLayer.counts.coordinateReviewRequired, 0);
 assert.equal(districtLayer.counts.reviewedLegacyAliases, 3);
 assert.equal(districtLayer.counts.reviewedGeoNamesAliases, 6);
@@ -79,15 +93,84 @@ assert.equal(
 assert.equal(districtLayer.districts.find((item) => item.id === 107956)?.name, 'Kahramankazan');
 assert.equal(districtLayer.districts.find((item) => item.id === 999001)?.name, 'Efeler');
 assert.equal(districtLayer.districts.find((item) => item.id === 107590)?.name, 'Ereğli');
-assert.deepEqual(
-  districtLayer.districts
-    .filter((item) => item.coordinateStatus === 'corrected')
-    .map((item) => [item.publicId, item.coordinateSource, item.latitude, item.longitude]),
-  [
-    ['csc:district:108414', 'openstreetmap', '37.01974120', '35.39899190'],
-    ['csc:district:107863', 'openstreetmap', '40.98109600', '29.06514473'],
-  ]
+const expectedCorrected = new Map([
+  [108414, ['openstreetmap', '37.01974120', '35.39899190']],
+  [107863, ['openstreetmap', '40.98109600', '29.06514473']],
+  ...corrections.coordinates.map((entry) => [
+    entry.cityId,
+    [
+      entry.source.id.startsWith('wikidata-') ? 'wikidata' : 'openstreetmap',
+      entry.after.latitude,
+      entry.after.longitude,
+    ],
+  ]),
+]);
+const corrected = districtLayer.districts.filter((item) => item.coordinateStatus === 'corrected');
+assert.equal(corrected.length, expectedCorrected.size);
+for (const item of corrected) {
+  assert.deepEqual(
+    [item.coordinateSource, item.latitude, item.longitude],
+    expectedCorrected.get(item.id),
+    `Unexpected corrected centre for ${item.publicId}`
+  );
+}
+
+// Every district centre lies inside its own district polygon, and every Türkiye
+// city row lies inside its own province polygon unless it is on the reviewed
+// queue of known hierarchy defects.
+const districtGeometry = new Map(
+  districtBoundaries.features.map((feature) => [feature.properties.id, feature.geometry])
 );
+for (const district of districtLayer.districts) {
+  const geometry = districtGeometry.get(district.id);
+  assert.ok(geometry, `Missing boundary for ${district.publicId}`);
+  assert.ok(
+    containsPoint(geometry, Number(district.longitude), Number(district.latitude)),
+    `${district.publicId} (${district.name}) centre is outside its own district boundary`
+  );
+}
+const provinceGeometry = new Map(
+  provinceBoundaries.features.map((feature) => [feature.properties.id, feature.geometry])
+);
+const knownParentDefects = new Set(
+  corrections.reviewQueue
+    .filter((entry) => entry.reasonCode === 'parent-mismatch')
+    .map((entry) => entry.cityId)
+);
+const outsideProvince = cities
+  .filter((city) => city.countryCode === 'TR' && city.latitude !== '' && city.latitude !== null)
+  .filter(
+    (city) =>
+      !containsPoint(
+        provinceGeometry.get(city.stateId),
+        Number(city.longitude),
+        Number(city.latitude)
+      )
+  )
+  .map((city) => city.id);
+assert.deepEqual(outsideProvince.sort(), [...knownParentDefects].sort());
+
+// Every district carries a unique HDX COD-AB P-code under its province P-code.
+const hdxPcodes = districtLayer.districts.map((item) => item.hdxPcode);
+assert.equal(new Set(hdxPcodes).size, 973);
+assert.equal(districtLayer.counts.hdxPcodes, 973);
+for (const district of districtLayer.districts) {
+  assert.equal(district.hdxProvincePcode, `TUR.${district.stateCode.padStart(3, '0')}`);
+  assert.match(
+    district.hdxPcode,
+    new RegExp(`^${district.hdxProvincePcode.replace('.', '\\.')}\\.\\d{3}$`)
+  );
+}
+
+// District items are unique and every corrected QID is the published one.
+const districtQids = districtLayer.districts.map((item) => item.wikiDataId).filter(Boolean);
+assert.equal(new Set(districtQids).size, districtQids.length);
+for (const entry of corrections.wikidata) {
+  assert.equal(
+    districtLayer.districts.find((item) => item.id === entry.districtId)?.wikiDataId,
+    entry.after
+  );
+}
 for (const district of districtLayer.districts) {
   assert.equal(district.publicId, `csc:district:${district.id}`);
   assert.equal(district.entityType, 'district');
@@ -112,5 +195,22 @@ const districtPublicIds = new Set(districtLayer.districts.map((item) => item.pub
 for (const item of migration.aliases) assert.ok(districtPublicIds.has(item.districtPublicId));
 
 console.log(
-  'Türkiye district layer passed: 81 provinces, 973 districts (51 central), 968 legacy aliases, 58 remaining places; 11 coordinate conflicts corroborated, 2 corrected and 0 unresolved. The missing official-code limitation remains explicit.'
+  `Türkiye district layer passed: 81 provinces, 973 districts (51 central), 968 legacy aliases, 58 remaining places; ${districtLayer.counts.coordinateCorroborated} coordinate conflicts corroborated, ${corrected.length} corrected and 0 unresolved; every centre is inside its own district. The missing official-code limitation remains explicit.`
 );
+
+function containsPoint(geometry, x, y) {
+  const polygons = geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates;
+  return polygons.some(
+    ([outer, ...holes]) => insideRing(outer, x, y) && !holes.some((hole) => insideRing(hole, x, y))
+  );
+}
+
+function insideRing(ring, x, y) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i];
+    const [xj, yj] = ring[j];
+    if (yi > y !== yj > y && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}

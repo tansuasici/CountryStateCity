@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "policyVersion": "quality-gate:v1",
   "generatedAt": "2026-08-08T00:00:00.000Z",
-  "dataVersion": "sha256:6b9da519a73cff8cd84e82f9fd0b25475743d58cae15b00043a2db80fa8b5c16",
+  "dataVersion": "sha256:b5085ced349b058629e0fdc6d3e08bd8707ea5ff011df0705c96f4ba409d5eee",
   "gate": {
     "passed": true,
     "blockingSeverities": [
@@ -160,7 +160,7 @@
       "excepted": 632,
       "unresolved": 0,
       "sample": [],
-      "corrected": 5,
+      "corrected": 69,
       "unresolvedBeforeException": 0,
       "reference": "natural-earth-admin0-countries-5.1.1"
     },
@@ -188,7 +188,7 @@
       "unresolved": 0,
       "sample": [],
       "generatedFiles": 198,
-      "dataVersion": "sha256:22898f773fb93a42df849c50755a789d00da34454798ffafa2bca569ebbbaf01"
+      "dataVersion": "sha256:dd805a73880fca13f7146566cadcfacf6b92e6fcbf2204ccee05c31c5c40be73"
     },
     {
       "id": "exception-governance",
@@ -2509,7 +2509,7 @@
       "cities": 1026,
       "coverageGaps": 0,
       "stateCoordinateExceptions": 0,
-      "lowConfidenceQids": 8
+      "lowConfidenceQids": 0
     },
     {
       "countryId": 226,

@@ -25,9 +25,9 @@
     "countryMismatchPolicy": "retain-with-low-confidence-unless-coordinate-also-fails"
   },
   "counts": {
-    "high": 83806,
+    "high": 83814,
     "medium": 973,
-    "low": 978,
+    "low": 970,
     "rejected": 61948,
     "duplicateGroups": 19879,
     "duplicateAssignments": 58831,
@@ -467495,7 +467495,7 @@
     },
     {
       "cityId": 999001,
-      "qid": "Q170457",
+      "qid": "Q16836589",
       "status": "verified",
       "confidence": "high",
       "reasonCode": "country-and-coordinate-match",
@@ -467503,14 +467503,12 @@
       "countryCodes": [
         "TR"
       ],
-      "distanceMeters": 600.5,
+      "distanceMeters": 907.7,
       "entityTypes": [
-        "Q1549591",
-        "Q2716259",
-        "Q515"
+        "Q1147395"
       ],
-      "revision": 2499346255,
-      "modifiedAt": "2026-05-29T23:51:21Z"
+      "revision": 2530341812,
+      "modifiedAt": "2026-08-12T09:03:43Z"
     },
     {
       "cityId": 49663,
@@ -798964,20 +798962,21 @@
     },
     {
       "cityId": 107767,
-      "qid": "Q736588",
-      "status": "partial",
-      "confidence": "low",
-      "reasonCode": "coordinate-distance-25-to-100km",
+      "qid": "Q785077",
+      "status": "verified",
+      "confidence": "high",
+      "reasonCode": "country-and-coordinate-match",
       "countryStatus": "match",
       "countryCodes": [
         "TR"
       ],
-      "distanceMeters": 83934.4,
+      "distanceMeters": 55.9,
       "entityTypes": [
+        "Q1147395",
         "Q3957"
       ],
-      "revision": 2527259829,
-      "modifiedAt": "2026-08-04T18:24:45Z"
+      "revision": 2586791755,
+      "modifiedAt": "2026-12-24T11:52:27Z"
     },
     {
       "cityId": 69167,
@@ -831270,22 +831269,20 @@
     },
     {
       "cityId": 107233,
-      "qid": "Q793377",
-      "status": "partial",
-      "confidence": "low",
-      "reasonCode": "coordinate-distance-25-to-100km",
+      "qid": "Q793383",
+      "status": "verified",
+      "confidence": "high",
+      "reasonCode": "country-and-coordinate-match",
       "countryStatus": "match",
       "countryCodes": [
         "TR"
       ],
-      "distanceMeters": 39954.8,
+      "distanceMeters": 636.5,
       "entityTypes": [
-        "Q1147395",
-        "Q3957",
-        "Q515"
+        "Q1147395"
       ],
-      "revision": 2499557474,
-      "modifiedAt": "2026-05-30T12:20:32Z"
+      "revision": 2530340655,
+      "modifiedAt": "2026-08-12T09:00:47Z"
     },
     {
       "cityId": 90130,
@@ -980864,17 +980861,20 @@
     },
     {
       "cityId": 900100,
-      "qid": "Q1018822",
-      "status": "partial",
-      "confidence": "low",
-      "reasonCode": "coordinate-unavailable",
-      "countryStatus": "missing",
-      "distanceMeters": null,
+      "qid": "Q792769",
+      "status": "verified",
+      "confidence": "high",
+      "reasonCode": "country-and-coordinate-match",
+      "countryStatus": "match",
+      "distanceMeters": 0,
       "entityTypes": [
-        "Q4167410"
+        "Q3957"
       ],
-      "revision": 2368516103,
-      "modifiedAt": "2025-06-27T05:25:17Z"
+      "revision": 2557560098,
+      "modifiedAt": "2026-10-16T04:25:23Z",
+      "countryCodes": [
+        "TR"
+      ]
     },
     {
       "cityId": 8375,
@@ -988113,17 +988113,21 @@
     },
     {
       "cityId": 999003,
-      "qid": "Q1022699",
-      "status": "partial",
-      "confidence": "low",
-      "reasonCode": "coordinate-unavailable",
-      "countryStatus": "missing",
-      "distanceMeters": null,
+      "qid": "Q840957",
+      "status": "verified",
+      "confidence": "high",
+      "reasonCode": "country-and-coordinate-match",
+      "countryStatus": "match",
+      "distanceMeters": 3410.7,
       "entityTypes": [
-        "Q4167410"
+        "Q1549591",
+        "Q3957"
       ],
-      "revision": 2368519432,
-      "modifiedAt": "2025-06-27T05:33:54Z"
+      "revision": 2550954808,
+      "modifiedAt": "2026-09-29T18:27:32Z",
+      "countryCodes": [
+        "TR"
+      ]
     },
     {
       "cityId": 79311,
@@ -1172433,20 +1172437,21 @@
     },
     {
       "cityId": 108055,
-      "qid": "Q1792040",
-      "status": "partial",
-      "confidence": "low",
-      "reasonCode": "coordinate-distance-25-to-100km",
+      "qid": "Q1004659",
+      "status": "verified",
+      "confidence": "high",
+      "reasonCode": "country-and-coordinate-match",
       "countryStatus": "match",
       "countryCodes": [
         "TR"
       ],
-      "distanceMeters": 74966.4,
+      "distanceMeters": 1349,
       "entityTypes": [
-        "Q815324"
+        "Q1529096",
+        "Q3957"
       ],
-      "revision": 2249667595,
-      "modifiedAt": "2024-09-18T12:32:18Z"
+      "revision": 2569630700,
+      "modifiedAt": "2026-11-15T07:58:49Z"
     },
     {
       "cityId": 11074,
@@ -1192155,17 +1192160,21 @@
     },
     {
       "cityId": 153355,
-      "qid": "Q1894031",
-      "status": "partial",
-      "confidence": "low",
-      "reasonCode": "coordinate-unavailable",
-      "countryStatus": "missing",
-      "distanceMeters": null,
+      "qid": "Q1199986",
+      "status": "verified",
+      "confidence": "high",
+      "reasonCode": "country-and-coordinate-match",
+      "countryStatus": "match",
+      "distanceMeters": 0,
       "entityTypes": [
-        "Q16334295"
+        "Q3957",
+        "Q815324"
       ],
-      "revision": 1408307962,
-      "modifiedAt": "2021-04-25T12:45:39Z"
+      "revision": 2569296351,
+      "modifiedAt": "2026-11-14T17:55:57Z",
+      "countryCodes": [
+        "TR"
+      ]
     },
     {
       "cityId": 1409,
@@ -1288451,21 +1288460,22 @@
     },
     {
       "cityId": 107910,
-      "qid": "Q2248693",
-      "status": "partial",
-      "confidence": "low",
-      "reasonCode": "coordinate-distance-25-to-100km",
+      "qid": "Q1728980",
+      "status": "verified",
+      "confidence": "high",
+      "reasonCode": "country-and-coordinate-match",
       "countryStatus": "match",
       "countryCodes": [
         "TR"
       ],
-      "distanceMeters": 78116.6,
+      "distanceMeters": 93.6,
       "entityTypes": [
         "Q1147395",
+        "Q2460358",
         "Q3957"
       ],
-      "revision": 2503218393,
-      "modifiedAt": "2026-06-07T23:03:57Z"
+      "revision": 2569571784,
+      "modifiedAt": "2026-11-15T05:43:52Z"
     },
     {
       "cityId": 94721,
@@ -1538354,17 +1538364,20 @@
     },
     {
       "cityId": 999002,
-      "qid": "Q5000000",
-      "status": "partial",
-      "confidence": "low",
-      "reasonCode": "coordinate-unavailable",
-      "countryStatus": "missing",
-      "distanceMeters": null,
+      "qid": "Q16852358",
+      "status": "verified",
+      "confidence": "high",
+      "reasonCode": "country-and-coordinate-match",
+      "countryStatus": "match",
+      "distanceMeters": 322.8,
       "entityTypes": [
-        "Q11753321"
+        "Q3957"
       ],
-      "revision": 2474337634,
-      "modifiedAt": "2026-03-21T22:47:25Z"
+      "revision": 2571338470,
+      "modifiedAt": "2026-11-18T07:31:11Z",
+      "countryCodes": [
+        "TR"
+      ]
     },
     {
       "cityId": 48779,

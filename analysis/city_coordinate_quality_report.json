@@ -40,7 +40,7 @@
     "outsideReferencePolygonBaseline": 3312,
     "majorOutliers": 632,
     "majorOutliersBaseline": 636,
-    "correctedCoordinates": 5,
+    "correctedCoordinates": 69,
     "countryPolygonCorrections": 4,
     "classifiedExceptions": 632,
     "unresolvedMajorOutliers": 0
@@ -188,6 +188,1350 @@
       },
       "sourceId": "openstreetmap-relation-1276548-point-on-surface",
       "sourceUrl": "https://www.openstreetmap.org/relation/1276548",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107170,
+      "name": "Araban",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "37.42559000",
+        "longitude": "37.78175000"
+      },
+      "after": {
+        "latitude": "37.42472222",
+        "longitude": "37.69277778"
+      },
+      "actual": {
+        "latitude": "37.42472222",
+        "longitude": "37.69277778"
+      },
+      "sourceId": "wikidata-Q623678",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q623678.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107171,
+      "name": "Araklı",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "40.74000000",
+        "longitude": "39.96000000"
+      },
+      "after": {
+        "latitude": "40.93582140",
+        "longitude": "40.05804060"
+      },
+      "actual": {
+        "latitude": "40.93582140",
+        "longitude": "40.05804060"
+      },
+      "sourceId": "wikidata-Q764830",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q764830.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107191,
+      "name": "Arsin",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "40.86743000",
+        "longitude": "39.92938000"
+      },
+      "after": {
+        "latitude": "40.95000000",
+        "longitude": "39.93333333"
+      },
+      "actual": {
+        "latitude": "40.95000000",
+        "longitude": "39.93333333"
+      },
+      "sourceId": "wikidata-Q2248665",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2248665.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107257,
+      "name": "Bafra",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "41.46082000",
+        "longitude": "35.84435000"
+      },
+      "after": {
+        "latitude": "41.56541944",
+        "longitude": "35.89524167"
+      },
+      "actual": {
+        "latitude": "41.56541944",
+        "longitude": "35.89524167"
+      },
+      "sourceId": "wikidata-Q799805",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q799805.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107292,
+      "name": "Battalgazi",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "38.43932000",
+        "longitude": "38.45764000"
+      },
+      "after": {
+        "latitude": "38.42277778",
+        "longitude": "38.36555556"
+      },
+      "actual": {
+        "latitude": "38.42277778",
+        "longitude": "38.36555556"
+      },
+      "sourceId": "wikidata-Q810916",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q810916.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107309,
+      "name": "Bağlar",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "37.91068000",
+        "longitude": "40.22627000"
+      },
+      "after": {
+        "latitude": "37.91666667",
+        "longitude": "40.18333333"
+      },
+      "actual": {
+        "latitude": "37.91666667",
+        "longitude": "40.18333333"
+      },
+      "sourceId": "wikidata-Q812731",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q812731.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107314,
+      "name": "Başiskele",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "40.64574000",
+        "longitude": "29.90015000"
+      },
+      "after": {
+        "latitude": "40.71292760",
+        "longitude": "29.92869750"
+      },
+      "actual": {
+        "latitude": "40.71292760",
+        "longitude": "29.92869750"
+      },
+      "sourceId": "wikidata-Q2670796",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2670796.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107399,
+      "name": "Buca",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "38.34813000",
+        "longitude": "27.25053000"
+      },
+      "after": {
+        "latitude": "38.38861111",
+        "longitude": "27.17194444"
+      },
+      "actual": {
+        "latitude": "38.38861111",
+        "longitude": "27.17194444"
+      },
+      "sourceId": "wikidata-Q2672826",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2672826.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107442,
+      "name": "Dalaman",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "36.81691000",
+        "longitude": "28.87815000"
+      },
+      "after": {
+        "latitude": "36.76583333",
+        "longitude": "28.80277778"
+      },
+      "actual": {
+        "latitude": "36.76583333",
+        "longitude": "28.80277778"
+      },
+      "sourceId": "wikidata-Q847295",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q847295.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107458,
+      "name": "Defne",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "36.23739000",
+        "longitude": "36.16364000"
+      },
+      "after": {
+        "latitude": "36.19972229",
+        "longitude": "36.15416718"
+      },
+      "actual": {
+        "latitude": "36.19972229",
+        "longitude": "36.15416718"
+      },
+      "sourceId": "wikidata-Q16834782",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16834782.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107475,
+      "name": "Dereli",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "40.61300000",
+        "longitude": "38.39000000"
+      },
+      "after": {
+        "latitude": "40.73886460",
+        "longitude": "38.44911210"
+      },
+      "actual": {
+        "latitude": "40.73886460",
+        "longitude": "38.44911210"
+      },
+      "sourceId": "wikidata-Q2670799",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2670799.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107485,
+      "name": "Develi",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "38.26789000",
+        "longitude": "35.59161000"
+      },
+      "after": {
+        "latitude": "38.39055556",
+        "longitude": "35.49222222"
+      },
+      "actual": {
+        "latitude": "38.39055556",
+        "longitude": "35.49222222"
+      },
+      "sourceId": "wikidata-Q1012921",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1012921.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107529,
+      "name": "Dulkadiroğlu",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "37.58254000",
+        "longitude": "36.91973000"
+      },
+      "after": {
+        "latitude": "37.58333333",
+        "longitude": "36.93333333"
+      },
+      "actual": {
+        "latitude": "37.58333333",
+        "longitude": "36.93333333"
+      },
+      "sourceId": "wikidata-Q16836177",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16836177.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107583,
+      "name": "Erciş",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "39.15123000",
+        "longitude": "43.33705000"
+      },
+      "after": {
+        "latitude": "39.03111111",
+        "longitude": "43.35972222"
+      },
+      "actual": {
+        "latitude": "39.03111111",
+        "longitude": "43.35972222"
+      },
+      "sourceId": "wikidata-Q695365",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q695365.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107590,
+      "name": "Karadeniz Ereğli",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "41.23807000",
+        "longitude": "31.60581000"
+      },
+      "after": {
+        "latitude": "41.27955160",
+        "longitude": "31.42296720"
+      },
+      "actual": {
+        "latitude": "41.27955160",
+        "longitude": "31.42296720"
+      },
+      "sourceId": "wikidata-Q1012887",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1012887.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107594,
+      "name": "Ergene",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "40.85953000",
+        "longitude": "27.27081000"
+      },
+      "after": {
+        "latitude": "41.18773550",
+        "longitude": "27.76777960"
+      },
+      "actual": {
+        "latitude": "41.18773550",
+        "longitude": "27.76777960"
+      },
+      "sourceId": "wikidata-Q16957420",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16957420.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107621,
+      "name": "Eyyübiye",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "37.21434000",
+        "longitude": "38.79358000"
+      },
+      "after": {
+        "latitude": "37.14831850",
+        "longitude": "38.78299520"
+      },
+      "actual": {
+        "latitude": "37.14831850",
+        "longitude": "38.78299520"
+      },
+      "sourceId": "wikidata-Q16957471",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16957471.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107641,
+      "name": "Finike",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "36.42355000",
+        "longitude": "30.06645000"
+      },
+      "after": {
+        "latitude": "36.30169444",
+        "longitude": "30.14550000"
+      },
+      "actual": {
+        "latitude": "36.30169444",
+        "longitude": "30.14550000"
+      },
+      "sourceId": "wikidata-Q1012894",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1012894.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107660,
+      "name": "Gemlik",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "40.43510000",
+        "longitude": "29.14943000"
+      },
+      "after": {
+        "latitude": "40.43083333",
+        "longitude": "29.15972222"
+      },
+      "actual": {
+        "latitude": "40.43083333",
+        "longitude": "29.15972222"
+      },
+      "sourceId": "wikidata-Q753752",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q753752.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107665,
+      "name": "Gerede",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "40.71364000",
+        "longitude": "32.31263000"
+      },
+      "after": {
+        "latitude": "40.80055556",
+        "longitude": "32.19861111"
+      },
+      "actual": {
+        "latitude": "40.80055556",
+        "longitude": "32.19861111"
+      },
+      "sourceId": "wikidata-Q290634",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q290634.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107666,
+      "name": "Gerger",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "37.95000000",
+        "longitude": "39.01667000"
+      },
+      "after": {
+        "latitude": "38.02861111",
+        "longitude": "39.03277778"
+      },
+      "actual": {
+        "latitude": "38.02861111",
+        "longitude": "39.03277778"
+      },
+      "sourceId": "wikidata-Q963493",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q963493.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107690,
+      "name": "Gölcük",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "40.70323000",
+        "longitude": "29.87216000"
+      },
+      "after": {
+        "latitude": "40.71692470",
+        "longitude": "29.81958800"
+      },
+      "actual": {
+        "latitude": "40.71692470",
+        "longitude": "29.81958800"
+      },
+      "sourceId": "openstreetmap-node-251431533",
+      "sourceUrl": "https://www.openstreetmap.org/node/251431533",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107777,
+      "name": "Haliliye",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "37.14144000",
+        "longitude": "38.79599000"
+      },
+      "after": {
+        "latitude": "37.16748690",
+        "longitude": "38.79555970"
+      },
+      "actual": {
+        "latitude": "37.16748690",
+        "longitude": "38.79555970"
+      },
+      "sourceId": "wikidata-Q16841546",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16841546.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107870,
+      "name": "Kale",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "39.03333000",
+        "longitude": "38.00000000"
+      },
+      "after": {
+        "latitude": "38.41611111",
+        "longitude": "38.76666667"
+      },
+      "actual": {
+        "latitude": "38.41611111",
+        "longitude": "38.76666667"
+      },
+      "sourceId": "wikidata-Q1027176",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1027176.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107899,
+      "name": "Karakoyunlu",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "39.87036000",
+        "longitude": "43.63014000"
+      },
+      "after": {
+        "latitude": "39.97250000",
+        "longitude": "44.17277778"
+      },
+      "actual": {
+        "latitude": "39.97250000",
+        "longitude": "44.17277778"
+      },
+      "sourceId": "wikidata-Q1023272",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1023272.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107903,
+      "name": "Karaköprü",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "37.18029000",
+        "longitude": "38.81109000"
+      },
+      "after": {
+        "latitude": "37.20465200",
+        "longitude": "38.79585110"
+      },
+      "actual": {
+        "latitude": "37.20465200",
+        "longitude": "38.79585110"
+      },
+      "sourceId": "openstreetmap-node-2291050947",
+      "sourceUrl": "https://www.openstreetmap.org/node/2291050947",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 107917,
+      "name": "Karatay",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "37.94001000",
+        "longitude": "32.99828000"
+      },
+      "after": {
+        "latitude": "37.86805556",
+        "longitude": "32.52888889"
+      },
+      "actual": {
+        "latitude": "37.86805556",
+        "longitude": "32.52888889"
+      },
+      "sourceId": "wikidata-Q3123558",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q3123558.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108010,
+      "name": "Kocasinan",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "38.87959000",
+        "longitude": "35.35540000"
+      },
+      "after": {
+        "latitude": "38.73555556",
+        "longitude": "35.47972222"
+      },
+      "actual": {
+        "latitude": "38.73555556",
+        "longitude": "35.47972222"
+      },
+      "sourceId": "wikidata-Q2355838",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2355838.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108051,
+      "name": "Kumluca",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "36.58000000",
+        "longitude": "30.30000000"
+      },
+      "after": {
+        "latitude": "36.36666667",
+        "longitude": "30.28333333"
+      },
+      "actual": {
+        "latitude": "36.36666667",
+        "longitude": "30.28333333"
+      },
+      "sourceId": "wikidata-Q1004471",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1004471.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108095,
+      "name": "Küçükçekmece",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "41.06947000",
+        "longitude": "28.76983000"
+      },
+      "after": {
+        "latitude": "41.02194444",
+        "longitude": "28.77722222"
+      },
+      "actual": {
+        "latitude": "41.02194444",
+        "longitude": "28.77722222"
+      },
+      "sourceId": "wikidata-Q639240",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q639240.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108165,
+      "name": "Maçka",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "40.72127000",
+        "longitude": "39.59786000"
+      },
+      "after": {
+        "latitude": "40.81204240",
+        "longitude": "39.61271530"
+      },
+      "actual": {
+        "latitude": "40.81204240",
+        "longitude": "39.61271530"
+      },
+      "sourceId": "wikidata-Q938562",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q938562.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108169,
+      "name": "Melikgazi",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "38.77933000",
+        "longitude": "35.66076000"
+      },
+      "after": {
+        "latitude": "38.72027778",
+        "longitude": "35.50027778"
+      },
+      "actual": {
+        "latitude": "38.72027778",
+        "longitude": "35.50027778"
+      },
+      "sourceId": "wikidata-Q2670975",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2670975.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108204,
+      "name": "Mezitli",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "36.89400000",
+        "longitude": "34.42987000"
+      },
+      "after": {
+        "latitude": "36.75000000",
+        "longitude": "34.53333333"
+      },
+      "actual": {
+        "latitude": "36.75000000",
+        "longitude": "34.53333333"
+      },
+      "sourceId": "wikidata-Q1367930",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1367930.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108217,
+      "name": "Mudanya",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "40.33342000",
+        "longitude": "28.77218000"
+      },
+      "after": {
+        "latitude": "40.37527778",
+        "longitude": "28.88388889"
+      },
+      "actual": {
+        "latitude": "40.37527778",
+        "longitude": "28.88388889"
+      },
+      "sourceId": "wikidata-Q856171",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q856171.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108232,
+      "name": "Mut",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "36.71842000",
+        "longitude": "33.38718000"
+      },
+      "after": {
+        "latitude": "36.64583333",
+        "longitude": "33.43750000"
+      },
+      "actual": {
+        "latitude": "36.64583333",
+        "longitude": "33.43750000"
+      },
+      "sourceId": "wikidata-Q94637",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q94637.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108282,
+      "name": "Ortahisar",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "40.88029000",
+        "longitude": "39.88998000"
+      },
+      "after": {
+        "latitude": "41.00000000",
+        "longitude": "39.71670000"
+      },
+      "actual": {
+        "latitude": "41.00000000",
+        "longitude": "39.71670000"
+      },
+      "sourceId": "wikidata-Q16258125",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16258125.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108293,
+      "name": "Osmangazi",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "40.15644000",
+        "longitude": "29.08753000"
+      },
+      "after": {
+        "latitude": "40.21916667",
+        "longitude": "29.04138889"
+      },
+      "actual": {
+        "latitude": "40.21916667",
+        "longitude": "29.04138889"
+      },
+      "sourceId": "wikidata-Q1023140",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1023140.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108427,
+      "name": "Selçuklu",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "38.05761000",
+        "longitude": "32.54088000"
+      },
+      "after": {
+        "latitude": "37.88138900",
+        "longitude": "32.49222200"
+      },
+      "actual": {
+        "latitude": "37.88138900",
+        "longitude": "32.49222200"
+      },
+      "sourceId": "wikidata-Q2674097",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2674097.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108441,
+      "name": "Serik",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "37.07743000",
+        "longitude": "31.00677000"
+      },
+      "after": {
+        "latitude": "36.91666667",
+        "longitude": "31.10000000"
+      },
+      "actual": {
+        "latitude": "36.91666667",
+        "longitude": "31.10000000"
+      },
+      "sourceId": "wikidata-Q1012849",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1012849.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108452,
+      "name": "Seyhan",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "36.95540000",
+        "longitude": "35.21637000"
+      },
+      "after": {
+        "latitude": "36.98305556",
+        "longitude": "35.33277778"
+      },
+      "actual": {
+        "latitude": "36.98305556",
+        "longitude": "35.33277778"
+      },
+      "sourceId": "wikidata-Q524349",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q524349.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108460,
+      "name": "Silivri",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "41.18116000",
+        "longitude": "28.19890000"
+      },
+      "after": {
+        "latitude": "41.07388889",
+        "longitude": "28.24638889"
+      },
+      "actual": {
+        "latitude": "41.07388889",
+        "longitude": "28.24638889"
+      },
+      "sourceId": "wikidata-Q732028",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q732028.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108495,
+      "name": "Sultangazi",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "41.21792000",
+        "longitude": "28.71740000"
+      },
+      "after": {
+        "latitude": "41.10371000",
+        "longitude": "28.87217000"
+      },
+      "actual": {
+        "latitude": "41.10371000",
+        "longitude": "28.87217000"
+      },
+      "sourceId": "wikidata-Q268747",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q268747.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108505,
+      "name": "Sungurlu",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "40.18213000",
+        "longitude": "34.28217000"
+      },
+      "after": {
+        "latitude": "40.16100000",
+        "longitude": "34.37700000"
+      },
+      "actual": {
+        "latitude": "40.16100000",
+        "longitude": "34.37700000"
+      },
+      "sourceId": "wikidata-Q1012915",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1012915.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108522,
+      "name": "Süleymanpaşa",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "40.97990000",
+        "longitude": "27.30377000"
+      },
+      "after": {
+        "latitude": "40.98330000",
+        "longitude": "27.51670000"
+      },
+      "actual": {
+        "latitude": "40.98330000",
+        "longitude": "27.51670000"
+      },
+      "sourceId": "wikidata-Q16897309",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16897309.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108604,
+      "name": "Alacakaya",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "38.70000000",
+        "longitude": "39.50000000"
+      },
+      "after": {
+        "latitude": "38.46277778",
+        "longitude": "39.86277778"
+      },
+      "actual": {
+        "latitude": "38.46277778",
+        "longitude": "39.86277778"
+      },
+      "sourceId": "wikidata-Q1019868",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1019868.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108613,
+      "name": "Tuşba",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "38.48423000",
+        "longitude": "43.40218000"
+      },
+      "after": {
+        "latitude": "38.52117800",
+        "longitude": "43.34909300"
+      },
+      "actual": {
+        "latitude": "38.52117800",
+        "longitude": "43.34909300"
+      },
+      "sourceId": "wikidata-Q16968873",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16968873.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108628,
+      "name": "Ulukışla",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "37.54592000",
+        "longitude": "34.58737000"
+      },
+      "after": {
+        "latitude": "37.54666667",
+        "longitude": "34.48444444"
+      },
+      "actual": {
+        "latitude": "37.54666667",
+        "longitude": "34.48444444"
+      },
+      "sourceId": "wikidata-Q1018537",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1018537.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108663,
+      "name": "Yakutiye",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "40.00132000",
+        "longitude": "41.30997000"
+      },
+      "after": {
+        "latitude": "39.90500000",
+        "longitude": "41.27305556"
+      },
+      "actual": {
+        "latitude": "39.90500000",
+        "longitude": "41.27305556"
+      },
+      "sourceId": "wikidata-Q2577943",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2577943.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108703,
+      "name": "Yenimahalle",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "39.99043000",
+        "longitude": "32.69555000"
+      },
+      "after": {
+        "latitude": "39.96614450",
+        "longitude": "32.80875180"
+      },
+      "actual": {
+        "latitude": "39.96614450",
+        "longitude": "32.80875180"
+      },
+      "sourceId": "wikidata-Q1865363",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1865363.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108716,
+      "name": "Yenişehir",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "37.91373000",
+        "longitude": "40.20610000"
+      },
+      "after": {
+        "latitude": "37.93333333",
+        "longitude": "40.23333333"
+      },
+      "actual": {
+        "latitude": "37.93333333",
+        "longitude": "40.23333333"
+      },
+      "sourceId": "wikidata-Q990218",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q990218.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108745,
+      "name": "Yüreğir",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "36.99205000",
+        "longitude": "35.45402000"
+      },
+      "after": {
+        "latitude": "36.98555556",
+        "longitude": "35.33722222"
+      },
+      "actual": {
+        "latitude": "36.98555556",
+        "longitude": "35.33722222"
+      },
+      "sourceId": "wikidata-Q765123",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q765123.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108746,
+      "name": "Yıldırım İlçesi",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "40.19567000",
+        "longitude": "29.03640000"
+      },
+      "after": {
+        "latitude": "40.19009880",
+        "longitude": "29.09765300"
+      },
+      "actual": {
+        "latitude": "40.19009880",
+        "longitude": "29.09765300"
+      },
+      "sourceId": "wikidata-Q2598734",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2598734.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108788,
+      "name": "Çatalca",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "41.29651000",
+        "longitude": "28.45419000"
+      },
+      "after": {
+        "latitude": "41.14250000",
+        "longitude": "28.45833333"
+      },
+      "actual": {
+        "latitude": "41.14250000",
+        "longitude": "28.45833333"
+      },
+      "sourceId": "wikidata-Q272681",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q272681.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108840,
+      "name": "Çiğli",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "38.48802000",
+        "longitude": "26.96596000"
+      },
+      "after": {
+        "latitude": "38.49666667",
+        "longitude": "27.06388889"
+      },
+      "actual": {
+        "latitude": "38.49666667",
+        "longitude": "27.06388889"
+      },
+      "sourceId": "wikidata-Q1908058",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1908058.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108848,
+      "name": "Çukurova",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "37.05627000",
+        "longitude": "35.13119000"
+      },
+      "after": {
+        "latitude": "37.04939000",
+        "longitude": "35.27102000"
+      },
+      "actual": {
+        "latitude": "37.04939000",
+        "longitude": "35.27102000"
+      },
+      "sourceId": "wikidata-Q272948",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q272948.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108908,
+      "name": "İpekyolu",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "38.49041000",
+        "longitude": "43.34690000"
+      },
+      "after": {
+        "latitude": "38.49026400",
+        "longitude": "43.39730700"
+      },
+      "actual": {
+        "latitude": "38.49026400",
+        "longitude": "43.39730700"
+      },
+      "sourceId": "wikidata-Q16848468",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q16848468.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108912,
+      "name": "İscehisar",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "38.93900000",
+        "longitude": "30.75002000"
+      },
+      "after": {
+        "latitude": "38.86222222",
+        "longitude": "30.75500000"
+      },
+      "actual": {
+        "latitude": "38.86222222",
+        "longitude": "30.75500000"
+      },
+      "sourceId": "wikidata-Q1947477",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1947477.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108917,
+      "name": "İslahiye",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "36.96528000",
+        "longitude": "36.70972000"
+      },
+      "after": {
+        "latitude": "37.02638889",
+        "longitude": "36.63222222"
+      },
+      "actual": {
+        "latitude": "37.02638889",
+        "longitude": "36.63222222"
+      },
+      "sourceId": "wikidata-Q344115",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q344115.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108946,
+      "name": "Şehitkamil",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "37.17217000",
+        "longitude": "37.36974000"
+      },
+      "after": {
+        "latitude": "37.07472222",
+        "longitude": "37.39750000"
+      },
+      "actual": {
+        "latitude": "37.07472222",
+        "longitude": "37.39750000"
+      },
+      "sourceId": "wikidata-Q388703",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q388703.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 108963,
+      "name": "Şişli",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "41.12514000",
+        "longitude": "29.00013000"
+      },
+      "after": {
+        "latitude": "41.05944444",
+        "longitude": "28.98694444"
+      },
+      "actual": {
+        "latitude": "41.05944444",
+        "longitude": "28.98694444"
+      },
+      "sourceId": "wikidata-Q390637",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q390637.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 153355,
+      "name": "Derecik",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "37.38000000",
+        "longitude": "44.72000000"
+      },
+      "after": {
+        "latitude": "37.08125300",
+        "longitude": "44.31198100"
+      },
+      "actual": {
+        "latitude": "37.08125300",
+        "longitude": "44.31198100"
+      },
+      "sourceId": "wikidata-Q1199986",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q1199986.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 900004,
+      "name": "Çamlıhemşin",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "41.02000000",
+        "longitude": "40.52000000"
+      },
+      "after": {
+        "latitude": "41.04583333",
+        "longitude": "41.00527778"
+      },
+      "actual": {
+        "latitude": "41.04583333",
+        "longitude": "41.00527778"
+      },
+      "sourceId": "wikidata-Q2670821",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2670821.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 900006,
+      "name": "Derepazarı",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "41.02000000",
+        "longitude": "40.52000000"
+      },
+      "after": {
+        "latitude": "41.02472222",
+        "longitude": "40.42555556"
+      },
+      "actual": {
+        "latitude": "41.02472222",
+        "longitude": "40.42555556"
+      },
+      "sourceId": "wikidata-Q2670684",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q2670684.json",
+      "baselineScope": "admin2-containment",
+      "passes": true
+    },
+    {
+      "cityId": 900100,
+      "name": "Ayancık",
+      "countryCode": "TR",
+      "before": {
+        "latitude": "41.95000000",
+        "longitude": "34.58333000"
+      },
+      "after": {
+        "latitude": "41.94657190",
+        "longitude": "34.58787290"
+      },
+      "actual": {
+        "latitude": "41.94657190",
+        "longitude": "34.58787290"
+      },
+      "sourceId": "wikidata-Q792769",
+      "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q792769.json",
       "baselineScope": "admin2-containment",
       "passes": true
     }

@@ -1,6 +1,6 @@
 {
   "name": "@tansuasici/country-state-city",
-  "version": "4.2.0",
+  "version": "4.3.0",
   "type": "module",
   "description": "Versioned country, administrative-area, city, and district data with search, spatial, timezone, export, and MCP APIs.",
   "main": "countrystatecity-npm/dist/index.node.cjs",
@@ -138,6 +138,7 @@
     "data:sync:city-ids": "node scripts/sync-city-id-migrations.mjs",
     "data:sync:turkey-admin": "node scripts/sync-turkey-admin-source.mjs",
     "data:districts:turkey": "node scripts/generate-turkey-district-layer.mjs",
+    "data:districts:turkey:corrections": "node scripts/apply-turkey-district-corrections.mjs && node scripts/apply-turkey-hdx-pcodes.mjs",
     "data:boundaries:turkey": "uv run --with shapely==2.1.2 --with pyproj==3.7.2 python analysis/build_turkey_osm_boundaries.py --output-dir data/boundaries/tr --report analysis/turkey_osm_boundary_etl_report.json",
     "data:boundaries:turkey:manifest": "node scripts/generate-turkey-osm-boundary-manifest.mjs",
     "prepare": "husky",

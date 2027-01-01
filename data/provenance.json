@@ -147,7 +147,55 @@
       "transformations": [
         "Replace the same-named Sarıçam village point with the reviewed district admin-centre node",
         "Replace the out-of-district Kadıköy centre with a deterministic point-on-surface from reviewed relation 1276548",
-        "Individually validate 44 small-island country assignments that are omitted or generalized by the 1:10m reference polygon"
+        "Individually validate 44 small-island country assignments that are omitted or generalized by the 1:10m reference polygon",
+        "Replace the Gölcük and Karaköprü centres with the district admin-centre and town nodes inside their relations",
+        "Use the wikidata tag of each matched district relation to check the published Türkiye district item"
+      ]
+    },
+    {
+      "id": "wikidata-turkey-district-corrections-2027-01-01",
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/",
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+      },
+      "verificationBaseline": {
+        "revision": "per-entity revisions in analysis/turkey_district_corrections.json",
+        "verifiedAt": "2027-01-01",
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q765123.json",
+        "note": "Each corrected Türkiye district centre and district item records its Wikidata entity revision."
+      },
+      "productionFiles": [
+        "data/admin/districts/tr.json",
+        "data/city.json",
+        "data/cities.columnar.json",
+        "data/geography/city-coordinate-policy.json",
+        "data/identity/wikidata-qid-verification.json",
+        "analysis/turkey_district_corrections.json"
+      ],
+      "transformations": [
+        "Replace 62 Türkiye district centres that were outside their own district boundary or more than 8 km from the district centre with the P625 coordinate of the district item; each new point is inside the district polygon",
+        "Replace 577 district items that had shifted to an alphabetically adjacent place with the item tagged on the matching OpenStreetMap relation"
+      ]
+    },
+    {
+      "id": "hdx-cod-ab-tur-2026-12-18",
+      "name": "OCHA HDX COD-AB Türkiye (General Command of Mapping)",
+      "url": "https://data.humdata.org/dataset/cod-ab-tur",
+      "license": {
+        "id": "CC-BY-IGO-3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/igo/legalcode"
+      },
+      "verificationBaseline": {
+        "revision": "sha256:725b1f36de2d0f0e7f36a4df418b5e094020eb7d6da4ecee1bd0d3b9f64579d2",
+        "verifiedAt": "2027-01-01",
+        "url": "https://data.humdata.org/dataset/d74086a0-f398-4474-9e12-1b9a70907bd0/resource/734e8b73-aaaa-48a6-a083-e5aba0793afe/download/tur_admin_boundaries.xlsx",
+        "note": "Dataset version 1 updated 2026-12-18; P-codes and names are pinned in data/sources/hdx-cod-ab-tur-2026-12-18.json."
+      },
+      "productionFiles": ["data/admin/districts/tr.json", "data/sources/hdx-cod-ab-tur-2026-12-18.json"],
+      "transformations": [
+        "Attach the ADM2 and ADM1 P-codes to all 973 Türkiye districts by province code and normalized name; geometry is not copied"
       ]
     },
     {

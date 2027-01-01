@@ -203,11 +203,20 @@ interface District {
   officialDistrictCode: null;
   officialDistrictCodeStatus: 'not-published-by-validation-source';
   sourceSnapshotDate: string;
+  hdxPcode: string; // HDX COD-AB ADM2 P-code, "TUR.001.001"
+  hdxProvincePcode: string; // HDX COD-AB ADM1 P-code, "TUR.001"
 }
 ```
 
 Do not substitute the package public ID for an official government code. The validation source does
 not publish a national district code, so `officialDistrictCode` is intentionally `null`.
+
+`hdxPcode` and `hdxProvincePcode` are the humanitarian P-codes of the OCHA HDX administrative
+boundaries for Türkiye (CC BY-IGO 3.0). Use them to join this layer with HDX and other
+humanitarian datasets. They are P-codes, not government district codes.
+
+Every published district centre lies inside its own district boundary; `npm run test:turkey-admin`
+checks this against `data/boundaries/tr/turkey-districts.geojson`.
 
 ## Spatial lookup
 
